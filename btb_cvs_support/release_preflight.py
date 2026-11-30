@@ -44,6 +44,7 @@ RELEASE_PATCHES = [
 	"btb_cvs_support.patches.frad_bundle_specific_costs",
 	"btb_cvs_support.patches.lock_root_fields",
 	"btb_cvs_support.patches.bracket_rule_formulas",
+	"btb_cvs_support.patches.notes_tagref_first",
 ]
 SITE_COUNTRY = {"cvsuae": "UAE", "cvsqatar": "Qatar", "cvsksa": "KSA", "badregypt": "Egypt"}
 PLAN_OF_COUNTRY = {"UAE": "cvsuae", "Qatar": "cvsqatar", "KSA": "cvsksa", "Egypt": "badregypt"}
