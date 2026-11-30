@@ -32,3 +32,4 @@ btb_cvs_support.patches.seed_boq_rules_msfd
 btb_cvs_support.patches.seed_boq_rules_vcda
 btb_cvs_support.patches.cfd_spring_costs
 btb_cvs_support.patches.fix_ad_gasket_boq_qty
+btb_cvs_support.patches.disable_calculated_fields
