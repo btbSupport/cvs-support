@@ -41,6 +41,7 @@ RELEASE_PATCHES = [
 	"btb_cvs_support.patches.cfd_spring_costs",
 	"btb_cvs_support.patches.fix_ad_gasket_boq_qty",
 	"btb_cvs_support.patches.disable_calculated_fields",
+	"btb_cvs_support.patches.frad_bundle_specific_costs",
 ]
 SITE_COUNTRY = {"cvsuae": "UAE", "cvsqatar": "Qatar", "cvsksa": "KSA", "badregypt": "Egypt"}
 PLAN_OF_COUNTRY = {"UAE": "cvsuae", "Qatar": "cvsqatar", "KSA": "cvsksa", "Egypt": "badregypt"}
