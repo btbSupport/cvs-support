@@ -35,3 +35,4 @@ btb_cvs_support.patches.fix_ad_gasket_boq_qty
 btb_cvs_support.patches.disable_calculated_fields
 btb_cvs_support.patches.frad_bundle_specific_costs
 btb_cvs_support.patches.lock_root_fields
+btb_cvs_support.patches.bracket_rule_formulas
