@@ -50,6 +50,13 @@ IDENTIFIERS = [
 ]
 
 
+# boq_format.JSON measured the gasket off safetyWire (0 on almost every door, so the line never printed);
+# fixed 2026-11-30, see fix_ad_gasket_boq_qty.
+GASKET_NOTES = ("Quantity = frameGasket (door perimeter in m, the length the cost formula prices) x cartQty. "
+				"Until 2026-11-30 it was safetyWire x cartQty, copied from boq_format.JSON, so the line "
+				"was missing whenever Safety Wire was 0 (fix_ad_gasket_boq_qty).")
+
+
 def aggregate(*fields):
 	"""The aggregate shape the BOQ engine already consumes, copied from the
 	JSON rows this rule replaces."""
@@ -129,11 +136,8 @@ def ad_rules():
 		rule(90, "Sourced", "{gasket} Gasket", None,
 			 [{"field": "gasket", "value_format": "As is",
 			   "value_order": "Neoprene,Polyurethane"}],
-			 ["safetyWire", "cartQty"],
-			 notes="Quantity field is safetyWire, copied verbatim from "
-				   "boq_format.JSON. It looks like a copy-paste error - a gasket "
-				   "length in metres measured off the safety wire count - but it "
-				   "is current behaviour and changing it is a separate decision."),
+			 ["frameGasket", "cartQty"],
+			 notes=GASKET_NOTES),
 	]
 	return rules
 
