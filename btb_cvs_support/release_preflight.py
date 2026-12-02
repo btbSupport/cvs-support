@@ -56,6 +56,7 @@ RELEASE_PATCHES = [
 	"btb_cvs_support.patches.frad_sealant_per_20m",
 	"btb_cvs_support.patches.fsd_ceil_rounding",
 	"btb_cvs_support.patches.round_vcd_bracket_code_unit",
+	"btb_cvs_support.patches.frad_transition_area",
 ]
 SITE_COUNTRY = {"cvsuae": "UAE", "cvsqatar": "Qatar", "cvsksa": "KSA", "badregypt": "Egypt"}
 PLAN_OF_COUNTRY = {"UAE": "cvsuae", "Qatar": "cvsqatar", "KSA": "cvsksa", "Egypt": "badregypt"}
