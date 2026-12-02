@@ -53,6 +53,8 @@ RELEASE_PATCHES = [
 	"btb_cvs_support.patches.round_vcd_fixes",
 	"btb_cvs_support.patches.cfd_sticker_integral",
 	"btb_cvs_support.patches.silencer_thickness_defaults",
+	"btb_cvs_support.patches.frad_sealant_per_20m",
+	"btb_cvs_support.patches.fsd_ceil_rounding",
 ]
 SITE_COUNTRY = {"cvsuae": "UAE", "cvsqatar": "Qatar", "cvsksa": "KSA", "badregypt": "Egypt"}
 PLAN_OF_COUNTRY = {"UAE": "cvsuae", "Qatar": "cvsqatar", "KSA": "cvsksa", "Egypt": "badregypt"}

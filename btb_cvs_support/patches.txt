@@ -45,3 +45,5 @@ btb_cvs_support.patches.ad_duct_opening_default
 btb_cvs_support.patches.round_vcd_fixes
 btb_cvs_support.patches.cfd_sticker_integral
 btb_cvs_support.patches.silencer_thickness_defaults
+btb_cvs_support.patches.frad_sealant_per_20m
+btb_cvs_support.patches.fsd_ceil_rounding
