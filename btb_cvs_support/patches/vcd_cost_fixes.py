@@ -11,8 +11,8 @@
 4. Actuator torque table (audit Q1): UAE, KSA and Egypt have two rows for
    'BelimoNon Spring ReturnOn/Off + Floating2 Aux230V'; the old one (FTOVCDActuatorTorque6) has 180lbin-20Nm
    as Torque 3 instead of Torque 2. It is set to the same values as the correct row.
-5. Blade table (audit Q2): FTOVCDBlades is set to the workbook table (data/vcd_blade_table.json, 60 heights x 50
-   columns) on every site.
+5. Blade table (audit Q2): not changed. FTOVCDBlades stays as it is on each production site (decided 2026-12-02);
+   the differences to the workbook are reported to the customer.
 6. Qatar model data (audit Q5): CDW-165-* frame coil width 165 (was 243); CDS-175-* max height 400 (was 600).
 7. Order: on UAE the list price action (sequence 127) ran before the total cost action (128), so it read the total
    cost of the previous pass; the other sites have total cost first. Where the list price comes first, the two
@@ -21,9 +21,6 @@
 Rule texts are edited readable and compiled alike, and only when they still read as a known old version.
 Saved quote lines keep their prices until they are configured again. Safe to run again.
 """
-
-import json
-import os
 
 import frappe
 
@@ -73,7 +70,6 @@ def execute():
 	formulas()
 	price_order()
 	torque_table()
-	blade_table()
 	qatar_models()
 
 
@@ -130,25 +126,6 @@ def torque_table():
 			frappe.throw(f"{TAG}: torque row {r.name} reads {have}; expected the known wrong values")
 		frappe.db.set_value("FTOVCDActuatorTorque", r.name, TORQUE, update_modified=False)
 		log(f"torque row {r.name}: 180lbin-20Nm moved to Torque 2")
-
-
-def blade_table():
-	path = os.path.join(os.path.dirname(__file__), "data", "vcd_blade_table.json")
-	wanted = json.load(open(path))["rows"]
-	cells = rows_changed = 0
-	for w in wanted:
-		names = frappe.get_all("FTOVCDBlades", filters={"damper_height_mm": w["damper_height_mm"]}, pluck="name")
-		if not names:
-			frappe.throw(f"{TAG}: FTOVCDBlades has no row for height {w['damper_height_mm']}")
-		for name in names:
-			have = frappe.db.get_value("FTOVCDBlades", name, [k for k in w if k != "damper_height_mm"], as_dict=True)
-			diff = {k: v for k, v in w.items() if k != "damper_height_mm" and float(have.get(k) or 0) != float(v)}
-			if diff:
-				frappe.db.set_value("FTOVCDBlades", name, diff, update_modified=False)
-				cells += len(diff)
-				rows_changed += 1
-	log(f"blade table: {cells} cells in {rows_changed} rows set to the workbook" if cells
-		else "blade table already matches the workbook")
 
 
 def qatar_models():
