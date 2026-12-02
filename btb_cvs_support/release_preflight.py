@@ -47,6 +47,12 @@ RELEASE_PATCHES = [
 	"btb_cvs_support.patches.notes_tagref_first",
 	"btb_cvs_support.patches.vcd_import_bend_smf",
 	"btb_cvs_support.patches.sleeve_options_by_inch",
+	"btb_cvs_support.patches.vcd_cost_fixes",
+	"btb_cvs_support.patches.vcd_names_display",
+	"btb_cvs_support.patches.ad_duct_opening_default",
+	"btb_cvs_support.patches.round_vcd_fixes",
+	"btb_cvs_support.patches.cfd_sticker_integral",
+	"btb_cvs_support.patches.silencer_thickness_defaults",
 ]
 SITE_COUNTRY = {"cvsuae": "UAE", "cvsqatar": "Qatar", "cvsksa": "KSA", "badregypt": "Egypt"}
 PLAN_OF_COUNTRY = {"UAE": "cvsuae", "Qatar": "cvsqatar", "KSA": "cvsksa", "Egypt": "badregypt"}

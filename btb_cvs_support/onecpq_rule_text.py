@@ -142,3 +142,38 @@ def fill_undefined(formula, readable, index):
 		return f"$[{new_id}]" if m.group(1) == "undefined" else m.group(0)
 
 	return TOKEN.sub(token, formula)
+
+
+def ws_pattern(snippet):
+	"""Regex for `snippet` that ignores whitespace (rule texts differ per site in spacing and line breaks)."""
+	chars = [c for c in snippet if not c.isspace()]
+	return re.compile(r"\s*".join(re.escape(c) for c in chars))
+
+
+def edit_text(doctype, name, edits, tag, fields=("constraint", "formula")):
+	"""Apply [(old, new), ...] to a rule or action's readable and compiled text, whitespace-insensitively.
+
+	Each edit must match exactly once, or `new` must already be there (then it is skipped). Anything else stops
+	the patch, so a text someone changed by hand is never half-edited. Returns True when something changed.
+	"""
+	row = frappe.db.get_value(doctype, name, list(fields), as_dict=True)
+	if row is None:
+		frappe.throw(f"{tag}: {doctype} {name} not found")
+	changed = {}
+	for field in fields:
+		text = row.get(field) or ""
+		for old, new in edits:
+			has_new, n_old = bool(ws_pattern(new).search(text)), len(ws_pattern(old).findall(text))
+			# already applied: the new text is there and the old one is not, or only inside the new one
+			if has_new and (n_old == 0 or ws_pattern(old).search("".join(new.split()))):
+				continue
+			if n_old == 1:
+				text = ws_pattern(old).sub(lambda m: new, text, count=1)
+			else:
+				frappe.throw(f"{tag}: {doctype} {name} {field} has neither the old nor the new text of an edit:\n"
+					f"  old: {old}\n  new: {new}\n  text: {row.get(field)}")
+		if text != (row.get(field) or ""):
+			changed[field] = text
+	for field, text in changed.items():
+		frappe.db.set_value(doctype, name, field, text, update_modified=False)
+	return bool(changed)
