@@ -803,8 +803,8 @@
    },
    {
     "product_name": "Bracket Cost",
-    "item_code": "Bracket Cost",
-    "unit": "m",
+    "item_code": "2230115/2230103",
+    "unit": "Ea",
     "cost": 2.2,
     "category": "Frame Accessories",
     "boq_identifier": "Bracket Cost",
