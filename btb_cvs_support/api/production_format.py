@@ -3,9 +3,11 @@ import json
 import re
 from typing import Dict
 import os
+from io import BytesIO
 import frappe
 import pandas as pd
 from .btb_quotation import *
+from ..document.generator import delete_existing_attachment
 fti_cache ={}
 subCategoryMap={}
 
@@ -16,54 +18,82 @@ class ProductInfo:
         tableHeader = tableHeader
         detail = detail
 
-class ProductNode:
-    def __init__( productName="", items=""):
-        productName = productName
-        items = items
-
 @frappe.whitelist()
 def populate_cart_detail( quote_name:str):
     qt = getQuoteById(quote_name)
     ciModels = populate_cart_item_model(quote_name,qt["conversion_rate"])
     if(ciModels == None): return None
-    
-    output = {}
+
+    content = build_workbook(ciModels, qt)
+    if(content == None): return None
+    file_url = save_sheet("Quotation", quote_name, 'Production Sheet_'+quote_name+'.xlsx', content)
+    return {"status": "Success", "file_url": file_url}
+
+# ADR-0002 P4 - header row 2 of every layout has free cells after `Quote No.` (index 13)
+OPR_NO_ROW = 1
+OPR_NO_COL = 14
+
+def build_workbook(ciModels, qt, opr_no: str = None):
+    """The Production Sheet workbook as .xlsx bytes, or None when no cart item
+    belongs to a family with a layout. `qt` gives the header values (company,
+    project, name). With `opr_no` (OPR path only) an `OPR No.` cell is added
+    after `Quote No.`; the layouts themselves are not changed."""
+    # module-level map - clear it so two runs in the same worker process cannot
+    # leak sub-category -> product-code entries into each other (ADR-0002 P7)
+    subCategoryMap.clear()
     productFamilyMap = populate_product_family_map()
     models = populateProductMap(ciModels)
-    file_name = 'Production Sheet_'+quote_name+'.xlsx'
-    file_url = '/private/files/'+file_name
-    file_path = frappe.utils.get_bench_path()+'/sites/'+frappe.utils.get_site_base_path()[2:]+file_url
 
-    # frappe.log('file_path : '+file_path)
+    sheets = []
     usedSheetNames = set()
-    with pd.ExcelWriter(file_path) as writer:
-        for subCat, features in models.items():
-            productCode = subCategoryMap.get(subCat)
-            if productCode not in productFamilyMap:
-                continue
-            detail = productFamilyMap[productCode]
-            keys = detail.get('detail').split(',')
-            pn = ProductNode()
-            pn.productName = f"{qt.customer_name}-{qt.name} - {subCat}"
-            pn.items = []
-            for det in populateHeader(qt, detail.get('header'), subCat):
-                pn.items.append(det.split('\t'))
-            pn.items.append(populateTotal(detail.get('total').split(','), features))
-            pn.items.append(detail.get('tableHeader').split(','))
-            for det in populateDetail(keys, features):
-                pn.items.append(det)
-            output[subCat] = pn.__dict__
-            df = pd.DataFrame(pn.items)
-            df.to_excel(writer,sheet_name=get_sheet_name(subCat, usedSheetNames),index=False,header=False)
-    file_doc = frappe.new_doc("File")
-    file_doc.file_name = file_name
-    file_doc.folder = "Home"
-    file_doc.is_private = 1
-    file_doc.file_url = file_url
-    file_doc.attached_to_doctype = "Quotation"
-    file_doc.attached_to_name = quote_name
+    for subCat, features in models.items():
+        productCode = subCategoryMap.get(subCat)
+        if productCode not in productFamilyMap:
+            continue
+        detail = productFamilyMap[productCode]
+        keys = detail.get('detail').split(',')
+        items = []
+        for det in populateHeader(qt, detail.get('header'), subCat):
+            items.append(det.split('\t'))
+        if(opr_no): add_opr_no(items, opr_no)
+        items.append(populateTotal(detail.get('total').split(','), features))
+        items.append(detail.get('tableHeader').split(','))
+        for det in populateDetail(keys, features):
+            items.append(det)
+        sheets.append((get_sheet_name(subCat, usedSheetNames), items))
+    if(not sheets): return None
+
+    # built in memory, so a failure here leaves the earlier sheet in place (ADR-0002 §4)
+    buffer = BytesIO()
+    with pd.ExcelWriter(buffer) as writer:
+        for sheet_name, items in sheets:
+            pd.DataFrame(items).to_excel(writer,sheet_name=sheet_name,index=False,header=False)
+    return buffer.getvalue()
+
+def add_opr_no(items, opr_no):
+    row = items[OPR_NO_ROW]
+    if(any(row[OPR_NO_COL:OPR_NO_COL+2])):
+        frappe.throw(frappe._("The Production Sheet layout has no free cell for the OPR No."))
+    row[OPR_NO_COL] = 'OPR No.'
+    row[OPR_NO_COL+1] = opr_no
+
+def save_sheet(doc_type: str, doc_name: str, file_name: str, content: bytes) -> str:
+    """Attach the sheet, replacing the one generated before (ADR-0002 P5, P5a).
+
+    The earlier attachment is removed before the new one is written: removing
+    it afterwards could let File.on_trash delete a file the new row uses."""
+    delete_existing_attachment(doc_type, doc_name, file_name)
+    file_doc = frappe.get_doc({
+        "doctype": "File",
+        "file_name": file_name,
+        "folder": "Home",
+        "is_private": 1,
+        "content": content,
+        "attached_to_doctype": doc_type,
+        "attached_to_name": doc_name,
+    })
     file_doc.save()
-    return {"status": "Success", "file_url": file_doc.file_url}
+    return file_doc.file_url
 
 INVALID_SHEET_CHARS = re.compile(r"[\\/?*\[\]:]")
 
@@ -210,7 +240,8 @@ def getValue( features, key):
         qty = 0
         if('noofSections' in features):
             noOfSections = Decimal(features['noofSections']['value'])
-        if('limitSwitchRequired' in features and features['noofSections']['value'] == 'Yes'):
+        # ADR-0002 P7 - this compared noofSections with 'Yes', so the count was always 0
+        if('limitSwitchRequired' in features and features['limitSwitchRequired']['value'] == 'Yes'):
             qty = Decimal(features['cartQty']['value'])
         return str((noOfSections*qty))
     if(key =='4Inch' or key =='5Inch' or key =='6Inch' or key =='7Inch' or key =='TotalBlades'):
