@@ -49,3 +49,4 @@ btb_cvs_support.patches.frad_sealant_per_20m
 btb_cvs_support.patches.fsd_ceil_rounding
 btb_cvs_support.patches.round_vcd_bracket_code_unit
 btb_cvs_support.patches.frad_transition_area
+btb_cvs_support.patches.add_acoustic_louvers

@@ -1,0 +1,253 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 0,
+ "autoname": "format:LVB-{height_mm}",
+ "creation": "2026-12-08 12:00:00.000000",
+ "description": "Acoustic Louvers (OneCPQ): number of blades and bottom lip per section height and model (workbook 'Blade Table' sheet, tables A and B).",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "height_mm",
+  "xj_8_42_section",
+  "xj_8_42_blades",
+  "xj_8_42_column",
+  "xj_8_42_lip",
+  "xj_8_44_section",
+  "xj_8_44_blades",
+  "xj_8_44_column",
+  "xj_8_44_lip",
+  "xj_12_44_section",
+  "xj_12_44_blades",
+  "xj_12_44_column",
+  "xj_12_44_lip",
+  "xj_d_16_44_section",
+  "xj_d_16_44_blades",
+  "xj_d_16_44_column",
+  "xj_d_16_44_lip",
+  "xj_d_24_44_section",
+  "xj_d_24_44_blades",
+  "xj_d_24_44_column",
+  "xj_d_24_44_lip",
+  "xa_8_8_section",
+  "xa_8_8_blades",
+  "xa_8_8_column",
+  "xa_8_8_lip",
+  "xa_12_12_section",
+  "xa_12_12_blades",
+  "xa_12_12_column",
+  "xa_12_12_lip",
+  "xa_d_24_12_section",
+  "xa_d_24_12_blades",
+  "xa_d_24_12_column",
+  "xa_d_24_12_lip"
+ ],
+ "fields": [
+  {
+   "fieldname": "height_mm",
+   "fieldtype": "Int",
+   "label": "Section Height (mm)",
+   "reqd": 1,
+   "unique": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "description": "Section height the row is for, in 50 mm steps (300-3000). The configurator picks the row from the louver's section height."
+  },
+  {
+   "fieldname": "xj_8_42_section",
+   "fieldtype": "Section Break",
+   "label": "XJ-8.42"
+  },
+  {
+   "fieldname": "xj_8_42_blades",
+   "fieldtype": "Float",
+   "label": "XJ-8.42 Blades",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "xj_8_42_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "xj_8_42_lip",
+   "fieldtype": "Float",
+   "label": "XJ-8.42 Lip (mm)",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "xj_8_44_section",
+   "fieldtype": "Section Break",
+   "label": "XJ-8.44"
+  },
+  {
+   "fieldname": "xj_8_44_blades",
+   "fieldtype": "Float",
+   "label": "XJ-8.44 Blades",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "xj_8_44_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "xj_8_44_lip",
+   "fieldtype": "Float",
+   "label": "XJ-8.44 Lip (mm)",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "xj_12_44_section",
+   "fieldtype": "Section Break",
+   "label": "XJ-12.44"
+  },
+  {
+   "fieldname": "xj_12_44_blades",
+   "fieldtype": "Float",
+   "label": "XJ-12.44 Blades",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "xj_12_44_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "xj_12_44_lip",
+   "fieldtype": "Float",
+   "label": "XJ-12.44 Lip (mm)",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "xj_d_16_44_section",
+   "fieldtype": "Section Break",
+   "label": "XJ-D-16.44"
+  },
+  {
+   "fieldname": "xj_d_16_44_blades",
+   "fieldtype": "Float",
+   "label": "XJ-D-16.44 Blades",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "xj_d_16_44_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "xj_d_16_44_lip",
+   "fieldtype": "Float",
+   "label": "XJ-D-16.44 Lip (mm)",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "xj_d_24_44_section",
+   "fieldtype": "Section Break",
+   "label": "XJ-D-24.44"
+  },
+  {
+   "fieldname": "xj_d_24_44_blades",
+   "fieldtype": "Float",
+   "label": "XJ-D-24.44 Blades",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "xj_d_24_44_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "xj_d_24_44_lip",
+   "fieldtype": "Float",
+   "label": "XJ-D-24.44 Lip (mm)",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "xa_8_8_section",
+   "fieldtype": "Section Break",
+   "label": "XA-8.8"
+  },
+  {
+   "fieldname": "xa_8_8_blades",
+   "fieldtype": "Float",
+   "label": "XA-8.8 Blades",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "xa_8_8_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "xa_8_8_lip",
+   "fieldtype": "Float",
+   "label": "XA-8.8 Lip (mm)",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "xa_12_12_section",
+   "fieldtype": "Section Break",
+   "label": "XA-12.12"
+  },
+  {
+   "fieldname": "xa_12_12_blades",
+   "fieldtype": "Float",
+   "label": "XA-12.12 Blades",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "xa_12_12_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "xa_12_12_lip",
+   "fieldtype": "Float",
+   "label": "XA-12.12 Lip (mm)",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "xa_d_24_12_section",
+   "fieldtype": "Section Break",
+   "label": "XA-D-24.12"
+  },
+  {
+   "fieldname": "xa_d_24_12_blades",
+   "fieldtype": "Float",
+   "label": "XA-D-24.12 Blades",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "xa_d_24_12_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "xa_d_24_12_lip",
+   "fieldtype": "Float",
+   "label": "XA-D-24.12 Lip (mm)",
+   "non_negative": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 0,
+ "links": [],
+ "modified": "2026-12-08 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Btb Cvs Support",
+ "name": "FTOLouverBlades",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "height_mm",
+ "sort_order": "ASC",
+ "states": [],
+ "title_field": "height_mm"
+}
