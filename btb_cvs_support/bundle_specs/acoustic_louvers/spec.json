@@ -6453,7 +6453,7 @@
  "constraints": [
   {
    "key": "defaults",
-   "label": "Defaults (Q12, Q20)",
+   "label": "Defaults",
    "parent": null,
    "sequence": 1,
    "when": "LOADDEFAULTS()",
@@ -6922,7 +6922,7 @@
   },
   {
    "key": "widthLimit",
-   "label": "Error: width outside the model's limits (Q13)",
+   "label": "Error: width outside the model's limits",
    "parent": "always",
    "sequence": 0,
    "when": "(COUNT(model) > 0) && ((ISNULLORBLANK(widthWi)) || (NUMBER(widthWi) < CFLOAT(OBJECTATTRIBUTEF(model,'min_width'))) || (NUMBER(widthWi) > CFLOAT(OBJECTATTRIBUTEF(model,'max_width'))))",
@@ -6936,7 +6936,7 @@
   },
   {
    "key": "heightLimit",
-   "label": "Error: height outside the model's limits (Q13)",
+   "label": "Error: height outside the model's limits",
    "parent": "always",
    "sequence": 0,
    "when": "(COUNT(model) > 0) && ((ISNULLORBLANK(heightHi)) || (NUMBER(heightHi) < CFLOAT(OBJECTATTRIBUTEF(model,'min_height'))) || (NUMBER(heightHi) > CFLOAT(OBJECTATTRIBUTEF(model,'max_height'))))",
@@ -6950,7 +6950,7 @@
   },
   {
    "key": "sectionWidth",
-   "label": "Error: section width below the model minimum (Q13a)",
+   "label": "Error: section width below the model minimum",
    "parent": "always",
    "sequence": 0,
    "when": "(COUNT(model) > 0) && (NUMBER(widthWi) > 0) && (EVALUATE(' var n = Math.ceil(Math.round(input.arg1/input.arg2*1000000)/1000000); return (input.arg1/n) < input.arg3; ', NUMBER(widthWi), CFLOAT(OBJECTATTRIBUTEF(model,'max_single_section_width')), CFLOAT(OBJECTATTRIBUTEF(model,'min_width'))))",
@@ -6964,7 +6964,7 @@
   },
   {
    "key": "sectionHeight",
-   "label": "Error: section height below the model minimum (Q13a)",
+   "label": "Error: section height below the model minimum",
    "parent": "always",
    "sequence": 0,
    "when": "(COUNT(model) > 0) && (NUMBER(heightHi) > 0) && (EVALUATE(' var n = Math.ceil(Math.round(input.arg1/input.arg2*1000000)/1000000); return (input.arg1/n) < input.arg3; ', NUMBER(heightHi), CFLOAT(OBJECTATTRIBUTEF(model,'max_single_section_height')), CFLOAT(OBJECTATTRIBUTEF(model,'min_height'))))",
@@ -6978,7 +6978,7 @@
   },
   {
    "key": "colorRequired",
-   "label": "Error: color missing (Q12)",
+   "label": "Error: color missing",
    "parent": "always",
    "sequence": 0,
    "when": "(COUNT(productFinish) > 0) && (NOT(CONTAINS(productFinish,'$[Mill]'))) && (COUNT(colorCoating) == 0)",
@@ -7020,7 +7020,7 @@
   },
   {
    "key": "colorField",
-   "label": "Color only when not Mill (Q12)",
+   "label": "Color only when not Mill",
    "parent": "always",
    "sequence": 0,
    "when": "CONTAINS(productFinish,'$[Mill]')",
@@ -7043,7 +7043,7 @@
   },
   {
    "key": "sleeveFields",
-   "label": "Sleeve, filter and connection only with External Sleeve (Q9)",
+   "label": "Sleeve, filter and connection only with External Sleeve",
    "parent": "always",
    "sequence": 0,
    "when": "CONTAINS(externalSleeve,'$[Yes]')",
@@ -7140,7 +7140,7 @@
   },
   {
    "key": "materialDefaults",
-   "label": "Material change: thickness defaults (Q20)",
+   "label": "Material change: thickness defaults",
    "parent": null,
    "sequence": 3,
    "when": "ISCHANGED(material) && NOT(ISIMPORT())",
@@ -7171,7 +7171,7 @@
   },
   {
    "key": "materialSleeve",
-   "label": "Material change: sleeve thickness = frame default (Q8)",
+   "label": "Material change: sleeve thickness = frame default",
    "parent": null,
    "sequence": 3,
    "when": "ISCHANGED(material) && (CONTAINS(externalSleeve,'$[Yes]')) && NOT(ISIMPORT())",
@@ -7188,7 +7188,7 @@
   },
   {
    "key": "materialNoFlange",
-   "label": "AL/ALAN: no flange (Q11)",
+   "label": "AL/ALAN: no flange",
    "parent": null,
    "sequence": 3,
    "when": "ISCHANGED(material) && (CONTAINS(material,'$[AL]','$[ALAN]')) && (CONTAINS(connection,'$[Flange]')) && NOT(ISIMPORT())",
@@ -7213,7 +7213,7 @@
   },
   {
    "key": "materialSsFlange40",
-   "label": "SS: no 40 mm flange (Q11)",
+   "label": "SS: no 40 mm flange",
    "parent": null,
    "sequence": 3,
    "when": "ISCHANGED(material) && (CONTAINS(material,'$[SS304L]','$[SS316L]')) && (CONTAINS(connection,'$[Flange]')) && (CONTAINS(flangeAngleSize,'$[40]')) && NOT(ISIMPORT())",
@@ -7229,7 +7229,7 @@
   },
   {
    "key": "materialNoRsa",
-   "label": "RSA wall frame only for AL/ALAN (Q10)",
+   "label": "RSA wall frame only for AL/ALAN",
    "parent": null,
    "sequence": 3,
    "when": "ISCHANGED(material) && (NOT(CONTAINS(material,'$[AL]','$[ALAN]'))) && (CONTAINS(wallFrameAngleSize,'$[RSA-30x30x3mm]','$[RSA-40x40x4mm]','$[RSA-50x50x5mm]')) && NOT(ISIMPORT())",
@@ -7264,7 +7264,7 @@
   },
   {
    "key": "finishMill",
-   "label": "Finish Mill: no color (Q12)",
+   "label": "Finish Mill: no color",
    "parent": null,
    "sequence": 3,
    "when": "ISCHANGED(productFinish) && (CONTAINS(productFinish,'$[Mill]')) && NOT(ISIMPORT())",
@@ -7280,7 +7280,7 @@
   },
   {
    "key": "finishColor",
-   "label": "Finish not Mill: default color RAL 9010 (Q12)",
+   "label": "Finish not Mill: default color RAL 9010",
    "parent": null,
    "sequence": 3,
    "when": "ISCHANGED(productFinish) && (NOT(CONTAINS(productFinish,'$[Mill]'))) && (COUNT(colorCoating) == 0) && NOT(ISIMPORT())",
@@ -7299,7 +7299,7 @@
   },
   {
    "key": "sleeveNo",
-   "label": "External Sleeve No: no filter/connection/sleeve (Q9)",
+   "label": "External Sleeve No: no filter/connection/sleeve",
    "parent": null,
    "sequence": 3,
    "when": "ISCHANGED(externalSleeve) && (CONTAINS(externalSleeve,'$[No]')) && NOT(ISIMPORT())",
@@ -7335,7 +7335,7 @@
   },
   {
    "key": "sleeveYes",
-   "label": "External Sleeve Yes: sleeve thickness = frame thickness (Q8)",
+   "label": "External Sleeve Yes: sleeve thickness = frame thickness",
    "parent": null,
    "sequence": 3,
    "when": "ISCHANGED(externalSleeve) && (CONTAINS(externalSleeve,'$[Yes]')) && NOT(ISIMPORT())",
@@ -7352,7 +7352,7 @@
   },
   {
    "key": "lookups",
-   "label": "Table and cost lookups (blade row Q4: section height rounded up to 100 mm)",
+   "label": "Table and cost lookups (blade row: section height rounded up to 100 mm)",
    "parent": null,
    "sequence": 4,
    "when": "(COUNT(model) > 0) && (COUNT(material) > 0) && (NUMBER(heightHi) > 0)",
@@ -7418,7 +7418,7 @@
   },
   {
    "key": "calculation",
-   "label": "Calculation (workbook compute order)",
+   "label": "Calculation",
    "parent": null,
    "sequence": 5,
    "when": "(COUNT(model) > 0) && (COUNT(material) > 0) && (NUMBER(widthWi) > 0) && (NUMBER(heightHi) > 0)",
