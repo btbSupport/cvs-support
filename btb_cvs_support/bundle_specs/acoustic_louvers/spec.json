@@ -8086,7 +8086,7 @@
      "fields": [
       "weldingCost"
      ],
-     "expr": "IIF(CONTAINS(constructionType,'$[Welded]'),NUMBER(noOfSections)*(4*NUMBER(frameDepth)+NUMBER(hype)*NUMBER(noOfBlades))/1000*IIF((TEXT(materialCalc) == 'AL'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[AL Welding Cost (AXL)]','cost')),IIF((TEXT(materialCalc) == 'SS'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[SS Welding Cost (AXL)]','cost')),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[GI Welding Cost (AXL)]','cost')))),0)"
+     "expr": "NUMBER(noOfSections)*(4*NUMBER(frameDepth)+NUMBER(hype)*NUMBER(noOfBlades))/1000*IIF((TEXT(materialCalc) == 'AL'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[AL Welding Cost (AXL)]','cost')),IIF((TEXT(materialCalc) == 'SS'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[SS Welding Cost (AXL)]','cost')),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[GI Welding Cost (AXL)]','cost'))))"
     },
     {
      "type": "Change Value",

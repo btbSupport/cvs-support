@@ -53,3 +53,4 @@ btb_cvs_support.patches.add_acoustic_louvers
 btb_cvs_support.patches.acoustic_louvers_plain_titles
 btb_cvs_support.patches.acoustic_louvers_spaced_minus
 btb_cvs_support.patches.frad_transition_area_spaced_minus
+btb_cvs_support.patches.acoustic_louvers_welding_always

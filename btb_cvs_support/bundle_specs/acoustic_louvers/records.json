@@ -13094,9 +13094,9 @@
     "type": "Change Value",
     "implementation_constraint": "IMC00033",
     "impact_fields": "weldingCost",
-    "formula": "IIF(CONTAINS(constructionType,'$[FTI00142]'),NUMBER(noOfSections)*(4*NUMBER(frameDepth)+NUMBER(hype)*NUMBER(noOfBlades))/1000*IIF((TEXT(materialCalc) == 'AL'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[FTI00349]','cost')),IIF((TEXT(materialCalc) == 'SS'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[FTI00351]','cost')),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[FTI00350]','cost')))),0)",
+    "formula": "NUMBER(noOfSections)*(4*NUMBER(frameDepth)+NUMBER(hype)*NUMBER(noOfBlades))/1000*IIF((TEXT(materialCalc) == 'AL'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[FTI00349]','cost')),IIF((TEXT(materialCalc) == 'SS'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[FTI00351]','cost')),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[FTI00350]','cost'))))",
     "sequence": 95,
-    "constraint": "IIF(CONTAINS(constructionType,'$[Welded]'),NUMBER(noOfSections)*(4*NUMBER(frameDepth)+NUMBER(hype)*NUMBER(noOfBlades))/1000*IIF((TEXT(materialCalc) == 'AL'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[AL Welding Cost (AXL)]','cost')),IIF((TEXT(materialCalc) == 'SS'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[SS Welding Cost (AXL)]','cost')),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[GI Welding Cost (AXL)]','cost')))),0)"
+    "constraint": "NUMBER(noOfSections)*(4*NUMBER(frameDepth)+NUMBER(hype)*NUMBER(noOfBlades))/1000*IIF((TEXT(materialCalc) == 'AL'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[AL Welding Cost (AXL)]','cost')),IIF((TEXT(materialCalc) == 'SS'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[SS Welding Cost (AXL)]','cost')),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[GI Welding Cost (AXL)]','cost'))))"
    }
   },
   {
