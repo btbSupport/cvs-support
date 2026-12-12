@@ -137,6 +137,14 @@
   },
   {
    "collapsible": 1,
+   "label": "FTOLouverBlades",
+   "link_to": "FTOLouverBlades",
+   "link_type": "DocType",
+   "type": "Link",
+   "child": 1
+  },
+  {
+   "collapsible": 1,
    "icon": "clipboard-list",
    "indent": 1,
    "keep_closed": 0,
@@ -195,7 +203,7 @@
    "child": 1
   }
  ],
- "modified": "2026-10-30 16:00:00.000000",
+ "modified": "2026-12-12 10:00:00.000000",
  "modified_by": "Administrator",
  "module": "Btb Cvs Support",
  "name": "Configurator Masters",

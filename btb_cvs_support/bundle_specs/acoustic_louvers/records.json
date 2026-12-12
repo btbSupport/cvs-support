@@ -11984,9 +11984,9 @@
     "type": "Change Value",
     "implementation_constraint": "IMC00033",
     "impact_fields": "msVerticalLength",
-    "formula": "IIF(((COUNT(msVertical) == 0) || (CONTAINS(msVertical,'$[FTI00219]'))),0,(NUMBER(widthSections)-1)*NUMBER(heightX)/1000)",
+    "formula": "IIF(((COUNT(msVertical) == 0) || (CONTAINS(msVertical,'$[FTI00219]'))),0,(NUMBER(widthSections) - 1)*NUMBER(heightX)/1000)",
     "sequence": 21,
-    "constraint": "IIF(((COUNT(msVertical) == 0) || (CONTAINS(msVertical,'$[None]'))),0,(NUMBER(widthSections)-1)*NUMBER(heightX)/1000)"
+    "constraint": "IIF(((COUNT(msVertical) == 0) || (CONTAINS(msVertical,'$[None]'))),0,(NUMBER(widthSections) - 1)*NUMBER(heightX)/1000)"
    }
   },
   {
@@ -11999,9 +11999,9 @@
     "type": "Change Value",
     "implementation_constraint": "IMC00033",
     "impact_fields": "msHorizontalLength",
-    "formula": "IIF(((COUNT(msHorizontal) == 0) || (CONTAINS(msHorizontal,'$[FTI00224]'))),0,IIF(CONTAINS(msHorizontal,'$[FTI00225]','$[FTI00226]'),(NUMBER(heightSections)-1)*NUMBER(widthY)/1000,IIF(CONTAINS(msHorizontal,'$[FTI00227]'),(((NUMBER(heightSections)-1)*NUMBER(widthY))/400+1)*(100/1000),(((NUMBER(heightSections)-1)*NUMBER(widthY))/400+1)*(100/1000)*2)))",
+    "formula": "IIF(((COUNT(msHorizontal) == 0) || (CONTAINS(msHorizontal,'$[FTI00224]'))),0,IIF(CONTAINS(msHorizontal,'$[FTI00225]','$[FTI00226]'),(NUMBER(heightSections) - 1)*NUMBER(widthY)/1000,IIF(CONTAINS(msHorizontal,'$[FTI00227]'),(((NUMBER(heightSections) - 1)*NUMBER(widthY))/400+1)*(100/1000),(((NUMBER(heightSections) - 1)*NUMBER(widthY))/400+1)*(100/1000)*2)))",
     "sequence": 22,
-    "constraint": "IIF(((COUNT(msHorizontal) == 0) || (CONTAINS(msHorizontal,'$[None]'))),0,IIF(CONTAINS(msHorizontal,'$[Flat Bar]','$[U Channel]'),(NUMBER(heightSections)-1)*NUMBER(widthY)/1000,IIF(CONTAINS(msHorizontal,'$[Mounting Clip-Flat]'),(((NUMBER(heightSections)-1)*NUMBER(widthY))/400+1)*(100/1000),(((NUMBER(heightSections)-1)*NUMBER(widthY))/400+1)*(100/1000)*2)))"
+    "constraint": "IIF(((COUNT(msHorizontal) == 0) || (CONTAINS(msHorizontal,'$[None]'))),0,IIF(CONTAINS(msHorizontal,'$[Flat Bar]','$[U Channel]'),(NUMBER(heightSections) - 1)*NUMBER(widthY)/1000,IIF(CONTAINS(msHorizontal,'$[Mounting Clip-Flat]'),(((NUMBER(heightSections) - 1)*NUMBER(widthY))/400+1)*(100/1000),(((NUMBER(heightSections) - 1)*NUMBER(widthY))/400+1)*(100/1000)*2)))"
    }
   },
   {
@@ -12209,9 +12209,9 @@
     "type": "Change Value",
     "implementation_constraint": "IMC00033",
     "impact_fields": "topPanelArea",
-    "formula": "(NUMBER(widthY)-1)*(NUMBER(frameDepth)+25)*2*NUMBER(noOfSections)/1000000",
+    "formula": "(NUMBER(widthY) - 1)*(NUMBER(frameDepth)+25)*2*NUMBER(noOfSections)/1000000",
     "sequence": 36,
-    "constraint": "(NUMBER(widthY)-1)*(NUMBER(frameDepth)+25)*2*NUMBER(noOfSections)/1000000"
+    "constraint": "(NUMBER(widthY) - 1)*(NUMBER(frameDepth)+25)*2*NUMBER(noOfSections)/1000000"
    }
   },
   {
@@ -12254,9 +12254,9 @@
     "type": "Change Value",
     "implementation_constraint": "IMC00033",
     "impact_fields": "topPanelPerfArea",
-    "formula": "(NUMBER(widthY)-1)*(NUMBER(hype)+50)/1000000*NUMBER(noOfSections)*NUMBER(bankFactor)",
+    "formula": "(NUMBER(widthY) - 1)*(NUMBER(hype)+50)/1000000*NUMBER(noOfSections)*NUMBER(bankFactor)",
     "sequence": 39,
-    "constraint": "(NUMBER(widthY)-1)*(NUMBER(hype)+50)/1000000*NUMBER(noOfSections)*NUMBER(bankFactor)"
+    "constraint": "(NUMBER(widthY) - 1)*(NUMBER(hype)+50)/1000000*NUMBER(noOfSections)*NUMBER(bankFactor)"
    }
   },
   {
@@ -12284,9 +12284,9 @@
     "type": "Change Value",
     "implementation_constraint": "IMC00033",
     "impact_fields": "topPanelInsulationArea",
-    "formula": "(NUMBER(widthY)-1)*NUMBER(frameDepth)*4/1000000*NUMBER(noOfSections)*NUMBER(bankFactor)",
+    "formula": "(NUMBER(widthY) - 1)*NUMBER(frameDepth)*4/1000000*NUMBER(noOfSections)*NUMBER(bankFactor)",
     "sequence": 41,
-    "constraint": "(NUMBER(widthY)-1)*NUMBER(frameDepth)*4/1000000*NUMBER(noOfSections)*NUMBER(bankFactor)"
+    "constraint": "(NUMBER(widthY) - 1)*NUMBER(frameDepth)*4/1000000*NUMBER(noOfSections)*NUMBER(bankFactor)"
    }
   },
   {
@@ -12359,9 +12359,9 @@
     "type": "Change Value",
     "implementation_constraint": "IMC00033",
     "impact_fields": "bladeArea",
-    "formula": "((NUMBER(widthY)-1)*(NUMBER(hype)+145)/1000000)*NUMBER(noOfBlades)*NUMBER(noOfSections)",
+    "formula": "((NUMBER(widthY) - 1)*(NUMBER(hype)+145)/1000000)*NUMBER(noOfBlades)*NUMBER(noOfSections)",
     "sequence": 46,
-    "constraint": "((NUMBER(widthY)-1)*(NUMBER(hype)+145)/1000000)*NUMBER(noOfBlades)*NUMBER(noOfSections)"
+    "constraint": "((NUMBER(widthY) - 1)*(NUMBER(hype)+145)/1000000)*NUMBER(noOfBlades)*NUMBER(noOfSections)"
    }
   },
   {
@@ -12404,9 +12404,9 @@
     "type": "Change Value",
     "implementation_constraint": "IMC00033",
     "impact_fields": "bladePerfArea",
-    "formula": "((NUMBER(widthY)-1)*(NUMBER(hype)+95)/1000000)*NUMBER(noOfBlades)*NUMBER(noOfSections)",
+    "formula": "((NUMBER(widthY) - 1)*(NUMBER(hype)+95)/1000000)*NUMBER(noOfBlades)*NUMBER(noOfSections)",
     "sequence": 49,
-    "constraint": "((NUMBER(widthY)-1)*(NUMBER(hype)+95)/1000000)*NUMBER(noOfBlades)*NUMBER(noOfSections)"
+    "constraint": "((NUMBER(widthY) - 1)*(NUMBER(hype)+95)/1000000)*NUMBER(noOfBlades)*NUMBER(noOfSections)"
    }
   },
   {
@@ -12434,9 +12434,9 @@
     "type": "Change Value",
     "implementation_constraint": "IMC00033",
     "impact_fields": "bladeInsulationArea",
-    "formula": "((NUMBER(widthY)-1)*((NUMBER(hype)+95)*2)*NUMBER(noOfBlades))/1000000*NUMBER(noOfSections)*NUMBER(bankFactor)",
+    "formula": "((NUMBER(widthY) - 1)*((NUMBER(hype)+95)*2)*NUMBER(noOfBlades))/1000000*NUMBER(noOfSections)*NUMBER(bankFactor)",
     "sequence": 51,
-    "constraint": "((NUMBER(widthY)-1)*((NUMBER(hype)+95)*2)*NUMBER(noOfBlades))/1000000*NUMBER(noOfSections)*NUMBER(bankFactor)"
+    "constraint": "((NUMBER(widthY) - 1)*((NUMBER(hype)+95)*2)*NUMBER(noOfBlades))/1000000*NUMBER(noOfSections)*NUMBER(bankFactor)"
    }
   },
   {
@@ -12494,9 +12494,9 @@
     "type": "Change Value",
     "implementation_constraint": "IMC00033",
     "impact_fields": "bottomPanelArea",
-    "formula": "NUMBER(topPanelArea)+NUMBER(topPanelPerfArea)+((NUMBER(lip)+NUMBER(frameDepth))*2*(NUMBER(widthY)-1)/1000000)",
+    "formula": "NUMBER(topPanelArea)+NUMBER(topPanelPerfArea)+((NUMBER(lip)+NUMBER(frameDepth))*2*(NUMBER(widthY) - 1)/1000000)",
     "sequence": 55,
-    "constraint": "NUMBER(topPanelArea)+NUMBER(topPanelPerfArea)+((NUMBER(lip)+NUMBER(frameDepth))*2*(NUMBER(widthY)-1)/1000000)"
+    "constraint": "NUMBER(topPanelArea)+NUMBER(topPanelPerfArea)+((NUMBER(lip)+NUMBER(frameDepth))*2*(NUMBER(widthY) - 1)/1000000)"
    }
   },
   {
@@ -12539,9 +12539,9 @@
     "type": "Change Value",
     "implementation_constraint": "IMC00033",
     "impact_fields": "bottomPanelInsulationArea",
-    "formula": "((NUMBER(widthY)-1)*((NUMBER(frameDepth)*4)+(NUMBER(lip)*2))/1000000)*NUMBER(noOfSections)*NUMBER(bankFactor)",
+    "formula": "((NUMBER(widthY) - 1)*((NUMBER(frameDepth)*4)+(NUMBER(lip)*2))/1000000)*NUMBER(noOfSections)*NUMBER(bankFactor)",
     "sequence": 58,
-    "constraint": "((NUMBER(widthY)-1)*((NUMBER(frameDepth)*4)+(NUMBER(lip)*2))/1000000)*NUMBER(noOfSections)*NUMBER(bankFactor)"
+    "constraint": "((NUMBER(widthY) - 1)*((NUMBER(frameDepth)*4)+(NUMBER(lip)*2))/1000000)*NUMBER(noOfSections)*NUMBER(bankFactor)"
    }
   },
   {
