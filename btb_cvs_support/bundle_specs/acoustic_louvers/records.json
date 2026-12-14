@@ -1,7 +1,7 @@
 {
  "bundle": "BUN12",
  "label": "Acoustic Louvers",
- "built_on": "cvsuae.localhost",
+ "built_on": "cvsuae.localhost; V4 workbook changes applied 2026-12-14 (apply_v4.py)",
  "records": [
   {
    "op": "ensure",
@@ -162,7 +162,7 @@
    "name": "BUN12",
    "doc": {
     "label": "Acoustic Louvers",
-    "export_template": "model,widthWi,heightHi,material,frameThickness,bladeThickness,perfThickness,infillType,constructionType,productFinish,colorCoating,packing,birdScreen,wallFrameAngleSize,extendedSil,externalSleeve,sleeveThickness,sleeveLength,aluminumFilter,connection,flangeAngleSize,msVertical,msHorizontal,tagRef,notes"
+    "export_template": "model,widthWi,heightHi,material,frameThickness,bladeThickness,perfThickness,infillType,constructionType,productFinish,colorCoating,packing,birdScreen,wallFrameAngleSize,extendedSil,externalSleeve,sleeveThickness,sleeveLength,aluminumFilter,connection,flangeAngleSize,msVertical,msHorizontal,tagRef,noteInput"
    }
   },
   {
@@ -3294,9 +3294,9 @@
    "doctype": "FTOCountryWiseCost",
    "name": "FTO00091",
    "doc": {
-    "item_code": "RAL 9010 Factor",
-    "product_name": "RAL 9010 Factor",
-    "boq_identifier": "RAL 9010 Factor (AXL)",
+    "item_code": "RAL 9010 - Pure White Factor",
+    "product_name": "RAL 9010 - Pure White Factor",
+    "boq_identifier": "RAL 9010 - Pure White Factor (AXL)",
     "custom_product_family_description": "Acoustic Louvers",
     "category": "Color Options",
     "cost": 1.0,
@@ -3319,159 +3319,9 @@
    "doctype": "FTOCountryWiseCost",
    "name": "FTO00092",
    "doc": {
-    "item_code": "RAL 9016 Factor",
-    "product_name": "RAL 9016 Factor",
-    "boq_identifier": "RAL 9016 Factor (AXL)",
-    "custom_product_family_description": "Acoustic Louvers",
-    "category": "Color Options",
-    "cost": 1.05,
-    "custom_cost_type": "Country Specific",
-    "bundles": [
-     {
-      "bundle": "BUN12"
-     }
-    ]
-   },
-   "site_costs": {
-    "UAE": 1.05,
-    "Qatar": 1.05,
-    "KSA": 1.05,
-    "Egypt": 1.05
-   }
-  },
-  {
-   "op": "insert",
-   "doctype": "FTOCountryWiseCost",
-   "name": "FTO00093",
-   "doc": {
-    "item_code": "RAL 9003 Factor",
-    "product_name": "RAL 9003 Factor",
-    "boq_identifier": "RAL 9003 Factor (AXL)",
-    "custom_product_family_description": "Acoustic Louvers",
-    "category": "Color Options",
-    "cost": 1.1,
-    "custom_cost_type": "Country Specific",
-    "bundles": [
-     {
-      "bundle": "BUN12"
-     }
-    ]
-   },
-   "site_costs": {
-    "UAE": 1.1,
-    "Qatar": 1.1,
-    "KSA": 1.1,
-    "Egypt": 1.1
-   }
-  },
-  {
-   "op": "insert",
-   "doctype": "FTOCountryWiseCost",
-   "name": "FTO00094",
-   "doc": {
-    "item_code": "RAL 9001 Factor",
-    "product_name": "RAL 9001 Factor",
-    "boq_identifier": "RAL 9001 Factor (AXL)",
-    "custom_product_family_description": "Acoustic Louvers",
-    "category": "Color Options",
-    "cost": 1.15,
-    "custom_cost_type": "Country Specific",
-    "bundles": [
-     {
-      "bundle": "BUN12"
-     }
-    ]
-   },
-   "site_costs": {
-    "UAE": 1.15,
-    "Qatar": 1.15,
-    "KSA": 1.15,
-    "Egypt": 1.15
-   }
-  },
-  {
-   "op": "insert",
-   "doctype": "FTOCountryWiseCost",
-   "name": "FTO00095",
-   "doc": {
-    "item_code": "RAL 1013 Factor",
-    "product_name": "RAL 1013 Factor",
-    "boq_identifier": "RAL 1013 Factor (AXL)",
-    "custom_product_family_description": "Acoustic Louvers",
-    "category": "Color Options",
-    "cost": 1.2,
-    "custom_cost_type": "Country Specific",
-    "bundles": [
-     {
-      "bundle": "BUN12"
-     }
-    ]
-   },
-   "site_costs": {
-    "UAE": 1.2,
-    "Qatar": 1.2,
-    "KSA": 1.2,
-    "Egypt": 1.2
-   }
-  },
-  {
-   "op": "insert",
-   "doctype": "FTOCountryWiseCost",
-   "name": "FTO00096",
-   "doc": {
-    "item_code": "RAL 1015 Factor",
-    "product_name": "RAL 1015 Factor",
-    "boq_identifier": "RAL 1015 Factor (AXL)",
-    "custom_product_family_description": "Acoustic Louvers",
-    "category": "Color Options",
-    "cost": 1.25,
-    "custom_cost_type": "Country Specific",
-    "bundles": [
-     {
-      "bundle": "BUN12"
-     }
-    ]
-   },
-   "site_costs": {
-    "UAE": 1.25,
-    "Qatar": 1.25,
-    "KSA": 1.25,
-    "Egypt": 1.25
-   }
-  },
-  {
-   "op": "insert",
-   "doctype": "FTOCountryWiseCost",
-   "name": "FTO00097",
-   "doc": {
-    "item_code": "RAL 1019 Factor",
-    "product_name": "RAL 1019 Factor",
-    "boq_identifier": "RAL 1019 Factor (AXL)",
-    "custom_product_family_description": "Acoustic Louvers",
-    "category": "Color Options",
-    "cost": 1.3,
-    "custom_cost_type": "Country Specific",
-    "bundles": [
-     {
-      "bundle": "BUN12"
-     }
-    ]
-   },
-   "site_costs": {
-    "UAE": 1.3,
-    "Qatar": 1.3,
-    "KSA": 1.3,
-    "Egypt": 1.3
-   }
-  },
-  {
-   "op": "insert",
-   "doctype": "FTOCountryWiseCost",
-   "name": "FTO00098",
-   "doc": {
-    "item_code": "RAL 1014 Factor",
-    "product_name": "RAL 1014 Factor",
-    "boq_identifier": "RAL 1014 Factor (AXL)",
+    "item_code": "RAL 7035 - Light Grey Factor",
+    "product_name": "RAL 7035 - Light Grey Factor",
+    "boq_identifier": "RAL 7035 - Light Grey Factor (AXL)",
     "custom_product_family_description": "Acoustic Louvers",
     "category": "Color Options",
     "cost": 1.35,
@@ -3492,11 +3342,161 @@
   {
    "op": "insert",
    "doctype": "FTOCountryWiseCost",
+   "name": "FTO00093",
+   "doc": {
+    "item_code": "RAL 9003 - Signal White Factor",
+    "product_name": "RAL 9003 - Signal White Factor",
+    "boq_identifier": "RAL 9003 - Signal White Factor (AXL)",
+    "custom_product_family_description": "Acoustic Louvers",
+    "category": "Color Options",
+    "cost": 1.05,
+    "custom_cost_type": "Country Specific",
+    "bundles": [
+     {
+      "bundle": "BUN12"
+     }
+    ]
+   },
+   "site_costs": {
+    "UAE": 1.05,
+    "Qatar": 1.05,
+    "KSA": 1.05,
+    "Egypt": 1.05
+   }
+  },
+  {
+   "op": "insert",
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00094",
+   "doc": {
+    "item_code": "RAL 9001 - Cream Factor",
+    "product_name": "RAL 9001 - Cream Factor",
+    "boq_identifier": "RAL 9001 - Cream Factor (AXL)",
+    "custom_product_family_description": "Acoustic Louvers",
+    "category": "Color Options",
+    "cost": 1.1,
+    "custom_cost_type": "Country Specific",
+    "bundles": [
+     {
+      "bundle": "BUN12"
+     }
+    ]
+   },
+   "site_costs": {
+    "UAE": 1.1,
+    "Qatar": 1.1,
+    "KSA": 1.1,
+    "Egypt": 1.1
+   }
+  },
+  {
+   "op": "insert",
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00095",
+   "doc": {
+    "item_code": "RAL 1013 - Oyster White Factor",
+    "product_name": "RAL 1013 - Oyster White Factor",
+    "boq_identifier": "RAL 1013 - Oyster White Factor (AXL)",
+    "custom_product_family_description": "Acoustic Louvers",
+    "category": "Color Options",
+    "cost": 1.15,
+    "custom_cost_type": "Country Specific",
+    "bundles": [
+     {
+      "bundle": "BUN12"
+     }
+    ]
+   },
+   "site_costs": {
+    "UAE": 1.15,
+    "Qatar": 1.15,
+    "KSA": 1.15,
+    "Egypt": 1.15
+   }
+  },
+  {
+   "op": "insert",
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00096",
+   "doc": {
+    "item_code": "RAL 1015 - Light Ivory Factor",
+    "product_name": "RAL 1015 - Light Ivory Factor",
+    "boq_identifier": "RAL 1015 - Light Ivory Factor (AXL)",
+    "custom_product_family_description": "Acoustic Louvers",
+    "category": "Color Options",
+    "cost": 1.2,
+    "custom_cost_type": "Country Specific",
+    "bundles": [
+     {
+      "bundle": "BUN12"
+     }
+    ]
+   },
+   "site_costs": {
+    "UAE": 1.2,
+    "Qatar": 1.2,
+    "KSA": 1.2,
+    "Egypt": 1.2
+   }
+  },
+  {
+   "op": "insert",
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00097",
+   "doc": {
+    "item_code": "RAL 1019 - Grey Beige Factor",
+    "product_name": "RAL 1019 - Grey Beige Factor",
+    "boq_identifier": "RAL 1019 - Grey Beige Factor (AXL)",
+    "custom_product_family_description": "Acoustic Louvers",
+    "category": "Color Options",
+    "cost": 1.25,
+    "custom_cost_type": "Country Specific",
+    "bundles": [
+     {
+      "bundle": "BUN12"
+     }
+    ]
+   },
+   "site_costs": {
+    "UAE": 1.25,
+    "Qatar": 1.25,
+    "KSA": 1.25,
+    "Egypt": 1.25
+   }
+  },
+  {
+   "op": "insert",
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00098",
+   "doc": {
+    "item_code": "RAL 1014 - Ivory Factor",
+    "product_name": "RAL 1014 - Ivory Factor",
+    "boq_identifier": "RAL 1014 - Ivory Factor (AXL)",
+    "custom_product_family_description": "Acoustic Louvers",
+    "category": "Color Options",
+    "cost": 1.3,
+    "custom_cost_type": "Country Specific",
+    "bundles": [
+     {
+      "bundle": "BUN12"
+     }
+    ]
+   },
+   "site_costs": {
+    "UAE": 1.3,
+    "Qatar": 1.3,
+    "KSA": 1.3,
+    "Egypt": 1.3
+   }
+  },
+  {
+   "op": "insert",
+   "doctype": "FTOCountryWiseCost",
    "name": "FTO00099",
    "doc": {
-    "item_code": "RAL 7040 Factor",
-    "product_name": "RAL 7040 Factor",
-    "boq_identifier": "RAL 7040 Factor (AXL)",
+    "item_code": "RAL 7040 - Window Grey Factor",
+    "product_name": "RAL 7040 - Window Grey Factor",
+    "boq_identifier": "RAL 7040 - Window Grey Factor (AXL)",
     "custom_product_family_description": "Acoustic Louvers",
     "category": "Color Options",
     "cost": 1.4,
@@ -3519,9 +3519,9 @@
    "doctype": "FTOCountryWiseCost",
    "name": "FTO00100",
    "doc": {
-    "item_code": "RAL 7037 Factor",
-    "product_name": "RAL 7037 Factor",
-    "boq_identifier": "RAL 7037 Factor (AXL)",
+    "item_code": "RAL 7037 - Dusty Grey Factor",
+    "product_name": "RAL 7037 - Dusty Grey Factor",
+    "boq_identifier": "RAL 7037 - Dusty Grey Factor (AXL)",
     "custom_product_family_description": "Acoustic Louvers",
     "category": "Color Options",
     "cost": 1.45,
@@ -3544,9 +3544,9 @@
    "doctype": "FTOCountryWiseCost",
    "name": "FTO00101",
    "doc": {
-    "item_code": "RAL 7016 Factor",
-    "product_name": "RAL 7016 Factor",
-    "boq_identifier": "RAL 7016 Factor (AXL)",
+    "item_code": "RAL 7016 - Anthracite Grey Factor",
+    "product_name": "RAL 7016 - Anthracite Grey Factor",
+    "boq_identifier": "RAL 7016 - Anthracite Grey Factor (AXL)",
     "custom_product_family_description": "Acoustic Louvers",
     "category": "Color Options",
     "cost": 1.5,
@@ -3569,9 +3569,9 @@
    "doctype": "FTOCountryWiseCost",
    "name": "FTO00102",
    "doc": {
-    "item_code": "RAL 7024 Factor",
-    "product_name": "RAL 7024 Factor",
-    "boq_identifier": "RAL 7024 Factor (AXL)",
+    "item_code": "RAL 7024 - Graphite Grey Factor",
+    "product_name": "RAL 7024 - Graphite Grey Factor",
+    "boq_identifier": "RAL 7024 - Graphite Grey Factor (AXL)",
     "custom_product_family_description": "Acoustic Louvers",
     "category": "Color Options",
     "cost": 1.55,
@@ -3594,9 +3594,9 @@
    "doctype": "FTOCountryWiseCost",
    "name": "FTO00103",
    "doc": {
-    "item_code": "RAL 9005 Factor",
-    "product_name": "RAL 9005 Factor",
-    "boq_identifier": "RAL 9005 Factor (AXL)",
+    "item_code": "RAL 9005 - Jet Black Factor",
+    "product_name": "RAL 9005 - Jet Black Factor",
+    "boq_identifier": "RAL 9005 - Jet Black Factor (AXL)",
     "custom_product_family_description": "Acoustic Louvers",
     "category": "Color Options",
     "cost": 1.6,
@@ -3619,9 +3619,9 @@
    "doctype": "FTOCountryWiseCost",
    "name": "FTO00104",
    "doc": {
-    "item_code": "RAL 8017 Factor",
-    "product_name": "RAL 8017 Factor",
-    "boq_identifier": "RAL 8017 Factor (AXL)",
+    "item_code": "RAL 8017 - Chocolate Brown Factor",
+    "product_name": "RAL 8017 - Chocolate Brown Factor",
+    "boq_identifier": "RAL 8017 - Chocolate Brown Factor (AXL)",
     "custom_product_family_description": "Acoustic Louvers",
     "category": "Color Options",
     "cost": 1.65,
@@ -3644,9 +3644,9 @@
    "doctype": "FTOCountryWiseCost",
    "name": "FTO00105",
    "doc": {
-    "item_code": "RAL 8019 Factor",
-    "product_name": "RAL 8019 Factor",
-    "boq_identifier": "RAL 8019 Factor (AXL)",
+    "item_code": "RAL 8019 - Grey Brown Factor",
+    "product_name": "RAL 8019 - Grey Brown Factor",
+    "boq_identifier": "RAL 8019 - Grey Brown Factor (AXL)",
     "custom_product_family_description": "Acoustic Louvers",
     "category": "Color Options",
     "cost": 1.7,
@@ -3669,9 +3669,9 @@
    "doctype": "FTOCountryWiseCost",
    "name": "FTO00106",
    "doc": {
-    "item_code": "RAL 8028 Factor",
-    "product_name": "RAL 8028 Factor",
-    "boq_identifier": "RAL 8028 Factor (AXL)",
+    "item_code": "RAL 8028 - Terra Brown Factor",
+    "product_name": "RAL 8028 - Terra Brown Factor",
+    "boq_identifier": "RAL 8028 - Terra Brown Factor (AXL)",
     "custom_product_family_description": "Acoustic Louvers",
     "category": "Color Options",
     "cost": 1.75,
@@ -3694,9 +3694,9 @@
    "doctype": "FTOCountryWiseCost",
    "name": "FTO00107",
    "doc": {
-    "item_code": "RAL 9006 Factor",
-    "product_name": "RAL 9006 Factor",
-    "boq_identifier": "RAL 9006 Factor (AXL)",
+    "item_code": "RAL 9006 - White Aluminium Factor",
+    "product_name": "RAL 9006 - White Aluminium Factor",
+    "boq_identifier": "RAL 9006 - White Aluminium Factor (AXL)",
     "custom_product_family_description": "Acoustic Louvers",
     "category": "Color Options",
     "cost": 1.8,
@@ -3719,9 +3719,9 @@
    "doctype": "FTOCountryWiseCost",
    "name": "FTO00108",
    "doc": {
-    "item_code": "RAL 9007 Factor",
-    "product_name": "RAL 9007 Factor",
-    "boq_identifier": "RAL 9007 Factor (AXL)",
+    "item_code": "RAL 9007 - Grey Aluminium Factor",
+    "product_name": "RAL 9007 - Grey Aluminium Factor",
+    "boq_identifier": "RAL 9007 - Grey Aluminium Factor (AXL)",
     "custom_product_family_description": "Acoustic Louvers",
     "category": "Color Options",
     "cost": 1.85,
@@ -3744,9 +3744,9 @@
    "doctype": "FTOCountryWiseCost",
    "name": "FTO00109",
    "doc": {
-    "item_code": "RAL 6005 Factor",
-    "product_name": "RAL 6005 Factor",
-    "boq_identifier": "RAL 6005 Factor (AXL)",
+    "item_code": "RAL 6005 - Moss Green Factor",
+    "product_name": "RAL 6005 - Moss Green Factor",
+    "boq_identifier": "RAL 6005 - Moss Green Factor (AXL)",
     "custom_product_family_description": "Acoustic Louvers",
     "category": "Color Options",
     "cost": 1.9,
@@ -3769,9 +3769,9 @@
    "doctype": "FTOCountryWiseCost",
    "name": "FTO00110",
    "doc": {
-    "item_code": "RAL 6009 Factor",
-    "product_name": "RAL 6009 Factor",
-    "boq_identifier": "RAL 6009 Factor (AXL)",
+    "item_code": "RAL 6009 - Fir Green Factor",
+    "product_name": "RAL 6009 - Fir Green Factor",
+    "boq_identifier": "RAL 6009 - Fir Green Factor (AXL)",
     "custom_product_family_description": "Acoustic Louvers",
     "category": "Color Options",
     "cost": 1.95,
@@ -3794,9 +3794,9 @@
    "doctype": "FTOCountryWiseCost",
    "name": "FTO00111",
    "doc": {
-    "item_code": "RAL 5010 Factor",
-    "product_name": "RAL 5010 Factor",
-    "boq_identifier": "RAL 5010 Factor (AXL)",
+    "item_code": "RAL 5010 - Gentian Blue Factor",
+    "product_name": "RAL 5010 - Gentian Blue Factor",
+    "boq_identifier": "RAL 5010 - Gentian Blue Factor (AXL)",
     "custom_product_family_description": "Acoustic Louvers",
     "category": "Color Options",
     "cost": 2.0,
@@ -3819,9 +3819,9 @@
    "doctype": "FTOCountryWiseCost",
    "name": "FTO00112",
    "doc": {
-    "item_code": "RAL 3003 Factor",
-    "product_name": "RAL 3003 Factor",
-    "boq_identifier": "RAL 3003 Factor (AXL)",
+    "item_code": "RAL 3003 - Ruby Red Factor",
+    "product_name": "RAL 3003 - Ruby Red Factor",
+    "boq_identifier": "RAL 3003 - Ruby Red Factor (AXL)",
     "custom_product_family_description": "Acoustic Louvers",
     "category": "Color Options",
     "cost": 2.05,
@@ -3844,9 +3844,9 @@
    "doctype": "FTOCountryWiseCost",
    "name": "FTO00113",
    "doc": {
-    "item_code": "RAL 3016 Factor",
-    "product_name": "RAL 3016 Factor",
-    "boq_identifier": "RAL 3016 Factor (AXL)",
+    "item_code": "RAL 3016 - Coral Red Factor",
+    "product_name": "RAL 3016 - Coral Red Factor",
+    "boq_identifier": "RAL 3016 - Coral Red Factor (AXL)",
     "custom_product_family_description": "Acoustic Louvers",
     "category": "Color Options",
     "cost": 2.1,
@@ -4953,7 +4953,7 @@
    "name": "FTI00148",
    "doc": {
     "feature_type": "FTY00023",
-    "value": "RAL 9010",
+    "value": "RAL 9010 - Pure White",
     "price_editable": 0,
     "override_notes": 0,
     "sequence": 1
@@ -4965,79 +4965,7 @@
    "name": "FTI00149",
    "doc": {
     "feature_type": "FTY00023",
-    "value": "RAL 9016",
-    "price_editable": 0,
-    "override_notes": 0,
-    "sequence": 2
-   }
-  },
-  {
-   "op": "insert",
-   "doctype": "BtbFeatureTypeItem",
-   "name": "FTI00150",
-   "doc": {
-    "feature_type": "FTY00023",
-    "value": "RAL 9003",
-    "price_editable": 0,
-    "override_notes": 0,
-    "sequence": 3
-   }
-  },
-  {
-   "op": "insert",
-   "doctype": "BtbFeatureTypeItem",
-   "name": "FTI00151",
-   "doc": {
-    "feature_type": "FTY00023",
-    "value": "RAL 9001",
-    "price_editable": 0,
-    "override_notes": 0,
-    "sequence": 4
-   }
-  },
-  {
-   "op": "insert",
-   "doctype": "BtbFeatureTypeItem",
-   "name": "FTI00152",
-   "doc": {
-    "feature_type": "FTY00023",
-    "value": "RAL 1013",
-    "price_editable": 0,
-    "override_notes": 0,
-    "sequence": 5
-   }
-  },
-  {
-   "op": "insert",
-   "doctype": "BtbFeatureTypeItem",
-   "name": "FTI00153",
-   "doc": {
-    "feature_type": "FTY00023",
-    "value": "RAL 1015",
-    "price_editable": 0,
-    "override_notes": 0,
-    "sequence": 6
-   }
-  },
-  {
-   "op": "insert",
-   "doctype": "BtbFeatureTypeItem",
-   "name": "FTI00154",
-   "doc": {
-    "feature_type": "FTY00023",
-    "value": "RAL 1019",
-    "price_editable": 0,
-    "override_notes": 0,
-    "sequence": 7
-   }
-  },
-  {
-   "op": "insert",
-   "doctype": "BtbFeatureTypeItem",
-   "name": "FTI00155",
-   "doc": {
-    "feature_type": "FTY00023",
-    "value": "RAL 1014",
+    "value": "RAL 7035 - Light Grey",
     "price_editable": 0,
     "override_notes": 0,
     "sequence": 8
@@ -5046,10 +4974,82 @@
   {
    "op": "insert",
    "doctype": "BtbFeatureTypeItem",
+   "name": "FTI00150",
+   "doc": {
+    "feature_type": "FTY00023",
+    "value": "RAL 9003 - Signal White",
+    "price_editable": 0,
+    "override_notes": 0,
+    "sequence": 2
+   }
+  },
+  {
+   "op": "insert",
+   "doctype": "BtbFeatureTypeItem",
+   "name": "FTI00151",
+   "doc": {
+    "feature_type": "FTY00023",
+    "value": "RAL 9001 - Cream",
+    "price_editable": 0,
+    "override_notes": 0,
+    "sequence": 3
+   }
+  },
+  {
+   "op": "insert",
+   "doctype": "BtbFeatureTypeItem",
+   "name": "FTI00152",
+   "doc": {
+    "feature_type": "FTY00023",
+    "value": "RAL 1013 - Oyster White",
+    "price_editable": 0,
+    "override_notes": 0,
+    "sequence": 4
+   }
+  },
+  {
+   "op": "insert",
+   "doctype": "BtbFeatureTypeItem",
+   "name": "FTI00153",
+   "doc": {
+    "feature_type": "FTY00023",
+    "value": "RAL 1015 - Light Ivory",
+    "price_editable": 0,
+    "override_notes": 0,
+    "sequence": 5
+   }
+  },
+  {
+   "op": "insert",
+   "doctype": "BtbFeatureTypeItem",
+   "name": "FTI00154",
+   "doc": {
+    "feature_type": "FTY00023",
+    "value": "RAL 1019 - Grey Beige",
+    "price_editable": 0,
+    "override_notes": 0,
+    "sequence": 6
+   }
+  },
+  {
+   "op": "insert",
+   "doctype": "BtbFeatureTypeItem",
+   "name": "FTI00155",
+   "doc": {
+    "feature_type": "FTY00023",
+    "value": "RAL 1014 - Ivory",
+    "price_editable": 0,
+    "override_notes": 0,
+    "sequence": 7
+   }
+  },
+  {
+   "op": "insert",
+   "doctype": "BtbFeatureTypeItem",
    "name": "FTI00156",
    "doc": {
     "feature_type": "FTY00023",
-    "value": "RAL 7040",
+    "value": "RAL 7040 - Window Grey",
     "price_editable": 0,
     "override_notes": 0,
     "sequence": 9
@@ -5061,7 +5061,7 @@
    "name": "FTI00157",
    "doc": {
     "feature_type": "FTY00023",
-    "value": "RAL 7037",
+    "value": "RAL 7037 - Dusty Grey",
     "price_editable": 0,
     "override_notes": 0,
     "sequence": 10
@@ -5073,7 +5073,7 @@
    "name": "FTI00158",
    "doc": {
     "feature_type": "FTY00023",
-    "value": "RAL 7016",
+    "value": "RAL 7016 - Anthracite Grey",
     "price_editable": 0,
     "override_notes": 0,
     "sequence": 11
@@ -5085,7 +5085,7 @@
    "name": "FTI00159",
    "doc": {
     "feature_type": "FTY00023",
-    "value": "RAL 7024",
+    "value": "RAL 7024 - Graphite Grey",
     "price_editable": 0,
     "override_notes": 0,
     "sequence": 12
@@ -5097,7 +5097,7 @@
    "name": "FTI00160",
    "doc": {
     "feature_type": "FTY00023",
-    "value": "RAL 9005",
+    "value": "RAL 9005 - Jet Black",
     "price_editable": 0,
     "override_notes": 0,
     "sequence": 13
@@ -5109,7 +5109,7 @@
    "name": "FTI00161",
    "doc": {
     "feature_type": "FTY00023",
-    "value": "RAL 8017",
+    "value": "RAL 8017 - Chocolate Brown",
     "price_editable": 0,
     "override_notes": 0,
     "sequence": 14
@@ -5121,7 +5121,7 @@
    "name": "FTI00162",
    "doc": {
     "feature_type": "FTY00023",
-    "value": "RAL 8019",
+    "value": "RAL 8019 - Grey Brown",
     "price_editable": 0,
     "override_notes": 0,
     "sequence": 15
@@ -5133,7 +5133,7 @@
    "name": "FTI00163",
    "doc": {
     "feature_type": "FTY00023",
-    "value": "RAL 8028",
+    "value": "RAL 8028 - Terra Brown",
     "price_editable": 0,
     "override_notes": 0,
     "sequence": 16
@@ -5145,7 +5145,7 @@
    "name": "FTI00164",
    "doc": {
     "feature_type": "FTY00023",
-    "value": "RAL 9006",
+    "value": "RAL 9006 - White Aluminium",
     "price_editable": 0,
     "override_notes": 0,
     "sequence": 17
@@ -5157,7 +5157,7 @@
    "name": "FTI00165",
    "doc": {
     "feature_type": "FTY00023",
-    "value": "RAL 9007",
+    "value": "RAL 9007 - Grey Aluminium",
     "price_editable": 0,
     "override_notes": 0,
     "sequence": 18
@@ -5169,7 +5169,7 @@
    "name": "FTI00166",
    "doc": {
     "feature_type": "FTY00023",
-    "value": "RAL 6005",
+    "value": "RAL 6005 - Moss Green",
     "price_editable": 0,
     "override_notes": 0,
     "sequence": 19
@@ -5181,7 +5181,7 @@
    "name": "FTI00167",
    "doc": {
     "feature_type": "FTY00023",
-    "value": "RAL 6009",
+    "value": "RAL 6009 - Fir Green",
     "price_editable": 0,
     "override_notes": 0,
     "sequence": 20
@@ -5193,7 +5193,7 @@
    "name": "FTI00168",
    "doc": {
     "feature_type": "FTY00023",
-    "value": "RAL 5010",
+    "value": "RAL 5010 - Gentian Blue",
     "price_editable": 0,
     "override_notes": 0,
     "sequence": 21
@@ -5205,7 +5205,7 @@
    "name": "FTI00169",
    "doc": {
     "feature_type": "FTY00023",
-    "value": "RAL 3003",
+    "value": "RAL 3003 - Ruby Red",
     "price_editable": 0,
     "override_notes": 0,
     "sequence": 22
@@ -5217,7 +5217,7 @@
    "name": "FTI00170",
    "doc": {
     "feature_type": "FTY00023",
-    "value": "RAL 3016",
+    "value": "RAL 3016 - Coral Red",
     "price_editable": 0,
     "override_notes": 0,
     "sequence": 23
@@ -8693,8 +8693,22 @@
    "doctype": "BtbFeature",
    "name": "FTR00075",
    "doc": {
-    "label": "Notes",
+    "label": "Notes (printed)",
     "field": "notes",
+    "control_type": "Textbox",
+    "structure": "STR00008",
+    "sequence": 2,
+    "settings": "{}",
+    "feature_types": []
+   }
+  },
+  {
+   "op": "insert",
+   "doctype": "BtbFeature",
+   "name": "FTR00209",
+   "doc": {
+    "label": "Notes",
+    "field": "noteInput",
     "control_type": "Textbox",
     "structure": "STR00008",
     "sequence": 2,
@@ -11146,7 +11160,7 @@
     "result": 1,
     "type": "Disable Field",
     "implementation_constraint": "IMC00021",
-    "impact_fields": "modelDescription",
+    "impact_fields": "modelDescription,notes",
     "sequence": 15
    }
   },
@@ -11174,6 +11188,19 @@
     "implementation_constraint": "IMC00021",
     "impact_fields": "model,material,frameThickness,bladeThickness,perfThickness,infillType,constructionType,productFinish,colorCoating,packing,birdScreen,wallFrameAngleSize,extendedSil,externalSleeve,sleeveThickness,sleeveLength,aluminumFilter,connection,flangeAngleSize,msVertical,msHorizontal,modelItem,countryWiseCost,product,bladeRow,connMaterial,perfSheetLookup,flangeAngleLookup,cornerLookup,birdScreenLookup,wallFrameAngleLookup,colorFactorLookup",
     "sequence": 17
+   }
+  },
+  {
+   "op": "insert",
+   "doctype": "BtbImplementationConstraintAction",
+   "name": "axl4v00001",
+   "doc": {
+    "active": 1,
+    "result": 1,
+    "type": "Hide Field",
+    "implementation_constraint": "IMC00021",
+    "impact_fields": "notes",
+    "sequence": 18
    }
   },
   {
@@ -11533,7 +11560,7 @@
    "doc": {
     "active": 1,
     "bundle": "BUN12",
-    "label": "Table and cost lookups (blade row: section height rounded up to 100 mm)",
+    "label": "Table and cost lookups (blade row: section height rounded up to 50 mm)",
     "result": 0,
     "constraint": "(COUNT(model) > 0) && (COUNT(material) > 0) && (NUMBER(heightHi) > 0)",
     "formula": "(COUNT(model) > 0) && (COUNT(material) > 0) && (NUMBER(heightHi) > 0)",
@@ -11550,9 +11577,9 @@
     "type": "Include Value",
     "implementation_constraint": "IMC00032",
     "impact_fields": "bladeRow",
-    "formula": "EVALUATE(' var n = Math.ceil(Math.round(input.arg1/input.arg2*1000000)/1000000); return String(Math.ceil(Math.round(input.arg1/n*1000)/1000/100)*100); ', NUMBER(heightHi), CFLOAT(OBJECTATTRIBUTEF(model,'max_single_section_height')))",
+    "formula": "EVALUATE(' var n = Math.ceil(Math.round(input.arg1/input.arg2*1000000)/1000000); return String(Math.ceil(Math.round(input.arg1/n*1000)/1000/50)*50); ', NUMBER(heightHi), CFLOAT(OBJECTATTRIBUTEF(model,'max_single_section_height')))",
     "sequence": 1,
-    "constraint": "EVALUATE(' var n = Math.ceil(Math.round(input.arg1/input.arg2*1000000)/1000000); return String(Math.ceil(Math.round(input.arg1/n*1000)/1000/100)*100); ', NUMBER(heightHi), CFLOAT(OBJECTATTRIBUTEF(model,'max_single_section_height')))"
+    "constraint": "EVALUATE(' var n = Math.ceil(Math.round(input.arg1/input.arg2*1000000)/1000000); return String(Math.ceil(Math.round(input.arg1/n*1000)/1000/50)*50); ', NUMBER(heightHi), CFLOAT(OBJECTATTRIBUTEF(model,'max_single_section_height')))"
    }
   },
   {
@@ -11984,9 +12011,9 @@
     "type": "Change Value",
     "implementation_constraint": "IMC00033",
     "impact_fields": "msVerticalLength",
-    "formula": "IIF(((COUNT(msVertical) == 0) || (CONTAINS(msVertical,'$[FTI00219]'))),0,(NUMBER(widthSections) - 1)*NUMBER(heightX)/1000)",
+    "formula": "IIF(((COUNT(msVertical) == 0) || (CONTAINS(msVertical,'$[FTI00219]'))),0,(NUMBER(widthSections) - 1)*NUMBER(heightHi)/1000)",
     "sequence": 21,
-    "constraint": "IIF(((COUNT(msVertical) == 0) || (CONTAINS(msVertical,'$[None]'))),0,(NUMBER(widthSections) - 1)*NUMBER(heightX)/1000)"
+    "constraint": "IIF(((COUNT(msVertical) == 0) || (CONTAINS(msVertical,'$[None]'))),0,(NUMBER(widthSections) - 1)*NUMBER(heightHi)/1000)"
    }
   },
   {
@@ -11999,9 +12026,9 @@
     "type": "Change Value",
     "implementation_constraint": "IMC00033",
     "impact_fields": "msHorizontalLength",
-    "formula": "IIF(((COUNT(msHorizontal) == 0) || (CONTAINS(msHorizontal,'$[FTI00224]'))),0,IIF(CONTAINS(msHorizontal,'$[FTI00225]','$[FTI00226]'),(NUMBER(heightSections) - 1)*NUMBER(widthY)/1000,IIF(CONTAINS(msHorizontal,'$[FTI00227]'),(((NUMBER(heightSections) - 1)*NUMBER(widthY))/400+1)*(100/1000),(((NUMBER(heightSections) - 1)*NUMBER(widthY))/400+1)*(100/1000)*2)))",
+    "formula": "IIF(((COUNT(msHorizontal) == 0) || (CONTAINS(msHorizontal,'$[FTI00224]'))),0,IIF(CONTAINS(msHorizontal,'$[FTI00225]','$[FTI00226]'),(NUMBER(heightSections) - 1)*NUMBER(widthWi)/1000,IIF(CONTAINS(msHorizontal,'$[FTI00227]'),(NUMBER(heightSections) - 1)*(EVALUATE(' return Math.ceil(Math.round(input.arg1/input.arg2*1000000)/1000000); ', NUMBER(widthWi), 400)+1)*0.1,(NUMBER(heightSections) - 1)*(EVALUATE(' return Math.ceil(Math.round(input.arg1/input.arg2*1000000)/1000000); ', NUMBER(widthWi), 400)+1)*0.1*2)))",
     "sequence": 22,
-    "constraint": "IIF(((COUNT(msHorizontal) == 0) || (CONTAINS(msHorizontal,'$[None]'))),0,IIF(CONTAINS(msHorizontal,'$[Flat Bar]','$[U Channel]'),(NUMBER(heightSections) - 1)*NUMBER(widthY)/1000,IIF(CONTAINS(msHorizontal,'$[Mounting Clip-Flat]'),(((NUMBER(heightSections) - 1)*NUMBER(widthY))/400+1)*(100/1000),(((NUMBER(heightSections) - 1)*NUMBER(widthY))/400+1)*(100/1000)*2)))"
+    "constraint": "IIF(((COUNT(msHorizontal) == 0) || (CONTAINS(msHorizontal,'$[None]'))),0,IIF(CONTAINS(msHorizontal,'$[Flat Bar]','$[U Channel]'),(NUMBER(heightSections) - 1)*NUMBER(widthWi)/1000,IIF(CONTAINS(msHorizontal,'$[Mounting Clip-Flat]'),(NUMBER(heightSections) - 1)*(EVALUATE(' return Math.ceil(Math.round(input.arg1/input.arg2*1000000)/1000000); ', NUMBER(widthWi), 400)+1)*0.1,(NUMBER(heightSections) - 1)*(EVALUATE(' return Math.ceil(Math.round(input.arg1/input.arg2*1000000)/1000000); ', NUMBER(widthWi), 400)+1)*0.1*2)))"
    }
   },
   {
@@ -12329,9 +12356,9 @@
     "type": "Change Value",
     "implementation_constraint": "IMC00033",
     "impact_fields": "bladeHeightLookup",
-    "formula": "EVALUATE(' return Math.ceil(Math.round(input.arg1*1000)/1000/100)*100; ', NUMBER(heightX))",
+    "formula": "EVALUATE(' return Math.ceil(Math.round(input.arg1*1000)/1000/50)*50; ', NUMBER(heightX))",
     "sequence": 44,
-    "constraint": "EVALUATE(' return Math.ceil(Math.round(input.arg1*1000)/1000/100)*100; ', NUMBER(heightX))"
+    "constraint": "EVALUATE(' return Math.ceil(Math.round(input.arg1*1000)/1000/50)*50; ', NUMBER(heightX))"
    }
   },
   {
@@ -12494,9 +12521,9 @@
     "type": "Change Value",
     "implementation_constraint": "IMC00033",
     "impact_fields": "bottomPanelArea",
-    "formula": "NUMBER(topPanelArea)+NUMBER(topPanelPerfArea)+((NUMBER(lip)+NUMBER(frameDepth))*2*(NUMBER(widthY) - 1)/1000000)",
+    "formula": "NUMBER(topPanelArea)+NUMBER(topPanelPerfArea)+((NUMBER(lip)+NUMBER(frameDepth))*2*(NUMBER(widthY) - 1)/1000000)*NUMBER(noOfSections)",
     "sequence": 55,
-    "constraint": "NUMBER(topPanelArea)+NUMBER(topPanelPerfArea)+((NUMBER(lip)+NUMBER(frameDepth))*2*(NUMBER(widthY) - 1)/1000000)"
+    "constraint": "NUMBER(topPanelArea)+NUMBER(topPanelPerfArea)+((NUMBER(lip)+NUMBER(frameDepth))*2*(NUMBER(widthY) - 1)/1000000)*NUMBER(noOfSections)"
    }
   },
   {
@@ -12764,9 +12791,9 @@
     "type": "Change Value",
     "implementation_constraint": "IMC00033",
     "impact_fields": "wallFrameSheetWeight",
-    "formula": "IIF((TEXT(wallFrameType) == 'Sheet'),NUMBER(wallFrameSize)*2*NUMBER(wallFrameThickness)*NUMBER(wallFrameLength)*NUMBER(materialDensity)/1000,0)",
+    "formula": "IIF((TEXT(wallFrameType) == 'Sheet'),(NUMBER(wallFrameSize)+EVALUATE(' return parseFloat(String(input.arg1).substr(9,2)); ', SELECTEDVALUE(wallFrameAngleSize)))*NUMBER(wallFrameThickness)*NUMBER(wallFrameLength)*NUMBER(materialDensity)/1000,0)",
     "sequence": 73,
-    "constraint": "IIF((TEXT(wallFrameType) == 'Sheet'),NUMBER(wallFrameSize)*2*NUMBER(wallFrameThickness)*NUMBER(wallFrameLength)*NUMBER(materialDensity)/1000,0)"
+    "constraint": "IIF((TEXT(wallFrameType) == 'Sheet'),(NUMBER(wallFrameSize)+EVALUATE(' return parseFloat(String(input.arg1).substr(9,2)); ', SELECTEDVALUE(wallFrameAngleSize)))*NUMBER(wallFrameThickness)*NUMBER(wallFrameLength)*NUMBER(materialDensity)/1000,0)"
    }
   },
   {
@@ -12914,9 +12941,9 @@
     "type": "Change Value",
     "implementation_constraint": "IMC00033",
     "impact_fields": "coatingArea",
-    "formula": "2*NUMBER(noOfSections)*(NUMBER(widthY)*NUMBER(heightX)+NUMBER(frameDepth)*(NUMBER(widthY)+NUMBER(heightX)))/1000000+(NUMBER(extendedSilArea)*2)",
+    "formula": "IIF(CONTAINS(productFinish,'$[FTI00143]'),0,2*NUMBER(noOfSections)*(NUMBER(widthY)*NUMBER(heightX)+NUMBER(frameDepth)*(NUMBER(widthY)+NUMBER(heightX)))/1000000+(NUMBER(extendedSilArea)*2))",
     "sequence": 83,
-    "constraint": "2*NUMBER(noOfSections)*(NUMBER(widthY)*NUMBER(heightX)+NUMBER(frameDepth)*(NUMBER(widthY)+NUMBER(heightX)))/1000000+(NUMBER(extendedSilArea)*2)"
+    "constraint": "IIF(CONTAINS(productFinish,'$[Mill]'),0,2*NUMBER(noOfSections)*(NUMBER(widthY)*NUMBER(heightX)+NUMBER(frameDepth)*(NUMBER(widthY)+NUMBER(heightX)))/1000000+(NUMBER(extendedSilArea)*2))"
    }
   },
   {
@@ -13049,9 +13076,9 @@
     "type": "Change Value",
     "implementation_constraint": "IMC00033",
     "impact_fields": "sleeveProcessingMinutes",
-    "formula": "IIF(CONTAINS(externalSleeve,'$[FTV245]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[FTI00356]','cost'))+NUMBER(sleeveArea)*CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[FTI00357]','cost')),0)",
+    "formula": "IIF(CONTAINS(externalSleeve,'$[FTV245]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[FTI00356]','cost'))*NUMBER(noOfSections)+NUMBER(sleeveArea)*CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[FTI00357]','cost')),0)",
     "sequence": 92,
-    "constraint": "IIF(CONTAINS(externalSleeve,'$[Yes]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Fixed Sleeve Minutes (AXL)]','cost'))+NUMBER(sleeveArea)*CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Variable Sleeve Minutes (AXL)]','cost')),0)"
+    "constraint": "IIF(CONTAINS(externalSleeve,'$[Yes]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Fixed Sleeve Minutes (AXL)]','cost'))*NUMBER(noOfSections)+NUMBER(sleeveArea)*CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Variable Sleeve Minutes (AXL)]','cost')),0)"
    }
   },
   {
@@ -13094,9 +13121,9 @@
     "type": "Change Value",
     "implementation_constraint": "IMC00033",
     "impact_fields": "weldingCost",
-    "formula": "NUMBER(noOfSections)*(4*NUMBER(frameDepth)+NUMBER(hype)*NUMBER(noOfBlades))/1000*IIF((TEXT(materialCalc) == 'AL'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[FTI00349]','cost')),IIF((TEXT(materialCalc) == 'SS'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[FTI00351]','cost')),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[FTI00350]','cost'))))",
+    "formula": "IIF(CONTAINS(constructionType,'$[FTI00142]'),NUMBER(noOfSections)*(4*NUMBER(frameDepth)+NUMBER(hype)*NUMBER(noOfBlades))/1000*IIF((TEXT(materialCalc) == 'AL'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[FTI00349]','cost')),IIF((TEXT(materialCalc) == 'SS'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[FTI00351]','cost')),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[FTI00350]','cost')))),0)",
     "sequence": 95,
-    "constraint": "NUMBER(noOfSections)*(4*NUMBER(frameDepth)+NUMBER(hype)*NUMBER(noOfBlades))/1000*IIF((TEXT(materialCalc) == 'AL'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[AL Welding Cost (AXL)]','cost')),IIF((TEXT(materialCalc) == 'SS'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[SS Welding Cost (AXL)]','cost')),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[GI Welding Cost (AXL)]','cost'))))"
+    "constraint": "IIF(CONTAINS(constructionType,'$[Welded]'),NUMBER(noOfSections)*(4*NUMBER(frameDepth)+NUMBER(hype)*NUMBER(noOfBlades))/1000*IIF((TEXT(materialCalc) == 'AL'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[AL Welding Cost (AXL)]','cost')),IIF((TEXT(materialCalc) == 'SS'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[SS Welding Cost (AXL)]','cost')),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[GI Welding Cost (AXL)]','cost')))),0)"
    }
   },
   {
@@ -13170,9 +13197,9 @@
     "type": "Change Value",
     "implementation_constraint": "IMC00033",
     "impact_fields": "productDescription",
-    "formula": "CONCAT('W:',NUMBER(widthWi),' H:',NUMBER(heightHi),' - ',SELECTEDVALUE(material),' ',SELECTEDVALUE(model),' ',TEXT(modelDescription),' - ',SELECTEDVALUE(productFinish),IIF(CONTAINS(productFinish,'$[FTI00143]'),'',CONCAT(' ',SELECTEDVALUE(colorCoating))))",
+    "formula": "CONCAT('W:',NUMBER(widthWi),' H:',NUMBER(heightHi),' L:',IIF((NUMBER(externalSleeveLength) > 0),NUMBER(externalSleeveLength),NUMBER(frameDepth)),' - ',SELECTEDVALUE(material),' ',TEXT(modelDescription),' - ',SELECTEDVALUE(productFinish),IIF(CONTAINS(productFinish,'$[FTI00143]'),'',CONCAT(' ',EVALUATE(' return String(input.arg1).split(\" - \")[0]; ', SELECTEDVALUE(colorCoating)))))",
     "sequence": 100,
-    "constraint": "CONCAT('W:',NUMBER(widthWi),' H:',NUMBER(heightHi),' - ',SELECTEDVALUE(material),' ',SELECTEDVALUE(model),' ',TEXT(modelDescription),' - ',SELECTEDVALUE(productFinish),IIF(CONTAINS(productFinish,'$[Mill]'),'',CONCAT(' ',SELECTEDVALUE(colorCoating))))"
+    "constraint": "CONCAT('W:',NUMBER(widthWi),' H:',NUMBER(heightHi),' L:',IIF((NUMBER(externalSleeveLength) > 0),NUMBER(externalSleeveLength),NUMBER(frameDepth)),' - ',SELECTEDVALUE(material),' ',TEXT(modelDescription),' - ',SELECTEDVALUE(productFinish),IIF(CONTAINS(productFinish,'$[Mill]'),'',CONCAT(' ',EVALUATE(' return String(input.arg1).split(\" - \")[0]; ', SELECTEDVALUE(colorCoating)))))"
    }
   },
   {
@@ -13187,6 +13214,21 @@
     "formula": "TEXT(productDescription)",
     "sequence": 101,
     "constraint": "TEXT(productDescription)"
+   }
+  },
+  {
+   "op": "insert",
+   "doctype": "BtbImplementationConstraintAction",
+   "name": "axl4v00002",
+   "doc": {
+    "active": 1,
+    "result": 1,
+    "type": "Change Value",
+    "implementation_constraint": "IMC00033",
+    "impact_fields": "notes",
+    "sequence": 102,
+    "formula": "EVALUATE(' var n = Math.round(input.arg3); var s = \"\"; if (n > 1) s = Math.round(input.arg1) + \" X \" + Math.round(input.arg2) + \" - \" + n + \" Sections\"; var u = input.arg4; if (u === undefined) u = \"\"; if (u === null) u = \"\"; u = String(u).trim(); if (u == \"undefined\") u = \"\"; if (s == \"\") return u; if (u == \"\") return s; return s + String.fromCharCode(10) + u; ', NUMBER(widthY), NUMBER(heightX), NUMBER(noOfSections), TEXT(noteInput))",
+    "constraint": "EVALUATE(' var n = Math.round(input.arg3); var s = \"\"; if (n > 1) s = Math.round(input.arg1) + \" X \" + Math.round(input.arg2) + \" - \" + n + \" Sections\"; var u = input.arg4; if (u === undefined) u = \"\"; if (u === null) u = \"\"; u = String(u).trim(); if (u == \"undefined\") u = \"\"; if (s == \"\") return u; if (u == \"\") return s; return s + String.fromCharCode(10) + u; ', NUMBER(widthY), NUMBER(heightX), NUMBER(noOfSections), TEXT(noteInput))"
    }
   },
   {
@@ -15602,6 +15644,90 @@
       "value": "25mm"
      }
     ]
+   }
+  },
+  {
+   "op": "insert",
+   "doctype": "BOQ Rule",
+   "name": "BOQ-AXL-00018",
+   "doc": {
+    "product_family": "AXL",
+    "active": 1,
+    "sequence": 180,
+    "condition_logic": "and",
+    "conditions": [
+     {
+      "field": "wallFrameType",
+      "operator": "eq",
+      "value": "RSA"
+     }
+    ],
+    "dimensions": [
+     {
+      "field": "wallFrameAngleLookup",
+      "value_format": "As is"
+     }
+    ],
+    "source_type": "Sourced",
+    "aggregate": "{\"logic\": \"SUM\", \"aggregate\": [{\"logic\": \"MUL\", \"fields\": [\"wallFrameLength\", \"cartQty\"]}]}",
+    "identifier_template": "{wallFrameAngleLookup}"
+   }
+  },
+  {
+   "op": "insert",
+   "doctype": "BOQ Rule",
+   "name": "BOQ-AXL-00019",
+   "doc": {
+    "product_family": "AXL",
+    "active": 1,
+    "sequence": 190,
+    "condition_logic": "and",
+    "conditions": [
+     {
+      "field": "wallFrameType",
+      "operator": "eq",
+      "value": "Sheet"
+     }
+    ],
+    "dimensions": [
+     {
+      "field": "material",
+      "value_format": "As is",
+      "value_order": "GI,SS304L,SS316L,AL,ALAN"
+     }
+    ],
+    "source_type": "Templated",
+    "aggregate": "{\"logic\": \"SUM\", \"aggregate\": [{\"logic\": \"MUL\", \"fields\": [\"wallFrameSheetWeight\", \"cartQty\"]}]}",
+    "identifier_template": "{material} Wall Frame Sheet 2.0",
+    "uom": "Kg"
+   }
+  },
+  {
+   "op": "insert",
+   "doctype": "BOQ Rule",
+   "name": "BOQ-AXL-00020",
+   "doc": {
+    "product_family": "AXL",
+    "active": 1,
+    "sequence": 200,
+    "condition_logic": "and",
+    "conditions": [],
+    "dimensions": [
+     {
+      "field": "material",
+      "value_format": "As is",
+      "value_order": "GI,SS304L,SS316L,AL,ALAN"
+     },
+     {
+      "field": "msVertical|msHorizontal",
+      "value_format": "As is",
+      "value_order": "Flat Bar,L Angle,U Channel,Tube,Mounting Clip-Flat,Mounting Clip-L"
+     }
+    ],
+    "source_type": "Templated",
+    "aggregate": "{\"logic\": \"SUM\", \"aggregate\": [{\"slot\": \"msVertical\", \"logic\": \"MUL\", \"fields\": [\"msVerticalLength\", \"cartQty\"]}, {\"slot\": \"msHorizontal\", \"logic\": \"MUL\", \"fields\": [\"msHorizontalLength\", \"cartQty\"]}]}",
+    "identifier_template": "{material} Multi-Section {msVertical|msHorizontal}",
+    "uom": "m"
    }
   }
  ]

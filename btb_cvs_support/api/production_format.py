@@ -198,7 +198,34 @@ def execFormula( formulae):
     match = re.search(pattern, formulae)
     return match.group(1).split(splitstring) if match else []
 
+def axlNumber(features, key):
+    try:
+        return float(features[key]['value'])
+    except (KeyError, TypeError, ValueError):
+        return 0.0
+
+def axlValue(features, key):
+    """Acoustic Louvers columns that combine fields (customer's V4 Production Sheet); None = not an AXL key."""
+    value = lambda k: features[k]['value'] if k in features and features[k]['value'] not in (None, '') else ''
+    if(key == 'axlSectionCutSize'):
+        return f"{round(axlNumber(features, 'widthY'))} x {round(axlNumber(features, 'heightX'))}"
+    if(key == 'axlExternalSleeve'):
+        if(value('externalSleeve') != 'Yes'): return 'No'
+        return f"{value('sleeveLength')} x {value('sleeveThickness')}mm"
+    if(key == 'axlConnection'):
+        if(value('connection') in ('', 'None')): return 'None'
+        return f"{value('connection')} {value('flangeAngleSize')}mm"
+    if(key == 'axlInfillArea'):
+        area = sum(axlNumber(features, k) for k in ('topPanelInsulationArea', 'bladeInsulationArea', 'bottomPanelInsulationArea'))
+        return area * axlNumber(features, 'cartQty')
+    if(key == 'axlFlangeAngleLength'):
+        return (axlNumber(features, 'flangeLength') + axlNumber(features, 'angleLength')) * axlNumber(features, 'cartQty')
+    return None
+
 def getValue( features, key):
+    if(key.startswith('axl')):
+        axl = axlValue(features, key)
+        if(axl is not None): return axl
     if(key =='damperType'):
         if(str(features['modelNo']['value']).startswith('FDD')): return 'Dynamic'
         return 'Static'

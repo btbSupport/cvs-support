@@ -191,5 +191,26 @@
       },
       "detail": "tagRef,cartTitle:sizeDescription,qty,rate,amount,unitPrice,beforeDiscount,notes",
       "summary": "rate,cartAmount,cartQty,beforeDiscount"
+    },
+    "AXL": {
+      "headerKey": "subcategory,modelDescription,material,frameThickness,bladeThickness,perfThickness,infillType,constructionType,packing,birdScreen,wallFrameAngleSize,extendedSil,externalSleeve,connection,sleeveThickness,aluminumFilter",
+      "header": {
+        "Frame Material": "material",
+        "Frame Thickness": "frameThickness",
+        "Blade Air Thickness": "bladeThickness",
+        "Perforated Sheet Thickness": "perfThickness",
+        "Infill Type": "infillType",
+        "Construction Type": "constructionType",
+        "Packing": "packing",
+        "Bird Screen": "birdScreen",
+        "Wall Frame Angle": "wallFrameAngleSize",
+        "Extended Sill": "extendedSil",
+        "Connection": "connection",
+        "Sleeve Thickness": "sleeveThickness",
+        "Aluminum Filter Rack": "aluminumFilter",
+        "": "CONCAT(string )"
+      },
+      "detail": "tagRef,cartTitle,qty,rate,amount,unitPrice,beforeDiscount,notes",
+      "summary": "rate,cartAmount,cartQty,beforeDiscount"
     }
 }

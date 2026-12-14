@@ -263,9 +263,22 @@ def populate_summary( features, keys, summ: Dict) -> Dict:
             summ[k] = f"{summ[k]:,.2f}"
     print('summ',summ)
     return summ
+AXL_THICKNESS = ('frameThickness', 'bladeThickness', 'perfThickness', 'sleeveThickness')
+
+def axl_value(features, formula: str):
+    """Acoustic Louvers header values as the customer's appendix prints them: thickness as the option reads
+    ('3.0 mm', '0.6 mm'), and the sleeve thickness only with an external sleeve. None = not handled here."""
+    if(features.get('cartProductCode', {}).get('value') != 'AXL' or formula not in AXL_THICKNESS): return None
+    if(formula == 'sleeveThickness' and features.get('externalSleeve', {}).get('value') != 'Yes'): return 'N/A'
+    value = features.get(formula, {}).get('value')
+    if(value in (None, '', 'None', 'NA')): return 'N/A'
+    return f"{value} mm"
+
 def populate_value( features, formula: str) -> Union[str, Decimal]:
     thicknessFields=['sleeveThickness','frameThickness','bladeThickness','doorThickness','transitionThickness','perfThickness','casingThickness','frameThicknessLookup','bladeThicknessLookup']
     actuatorFields=['actuatorBrand','actuatorPower','auxSwitch','actuatorMounting']
+    axl = axl_value(features, formula)
+    if(axl is not None): return axl
     if not formula.startswith("CONCAT"):
             # print('formula :',formula)
             if(formula =='specification' and 'productCategory' in features) :
@@ -298,9 +311,13 @@ def populate_value( features, formula: str) -> Union[str, Decimal]:
     # return "".join([features.get(k, {}).get("value", "") if "string" not in k else k.replace("string", "") for k in keys])
     return "".join([populate_value( features, k) if "string" not in k else k.replace("string", "") for k in keys])
 def populateThickness(val):
-    res = Decimal(str(val))
-    if(res !=0 and res != '' and res != None and res !='None') : return  f"{res:,.2f}"+' mm'
-    else :'N/A'
+    # an empty or reset field printed 'None' (the N/A branch had no return) or failed on Decimal('')
+    try:
+        res = Decimal(str(val))
+    except Exception:
+        return 'N/A'
+    if(res !=0) : return  f"{res:,.2f}"+' mm'
+    return 'N/A'
 
 # def populate_value( features, formula: str) -> Union[str, Decimal]:
 #     if not formula.startswith("CONCAT"):
