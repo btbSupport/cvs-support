@@ -89,6 +89,9 @@ app_include_js = [
 # before_install = "btb_cvs_support.install.before_install"
 # after_install = "btb_cvs_support.install.after_install"
 
+# OneCPQ User / OneCPQ Admin rights on every FTO* table (new tables included)
+after_migrate = ["btb_cvs_support.fto_permissions.sync"]
+
 # Uninstallation
 # ------------
 
