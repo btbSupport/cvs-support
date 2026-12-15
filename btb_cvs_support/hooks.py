@@ -47,6 +47,7 @@ app_include_js = [
 
 # include js in doctype views
 # doctype_js = {"doctype" : "public/js/doctype.js"}
+doctype_js = {"Item": "public/js/item.js"}
 # doctype_list_js = {"doctype" : "public/js/doctype_list.js"}
 # doctype_tree_js = {"doctype" : "public/js/doctype_tree.js"}
 # doctype_calendar_js = {"doctype" : "public/js/doctype_calendar.js"}
@@ -192,6 +193,10 @@ doc_events = {
     },
     "Quotation Item": {
         "before_save": "btb_cvs_support.events.quotation_item.before_upsert"
+    },
+    "Item": {
+        "validate": "btb_cvs_support.events.item_code.remember_item_code",
+        "on_update": "btb_cvs_support.events.item_code.restore_item_code"
     },
     "Quotation": {
         "before_save": "btb_cvs_support.events.onecpq_quote.before_save_quote",
