@@ -4,8 +4,8 @@
    {
     "name": "SKU42",
     "item_code": "AXL",
-    "item_name": "Acoustic Louvers",
-    "description": "Acoustic Louvers",
+    "item_name": "Acoustical Louvers",
+    "description": "Acoustical Louvers",
     "item_group": "All Item Groups",
     "stock_uom": "Ea",
     "is_stock_item": 1,
@@ -1906,7 +1906,7 @@
   ]
  },
  "bundle": {
-  "label": "Acoustic Louvers",
+  "label": "Acoustical Louvers",
   "external_id": null,
   "export_template": [
    "model",
@@ -4508,102 +4508,102 @@
  ],
  "structures": [
   {
-   "key": "Acoustic Louvers",
-   "label": "Acoustic Louvers",
+   "key": "Acoustical Louvers",
+   "label": "Acoustical Louvers",
    "parent": null,
    "sequence": 0
   },
   {
    "key": "Lookups",
    "label": "Lookups",
-   "parent": "Acoustic Louvers",
+   "parent": "Acoustical Louvers",
    "sequence": 1
   },
   {
    "key": "Sections",
    "label": "Sections",
-   "parent": "Acoustic Louvers",
+   "parent": "Acoustical Louvers",
    "sequence": 2
   },
   {
    "key": "Frame",
    "label": "Frame",
-   "parent": "Acoustic Louvers",
+   "parent": "Acoustical Louvers",
    "sequence": 3
   },
   {
    "key": "Top Panel",
    "label": "Top Panel",
-   "parent": "Acoustic Louvers",
+   "parent": "Acoustical Louvers",
    "sequence": 4
   },
   {
    "key": "Blades",
    "label": "Blades",
-   "parent": "Acoustic Louvers",
+   "parent": "Acoustical Louvers",
    "sequence": 5
   },
   {
    "key": "Bottom Panel",
    "label": "Bottom Panel",
-   "parent": "Acoustic Louvers",
+   "parent": "Acoustical Louvers",
    "sequence": 6
   },
   {
    "key": "Sleeve & Connection",
    "label": "Sleeve & Connection",
-   "parent": "Acoustic Louvers",
+   "parent": "Acoustical Louvers",
    "sequence": 7
   },
   {
    "key": "Options",
    "label": "Options",
-   "parent": "Acoustic Louvers",
+   "parent": "Acoustical Louvers",
    "sequence": 8
   },
   {
    "key": "Processing Minutes",
    "label": "Processing Minutes",
-   "parent": "Acoustic Louvers",
+   "parent": "Acoustical Louvers",
    "sequence": 9
   },
   {
    "key": "Cost",
    "label": "Cost",
-   "parent": "Acoustic Louvers",
+   "parent": "Acoustical Louvers",
    "sequence": 10
   },
   {
    "key": "Factors",
    "label": "Factors",
-   "parent": "Acoustic Louvers",
+   "parent": "Acoustical Louvers",
    "sequence": 11
   }
  ],
  "features": [
   {
-   "structure": "Acoustic Louvers",
+   "structure": "Acoustical Louvers",
    "field": "tagRef",
    "label": "Tag Ref",
    "control_type": "Textbox",
    "sequence": 1
   },
   {
-   "structure": "Acoustic Louvers",
+   "structure": "Acoustical Louvers",
    "field": "notes",
    "label": "Notes (printed)",
    "control_type": "Textbox",
    "sequence": 2
   },
   {
-   "structure": "Acoustic Louvers",
+   "structure": "Acoustical Louvers",
    "field": "noteInput",
    "label": "Notes",
    "control_type": "Textbox",
    "sequence": 2
   },
   {
-   "structure": "Acoustic Louvers",
+   "structure": "Acoustical Louvers",
    "field": "model",
    "label": "Model No.",
    "control_type": "Dropdown",
@@ -4613,14 +4613,14 @@
    ]
   },
   {
-   "structure": "Acoustic Louvers",
+   "structure": "Acoustical Louvers",
    "field": "modelDescription",
    "label": "Model Description",
    "control_type": "Textbox",
    "sequence": 4
   },
   {
-   "structure": "Acoustic Louvers",
+   "structure": "Acoustical Louvers",
    "field": "material",
    "label": "Frame Material",
    "control_type": "Dropdown",
@@ -4630,7 +4630,7 @@
    ]
   },
   {
-   "structure": "Acoustic Louvers",
+   "structure": "Acoustical Louvers",
    "field": "frameThickness",
    "label": "Frame Thickness",
    "control_type": "Dropdown",
@@ -4640,7 +4640,7 @@
    ]
   },
   {
-   "structure": "Acoustic Louvers",
+   "structure": "Acoustical Louvers",
    "field": "bladeThickness",
    "label": "Blade Thickness Air Side",
    "control_type": "Dropdown",
@@ -4650,7 +4650,7 @@
    ]
   },
   {
-   "structure": "Acoustic Louvers",
+   "structure": "Acoustical Louvers",
    "field": "perfThickness",
    "label": "Blade Perf Thickness",
    "control_type": "Dropdown",
@@ -4660,7 +4660,7 @@
    ]
   },
   {
-   "structure": "Acoustic Louvers",
+   "structure": "Acoustical Louvers",
    "field": "widthWi",
    "label": "Width (WI)",
    "control_type": "Number",
@@ -4670,7 +4670,7 @@
    }
   },
   {
-   "structure": "Acoustic Louvers",
+   "structure": "Acoustical Louvers",
    "field": "heightHi",
    "label": "Height (HI)",
    "control_type": "Number",
@@ -4680,7 +4680,7 @@
    }
   },
   {
-   "structure": "Acoustic Louvers",
+   "structure": "Acoustical Louvers",
    "field": "infillType",
    "label": "Infill Type",
    "control_type": "Dropdown",
@@ -4690,7 +4690,7 @@
    ]
   },
   {
-   "structure": "Acoustic Louvers",
+   "structure": "Acoustical Louvers",
    "field": "constructionType",
    "label": "Construction Type",
    "control_type": "Dropdown",
@@ -4700,7 +4700,7 @@
    ]
   },
   {
-   "structure": "Acoustic Louvers",
+   "structure": "Acoustical Louvers",
    "field": "productFinish",
    "label": "Product Finish",
    "control_type": "Dropdown",
@@ -4710,7 +4710,7 @@
    ]
   },
   {
-   "structure": "Acoustic Louvers",
+   "structure": "Acoustical Louvers",
    "field": "colorCoating",
    "label": "Color Coating",
    "control_type": "Dropdown",
@@ -4720,7 +4720,7 @@
    ]
   },
   {
-   "structure": "Acoustic Louvers",
+   "structure": "Acoustical Louvers",
    "field": "packing",
    "label": "Packing",
    "control_type": "Dropdown",
@@ -4730,7 +4730,7 @@
    ]
   },
   {
-   "structure": "Acoustic Louvers",
+   "structure": "Acoustical Louvers",
    "field": "birdScreen",
    "label": "Bird Screen",
    "control_type": "Dropdown",
@@ -4740,7 +4740,7 @@
    ]
   },
   {
-   "structure": "Acoustic Louvers",
+   "structure": "Acoustical Louvers",
    "field": "wallFrameAngleSize",
    "label": "Wall Frame Angle Size",
    "control_type": "Dropdown",
@@ -4750,7 +4750,7 @@
    ]
   },
   {
-   "structure": "Acoustic Louvers",
+   "structure": "Acoustical Louvers",
    "field": "extendedSil",
    "label": "Extended Sil",
    "control_type": "Dropdown",
@@ -4760,7 +4760,7 @@
    ]
   },
   {
-   "structure": "Acoustic Louvers",
+   "structure": "Acoustical Louvers",
    "field": "externalSleeve",
    "label": "External Sleeve",
    "control_type": "Dropdown",
@@ -4770,7 +4770,7 @@
    ]
   },
   {
-   "structure": "Acoustic Louvers",
+   "structure": "Acoustical Louvers",
    "field": "sleeveThickness",
    "label": "Sleeve Thickness",
    "control_type": "Dropdown",
@@ -4780,7 +4780,7 @@
    ]
   },
   {
-   "structure": "Acoustic Louvers",
+   "structure": "Acoustical Louvers",
    "field": "sleeveLength",
    "label": "Sleeve Length",
    "control_type": "Dropdown",
@@ -4790,7 +4790,7 @@
    ]
   },
   {
-   "structure": "Acoustic Louvers",
+   "structure": "Acoustical Louvers",
    "field": "aluminumFilter",
    "label": "Aluminum Filter Rack",
    "control_type": "Dropdown",
@@ -4800,7 +4800,7 @@
    ]
   },
   {
-   "structure": "Acoustic Louvers",
+   "structure": "Acoustical Louvers",
    "field": "connection",
    "label": "Connection",
    "control_type": "Dropdown",
@@ -4810,7 +4810,7 @@
    ]
   },
   {
-   "structure": "Acoustic Louvers",
+   "structure": "Acoustical Louvers",
    "field": "flangeAngleSize",
    "label": "Flange/Angle Size",
    "control_type": "Dropdown",
@@ -4820,7 +4820,7 @@
    ]
   },
   {
-   "structure": "Acoustic Louvers",
+   "structure": "Acoustical Louvers",
    "field": "msVertical",
    "label": "Multi-Section Assembly (Vertical)",
    "control_type": "Dropdown",
@@ -4830,7 +4830,7 @@
    ]
   },
   {
-   "structure": "Acoustic Louvers",
+   "structure": "Acoustical Louvers",
    "field": "msHorizontal",
    "label": "Multi-Section Assembly (Horizontal)",
    "control_type": "Dropdown",
@@ -6672,7 +6672,7 @@
       "product"
      ],
      "options": [
-      "Acoustic Louvers"
+      "Acoustical Louvers"
      ]
     }
    ],
@@ -6973,7 +6973,7 @@
       "product"
      ],
      "options": [
-      "Acoustic Louvers"
+      "Acoustical Louvers"
      ]
     }
    ],
@@ -7223,7 +7223,7 @@
       "product"
      ],
      "options": [
-      "Acoustic Louvers"
+      "Acoustical Louvers"
      ],
      "expr": "NUMBER(listPrice)"
     }
@@ -7520,7 +7520,7 @@
      "fields": [
       "subcategory"
      ],
-     "expr": "'Acoustic Louvers'"
+     "expr": "'Acoustical Louvers'"
     },
     {
      "type": "Change Value",
@@ -8207,7 +8207,7 @@
       "product"
      ],
      "options": [
-      "Acoustic Louvers"
+      "Acoustical Louvers"
      ],
      "expr": "NUMBER(listPrice)"
     },
