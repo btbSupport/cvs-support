@@ -56,9 +56,15 @@ def build_workbook(ciModels, qt, opr_no: str = None):
         for det in populateHeader(qt, detail.get('header'), subCat):
             items.append(det.split('\t'))
         if(opr_no): add_opr_no(items, opr_no)
-        items.append(populateTotal(detail.get('total').split(','), features))
+        totalKeys = detail.get('total').split(',')
+        totalRow = populateTotal(totalKeys, features)
+        detailRows = populateDetail(keys, features)
+        if(detail.get('decimals') is not None):
+            roundRows(detail, [totalRow], totalKeys)
+            roundRows(detail, detailRows, ['#'] + keys)
+        items.append(totalRow)
         items.append(detail.get('tableHeader').split(','))
-        for det in populateDetail(keys, features):
+        for det in detailRows:
             items.append(det)
         sheets.append((get_sheet_name(subCat, usedSheetNames), items))
     if(not sheets): return None
@@ -69,6 +75,28 @@ def build_workbook(ciModels, qt, opr_no: str = None):
         for sheet_name, items in sheets:
             pd.DataFrame(items).to_excel(writer,sheet_name=sheet_name,index=False,header=False)
     return buffer.getvalue()
+
+def roundRows(detail, rows, keys):
+    """Layouts with "decimals" (AXL): numbers to that many decimal places. Whole numbers (counts, mm sizes) stay
+    whole, the keys in "fixedDecimals" (thicknesses) always show the decimals, and the keys in "textKeys" are left
+    as typed (tag ref, notes)."""
+    places = int(detail.get('decimals'))
+    fixed = set(filter(None, (detail.get('fixedDecimals') or '').split(',')))
+    text = set(filter(None, (detail.get('textKeys') or '').split(',')))
+    for row in rows:
+        for i, key in enumerate(keys):
+            if(i == 0 or i >= len(row) or key in text): continue
+            row[i] = roundNumber(row[i], places, key in fixed)
+
+def roundNumber(value, places, fixed=False):
+    try:
+        number = float(str(value).replace(',', ''))
+    except ValueError:
+        return value
+    if(number != number or number in (float('inf'), float('-inf'))): return value
+    number = round(number, places)
+    if(not fixed and number == int(number)): return str(int(number))
+    return f"{number:.{places}f}"
 
 def add_opr_no(items, opr_no):
     row = items[OPR_NO_ROW]
@@ -211,7 +239,7 @@ def axlValue(features, key):
         return f"{round(axlNumber(features, 'widthY'))} x {round(axlNumber(features, 'heightX'))}"
     if(key == 'axlExternalSleeve'):
         if(value('externalSleeve') != 'Yes'): return 'No'
-        return f"{value('sleeveLength')} x {value('sleeveThickness')}mm"
+        return f"{value('sleeveLength')} x {roundNumber(value('sleeveThickness'), 2, True)}mm"
     if(key == 'axlConnection'):
         if(value('connection') in ('', 'None')): return 'None'
         return f"{value('connection')} {value('flangeAngleSize')}mm"

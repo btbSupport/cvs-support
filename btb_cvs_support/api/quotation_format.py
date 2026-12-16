@@ -266,13 +266,13 @@ def populate_summary( features, keys, summ: Dict) -> Dict:
 AXL_THICKNESS = ('frameThickness', 'bladeThickness', 'perfThickness', 'sleeveThickness')
 
 def axl_value(features, formula: str):
-    """Acoustic Louvers header values as the customer's appendix prints them: thickness as the option reads
-    ('3.0 mm', '0.6 mm'), and the sleeve thickness only with an external sleeve. None = not handled here."""
+    """Acoustic Louvers header values: thickness to 2 decimal places ('3.00 mm', '0.60 mm'), and the sleeve
+    thickness only with an external sleeve. None = not handled here."""
     if(features.get('cartProductCode', {}).get('value') != 'AXL' or formula not in AXL_THICKNESS): return None
     if(formula == 'sleeveThickness' and features.get('externalSleeve', {}).get('value') != 'Yes'): return 'N/A'
     value = features.get(formula, {}).get('value')
     if(value in (None, '', 'None', 'NA')): return 'N/A'
-    return f"{value} mm"
+    return populateThickness(value)
 
 def populate_value( features, formula: str) -> Union[str, Decimal]:
     thicknessFields=['sleeveThickness','frameThickness','bladeThickness','doorThickness','transitionThickness','perfThickness','casingThickness','frameThicknessLookup','bladeThicknessLookup']
