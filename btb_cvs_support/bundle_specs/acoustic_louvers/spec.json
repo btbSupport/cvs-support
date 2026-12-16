@@ -2726,8 +2726,8 @@
     }
    },
    {
-    "product_name": "Powder Coating Cost",
-    "boq_identifier": "Powder Coating Cost (AXL)",
+    "product_name": "Powder Coated Cost",
+    "boq_identifier": "Powder Coated Cost (AXL)",
     "item_code": "Powder Coating Cost",
     "category": "Product Finish",
     "custom_cost_type": "Country Specific",
@@ -3561,7 +3561,7 @@
      "value": "Mill"
     },
     {
-     "value": "Powder Coating"
+     "value": "Powder Coated"
     },
     {
      "value": "Painted"
@@ -4186,7 +4186,7 @@
      "cost_row": "ALAN 50 mm Angle"
     },
     {
-     "cost_row": "Powder Coating Cost"
+     "cost_row": "Powder Coated Cost"
     },
     {
      "cost_row": "Painted Cost"
@@ -8101,7 +8101,7 @@
      "fields": [
       "finishRate"
      ],
-     "expr": "IIF(CONTAINS(productFinish,'$[Powder Coating]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Powder Coating Cost (AXL)]','cost')),IIF(CONTAINS(productFinish,'$[Painted]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Painted Cost (AXL)]','cost')),IIF(CONTAINS(productFinish,'$[PVDF-Kynar]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[PVDF-Kynar Cost (AXL)]','cost')),IIF(CONTAINS(productFinish,'$[PVDF-Hylar]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[PVDF-Hylar Cost (AXL)]','cost')),0))))"
+     "expr": "IIF(CONTAINS(productFinish,'$[Powder Coated]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Powder Coated Cost (AXL)]','cost')),IIF(CONTAINS(productFinish,'$[Painted]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Painted Cost (AXL)]','cost')),IIF(CONTAINS(productFinish,'$[PVDF-Kynar]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[PVDF-Kynar Cost (AXL)]','cost')),IIF(CONTAINS(productFinish,'$[PVDF-Hylar]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[PVDF-Hylar Cost (AXL)]','cost')),0))))"
     },
     {
      "type": "Change Value",
@@ -8216,7 +8216,7 @@
      "fields": [
       "productDescription"
      ],
-     "expr": "CONCAT('W:',NUMBER(widthWi),' H:',NUMBER(heightHi),' L:',IIF((NUMBER(externalSleeveLength) > 0),NUMBER(externalSleeveLength),NUMBER(frameDepth)),' - ',SELECTEDVALUE(material),' ',TEXT(modelDescription),' - ',SELECTEDVALUE(productFinish),IIF(CONTAINS(productFinish,'$[Mill]'),'',CONCAT(' ',EVALUATE(' return String(input.arg1).split(\" - \")[0]; ', SELECTEDVALUE(colorCoating)))))"
+     "expr": "CONCAT('W:',NUMBER(widthWi),' H:',NUMBER(heightHi),' L:',IIF((NUMBER(externalSleeveLength) > 0),NUMBER(externalSleeveLength),NUMBER(frameDepth)),' - ',SELECTEDVALUE(material),' ',TEXT(modelDescription),' - ',SELECTEDVALUE(productFinish),IIF(CONTAINS(productFinish,'$[Mill]'),'',CONCAT(' ',SELECTEDVALUE(colorCoating))))"
     },
     {
      "type": "Change Bundle Title",

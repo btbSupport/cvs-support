@@ -1,0 +1,16 @@
+{
+ "FTOCountryWiseCost|FTO00087": {
+  "product_name": "Powder Coating Cost",
+  "boq_identifier": "Powder Coating Cost (AXL)"
+ },
+ "BtbFeatureTypeItem|FTI00144": {
+  "value": "Powder Coating"
+ },
+ "BtbImplementationConstraintAction|tj9d4kliei": {
+  "constraint": "IIF(CONTAINS(productFinish,'$[Powder Coating]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Powder Coating Cost (AXL)]','cost')),IIF(CONTAINS(productFinish,'$[Painted]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Painted Cost (AXL)]','cost')),IIF(CONTAINS(productFinish,'$[PVDF-Kynar]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[PVDF-Kynar Cost (AXL)]','cost')),IIF(CONTAINS(productFinish,'$[PVDF-Hylar]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[PVDF-Hylar Cost (AXL)]','cost')),0))))"
+ },
+ "BtbImplementationConstraintAction|tjarm0h7su": {
+  "formula": "CONCAT('W:',NUMBER(widthWi),' H:',NUMBER(heightHi),' L:',IIF((NUMBER(externalSleeveLength) > 0),NUMBER(externalSleeveLength),NUMBER(frameDepth)),' - ',SELECTEDVALUE(material),' ',TEXT(modelDescription),' - ',SELECTEDVALUE(productFinish),IIF(CONTAINS(productFinish,'$[FTI00143]'),'',CONCAT(' ',EVALUATE(' return String(input.arg1).split(\" - \")[0]; ', SELECTEDVALUE(colorCoating)))))",
+  "constraint": "CONCAT('W:',NUMBER(widthWi),' H:',NUMBER(heightHi),' L:',IIF((NUMBER(externalSleeveLength) > 0),NUMBER(externalSleeveLength),NUMBER(frameDepth)),' - ',SELECTEDVALUE(material),' ',TEXT(modelDescription),' - ',SELECTEDVALUE(productFinish),IIF(CONTAINS(productFinish,'$[Mill]'),'',CONCAT(' ',EVALUATE(' return String(input.arg1).split(\" - \")[0]; ', SELECTEDVALUE(colorCoating)))))"
+ }
+}

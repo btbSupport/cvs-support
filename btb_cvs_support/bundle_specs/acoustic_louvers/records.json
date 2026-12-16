@@ -3191,8 +3191,8 @@
    "name": "FTO00087",
    "doc": {
     "item_code": "Powder Coating Cost",
-    "product_name": "Powder Coating Cost",
-    "boq_identifier": "Powder Coating Cost (AXL)",
+    "product_name": "Powder Coated Cost",
+    "boq_identifier": "Powder Coated Cost (AXL)",
     "custom_product_family_description": "Acoustical Louvers",
     "category": "Product Finish",
     "unit": "Sqm",
@@ -4896,7 +4896,7 @@
    "name": "FTI00144",
    "doc": {
     "feature_type": "FTY00022",
-    "value": "Powder Coating",
+    "value": "Powder Coated",
     "price_editable": 0,
     "override_notes": 0,
     "sequence": 2
@@ -12958,7 +12958,7 @@
     "impact_fields": "finishRate",
     "formula": "IIF(CONTAINS(productFinish,'$[FTI00144]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[FTI00321]','cost')),IIF(CONTAINS(productFinish,'$[FTI00145]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[FTI00322]','cost')),IIF(CONTAINS(productFinish,'$[FTI00146]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[FTI00323]','cost')),IIF(CONTAINS(productFinish,'$[FTI00147]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[FTI00324]','cost')),0))))",
     "sequence": 84,
-    "constraint": "IIF(CONTAINS(productFinish,'$[Powder Coating]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Powder Coating Cost (AXL)]','cost')),IIF(CONTAINS(productFinish,'$[Painted]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Painted Cost (AXL)]','cost')),IIF(CONTAINS(productFinish,'$[PVDF-Kynar]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[PVDF-Kynar Cost (AXL)]','cost')),IIF(CONTAINS(productFinish,'$[PVDF-Hylar]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[PVDF-Hylar Cost (AXL)]','cost')),0))))"
+    "constraint": "IIF(CONTAINS(productFinish,'$[Powder Coated]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Powder Coated Cost (AXL)]','cost')),IIF(CONTAINS(productFinish,'$[Painted]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Painted Cost (AXL)]','cost')),IIF(CONTAINS(productFinish,'$[PVDF-Kynar]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[PVDF-Kynar Cost (AXL)]','cost')),IIF(CONTAINS(productFinish,'$[PVDF-Hylar]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[PVDF-Hylar Cost (AXL)]','cost')),0))))"
    }
   },
   {
@@ -13197,9 +13197,9 @@
     "type": "Change Value",
     "implementation_constraint": "IMC00033",
     "impact_fields": "productDescription",
-    "formula": "CONCAT('W:',NUMBER(widthWi),' H:',NUMBER(heightHi),' L:',IIF((NUMBER(externalSleeveLength) > 0),NUMBER(externalSleeveLength),NUMBER(frameDepth)),' - ',SELECTEDVALUE(material),' ',TEXT(modelDescription),' - ',SELECTEDVALUE(productFinish),IIF(CONTAINS(productFinish,'$[FTI00143]'),'',CONCAT(' ',EVALUATE(' return String(input.arg1).split(\" - \")[0]; ', SELECTEDVALUE(colorCoating)))))",
+    "formula": "CONCAT('W:',NUMBER(widthWi),' H:',NUMBER(heightHi),' L:',IIF((NUMBER(externalSleeveLength) > 0),NUMBER(externalSleeveLength),NUMBER(frameDepth)),' - ',SELECTEDVALUE(material),' ',TEXT(modelDescription),' - ',SELECTEDVALUE(productFinish),IIF(CONTAINS(productFinish,'$[FTI00143]'),'',CONCAT(' ',SELECTEDVALUE(colorCoating))))",
     "sequence": 100,
-    "constraint": "CONCAT('W:',NUMBER(widthWi),' H:',NUMBER(heightHi),' L:',IIF((NUMBER(externalSleeveLength) > 0),NUMBER(externalSleeveLength),NUMBER(frameDepth)),' - ',SELECTEDVALUE(material),' ',TEXT(modelDescription),' - ',SELECTEDVALUE(productFinish),IIF(CONTAINS(productFinish,'$[Mill]'),'',CONCAT(' ',EVALUATE(' return String(input.arg1).split(\" - \")[0]; ', SELECTEDVALUE(colorCoating)))))"
+    "constraint": "CONCAT('W:',NUMBER(widthWi),' H:',NUMBER(heightHi),' L:',IIF((NUMBER(externalSleeveLength) > 0),NUMBER(externalSleeveLength),NUMBER(frameDepth)),' - ',SELECTEDVALUE(material),' ',TEXT(modelDescription),' - ',SELECTEDVALUE(productFinish),IIF(CONTAINS(productFinish,'$[Mill]'),'',CONCAT(' ',SELECTEDVALUE(colorCoating))))"
    }
   },
   {
