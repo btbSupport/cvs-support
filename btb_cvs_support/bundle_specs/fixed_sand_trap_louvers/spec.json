@@ -1,0 +1,6248 @@
+{
+ "master_data": {
+  "items": [
+   {
+    "name": "SKU43",
+    "item_code": "FSL",
+    "item_name": "Fixed & Sand Trap Louvers",
+    "description": "Fixed & Sand Trap Louvers",
+    "item_group": "All Item Groups",
+    "stock_uom": "Ea",
+    "is_stock_item": 1,
+    "is_sales_item": 1,
+    "custom_configurable": 1,
+    "custom_manufactured_item": 0,
+    "default_material_request_type": "Purchase"
+   },
+   {
+    "item_code": "STL4.2",
+    "item_name": "STL4.2 Low Pressure 4 Inch Sand Trap Louver",
+    "description": "STL4.2 Low Pressure 4 Inch Sand Trap Louver",
+    "item_group": "24-Louver Accessories",
+    "stock_uom": "Ea",
+    "is_stock_item": 0,
+    "is_sales_item": 1,
+    "custom_configurable": 0,
+    "custom_manufactured_item": 1,
+    "default_material_request_type": "Purchase"
+   },
+   {
+    "item_code": "STL4.2-XT",
+    "item_name": "STL4.2-XT Ultra Low Pressure Sand Trap Louver",
+    "description": "STL4.2-XT Ultra Low Pressure Sand Trap Louver",
+    "item_group": "24-Louver Accessories",
+    "stock_uom": "Ea",
+    "is_stock_item": 0,
+    "is_sales_item": 1,
+    "custom_configurable": 0,
+    "custom_manufactured_item": 1,
+    "default_material_request_type": "Purchase"
+   },
+   {
+    "item_code": "SFL-2",
+    "item_name": "SFL-2 2 Inch Steel Fixed Louver",
+    "description": "SFL-2 2 Inch Steel Fixed Louver",
+    "item_group": "24-Louver Accessories",
+    "stock_uom": "Ea",
+    "is_stock_item": 0,
+    "is_sales_item": 1,
+    "custom_configurable": 0,
+    "custom_manufactured_item": 1,
+    "default_material_request_type": "Purchase"
+   },
+   {
+    "item_code": "EL-2",
+    "item_name": "EL-2 2 Inch Extruded Fixed Louver",
+    "description": "EL-2 2 Inch Extruded Fixed Louver",
+    "item_group": "24-Louver Accessories",
+    "stock_uom": "Ea",
+    "is_stock_item": 0,
+    "is_sales_item": 1,
+    "custom_configurable": 0,
+    "custom_manufactured_item": 1,
+    "default_material_request_type": "Purchase"
+   },
+   {
+    "item_code": "SFL-4",
+    "item_name": "SFL-4 4 Inch Steel Fixed Louver",
+    "description": "SFL-4 4 Inch Steel Fixed Louver",
+    "item_group": "24-Louver Accessories",
+    "stock_uom": "Ea",
+    "is_stock_item": 0,
+    "is_sales_item": 1,
+    "custom_configurable": 0,
+    "custom_manufactured_item": 1,
+    "default_material_request_type": "Purchase"
+   },
+   {
+    "item_code": "EL-4",
+    "item_name": "EL-4 4 Inch Extruded Fixed Louver",
+    "description": "EL-4 4 Inch Extruded Fixed Louver",
+    "item_group": "24-Louver Accessories",
+    "stock_uom": "Ea",
+    "is_stock_item": 0,
+    "is_sales_item": 1,
+    "custom_configurable": 0,
+    "custom_manufactured_item": 1,
+    "default_material_request_type": "Purchase"
+   },
+   {
+    "item_code": "SFL-6",
+    "item_name": "SFL-6 6 Inch Steel Fixed Louver",
+    "description": "SFL-6 6 Inch Steel Fixed Louver",
+    "item_group": "24-Louver Accessories",
+    "stock_uom": "Ea",
+    "is_stock_item": 0,
+    "is_sales_item": 1,
+    "custom_configurable": 0,
+    "custom_manufactured_item": 1,
+    "default_material_request_type": "Purchase"
+   },
+   {
+    "item_code": "EL-6",
+    "item_name": "EL-6 6 Inch Extruded Fixed Louver",
+    "description": "EL-6 6 Inch Extruded Fixed Louver",
+    "item_group": "24-Louver Accessories",
+    "stock_uom": "Ea",
+    "is_stock_item": 0,
+    "is_sales_item": 1,
+    "custom_configurable": 0,
+    "custom_manufactured_item": 1,
+    "default_material_request_type": "Purchase"
+   },
+   {
+    "item_code": "SFL-D-4",
+    "item_name": "SFL-D-4 4 Inch Drainable Blade Steel Fixed Louver",
+    "description": "SFL-D-4 4 Inch Drainable Blade Steel Fixed Louver",
+    "item_group": "24-Louver Accessories",
+    "stock_uom": "Ea",
+    "is_stock_item": 0,
+    "is_sales_item": 1,
+    "custom_configurable": 0,
+    "custom_manufactured_item": 1,
+    "default_material_request_type": "Purchase"
+   },
+   {
+    "item_code": "FL-D-4",
+    "item_name": "FL-D-4 High Performance 4 Inch Drainable Blade Fixed Louver",
+    "description": "FL-D-4 High Performance 4 Inch Drainable Blade Fixed Louver",
+    "item_group": "24-Louver Accessories",
+    "stock_uom": "Ea",
+    "is_stock_item": 0,
+    "is_sales_item": 1,
+    "custom_configurable": 0,
+    "custom_manufactured_item": 1,
+    "default_material_request_type": "Purchase"
+   }
+  ],
+  "objects": [
+   {
+    "key": "STL4.2",
+    "doctype": "FTOCVSUnique",
+    "custom_unique_id": "STL4.2",
+    "model_no": "STL4.2",
+    "product_family": "@bundle",
+    "product_family_description": "Fixed & Sand Trap Louvers",
+    "blade_type": "Vertical",
+    "min_width": 300.0,
+    "min_height": 300.0,
+    "max_single_section_width": 3000.0,
+    "max_single_section_height": 3000.0,
+    "max_multi_section_width2": 0,
+    "max_multi_section_height2": 0,
+    "frame_thickness": 2.0,
+    "blade_thickness": 1.5,
+    "frameoil_width": 151.0
+   },
+   {
+    "key": "STL4.2-XT",
+    "doctype": "FTOCVSUnique",
+    "custom_unique_id": "STL4.2-XT",
+    "model_no": "STL4.2-XT",
+    "product_family": "@bundle",
+    "product_family_description": "Fixed & Sand Trap Louvers",
+    "blade_type": "Vertical",
+    "min_width": 300.0,
+    "min_height": 300.0,
+    "max_single_section_width": 3000.0,
+    "max_single_section_height": 2100.0,
+    "max_multi_section_width2": 2100.0,
+    "max_multi_section_height2": 3000.0,
+    "frame_thickness": 2.0,
+    "blade_thickness": 2.0,
+    "frameoil_width": 151.0
+   },
+   {
+    "key": "SFL-2",
+    "doctype": "FTOCVSUnique",
+    "custom_unique_id": "SFL-2",
+    "model_no": "SFL-2",
+    "product_family": "@bundle",
+    "product_family_description": "Fixed & Sand Trap Louvers",
+    "blade_type": "Horizontal",
+    "min_width": 300.0,
+    "min_height": 300.0,
+    "max_single_section_width": 3000.0,
+    "max_single_section_height": 3000.0,
+    "max_multi_section_width2": 0,
+    "max_multi_section_height2": 0,
+    "frame_thickness": 0,
+    "blade_thickness": 0,
+    "frameoil_width": 91.0
+   },
+   {
+    "key": "EL-2",
+    "doctype": "FTOCVSUnique",
+    "custom_unique_id": "EL-2",
+    "model_no": "EL-2",
+    "product_family": "@bundle",
+    "product_family_description": "Fixed & Sand Trap Louvers",
+    "blade_type": "Horizontal",
+    "min_width": 300.0,
+    "min_height": 300.0,
+    "max_single_section_width": 3000.0,
+    "max_single_section_height": 3000.0,
+    "max_multi_section_width2": 0,
+    "max_multi_section_height2": 0,
+    "frame_thickness": 2.0,
+    "blade_thickness": 2.0,
+    "frameoil_width": 0
+   },
+   {
+    "key": "SFL-4",
+    "doctype": "FTOCVSUnique",
+    "custom_unique_id": "SFL-4",
+    "model_no": "SFL-4",
+    "product_family": "@bundle",
+    "product_family_description": "Fixed & Sand Trap Louvers",
+    "blade_type": "Horizontal",
+    "min_width": 300.0,
+    "min_height": 300.0,
+    "max_single_section_width": 3000.0,
+    "max_single_section_height": 3000.0,
+    "max_multi_section_width2": 0,
+    "max_multi_section_height2": 0,
+    "frame_thickness": 0,
+    "blade_thickness": 0,
+    "frameoil_width": 142.0
+   },
+   {
+    "key": "EL-4",
+    "doctype": "FTOCVSUnique",
+    "custom_unique_id": "EL-4",
+    "model_no": "EL-4",
+    "product_family": "@bundle",
+    "product_family_description": "Fixed & Sand Trap Louvers",
+    "blade_type": "Horizontal",
+    "min_width": 300.0,
+    "min_height": 300.0,
+    "max_single_section_width": 3000.0,
+    "max_single_section_height": 3000.0,
+    "max_multi_section_width2": 0,
+    "max_multi_section_height2": 0,
+    "frame_thickness": 2.0,
+    "blade_thickness": 2.0,
+    "frameoil_width": 0
+   },
+   {
+    "key": "SFL-6",
+    "doctype": "FTOCVSUnique",
+    "custom_unique_id": "SFL-6",
+    "model_no": "SFL-6",
+    "product_family": "@bundle",
+    "product_family_description": "Fixed & Sand Trap Louvers",
+    "blade_type": "Horizontal",
+    "min_width": 300.0,
+    "min_height": 300.0,
+    "max_single_section_width": 3000.0,
+    "max_single_section_height": 3000.0,
+    "max_multi_section_width2": 0,
+    "max_multi_section_height2": 0,
+    "frame_thickness": 0,
+    "blade_thickness": 0,
+    "frameoil_width": 192.0
+   },
+   {
+    "key": "EL-6",
+    "doctype": "FTOCVSUnique",
+    "custom_unique_id": "EL-6",
+    "model_no": "EL-6",
+    "product_family": "@bundle",
+    "product_family_description": "Fixed & Sand Trap Louvers",
+    "blade_type": "Horizontal",
+    "min_width": 300.0,
+    "min_height": 300.0,
+    "max_single_section_width": 3000.0,
+    "max_single_section_height": 3000.0,
+    "max_multi_section_width2": 0,
+    "max_multi_section_height2": 0,
+    "frame_thickness": 2.0,
+    "blade_thickness": 2.0,
+    "frameoil_width": 0
+   },
+   {
+    "key": "SFL-D-4",
+    "doctype": "FTOCVSUnique",
+    "custom_unique_id": "SFL-D-4",
+    "model_no": "SFL-D-4",
+    "product_family": "@bundle",
+    "product_family_description": "Fixed & Sand Trap Louvers",
+    "blade_type": "Horizontal",
+    "min_width": 300.0,
+    "min_height": 300.0,
+    "max_single_section_width": 3000.0,
+    "max_single_section_height": 3000.0,
+    "max_multi_section_width2": 0,
+    "max_multi_section_height2": 0,
+    "frame_thickness": 0,
+    "blade_thickness": 0,
+    "frameoil_width": 172.0
+   },
+   {
+    "key": "FL-D-4",
+    "doctype": "FTOCVSUnique",
+    "custom_unique_id": "FL-D-4",
+    "model_no": "FL-D-4",
+    "product_family": "@bundle",
+    "product_family_description": "Fixed & Sand Trap Louvers",
+    "blade_type": "Horizontal",
+    "min_width": 300.0,
+    "min_height": 300.0,
+    "max_single_section_width": 3000.0,
+    "max_single_section_height": 2100.0,
+    "max_multi_section_width2": 2100.0,
+    "max_multi_section_height2": 3000.0,
+    "frame_thickness": 2.0,
+    "blade_thickness": 2.0,
+    "frameoil_width": 0
+   },
+   {
+    "key": "FLB-300",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 300,
+    "sfl_2_blades": 5,
+    "el_2_blades": 5,
+    "sfl_4_blades": 2,
+    "el_4_blades": 2,
+    "sfl_6_blades": 2,
+    "el_6_blades": 2,
+    "sfl_d_4_blades": 5,
+    "fl_d_4_blades": 4
+   },
+   {
+    "key": "FLB-350",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 350,
+    "sfl_2_blades": 6,
+    "el_2_blades": 6,
+    "sfl_4_blades": 3,
+    "el_4_blades": 3,
+    "sfl_6_blades": 2,
+    "el_6_blades": 2,
+    "sfl_d_4_blades": 6,
+    "fl_d_4_blades": 5
+   },
+   {
+    "key": "FLB-400",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 400,
+    "sfl_2_blades": 6,
+    "el_2_blades": 6,
+    "sfl_4_blades": 3,
+    "el_4_blades": 3,
+    "sfl_6_blades": 2,
+    "el_6_blades": 2,
+    "sfl_d_4_blades": 7,
+    "fl_d_4_blades": 5
+   },
+   {
+    "key": "FLB-450",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 450,
+    "sfl_2_blades": 7,
+    "el_2_blades": 7,
+    "sfl_4_blades": 4,
+    "el_4_blades": 4,
+    "sfl_6_blades": 3,
+    "el_6_blades": 3,
+    "sfl_d_4_blades": 7,
+    "fl_d_4_blades": 6
+   },
+   {
+    "key": "FLB-500",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 500,
+    "sfl_2_blades": 8,
+    "el_2_blades": 8,
+    "sfl_4_blades": 4,
+    "el_4_blades": 4,
+    "sfl_6_blades": 3,
+    "el_6_blades": 3,
+    "sfl_d_4_blades": 8,
+    "fl_d_4_blades": 7
+   },
+   {
+    "key": "FLB-550",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 550,
+    "sfl_2_blades": 9,
+    "el_2_blades": 9,
+    "sfl_4_blades": 5,
+    "el_4_blades": 5,
+    "sfl_6_blades": 3,
+    "el_6_blades": 3,
+    "sfl_d_4_blades": 9,
+    "fl_d_4_blades": 7
+   },
+   {
+    "key": "FLB-600",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 600,
+    "sfl_2_blades": 10,
+    "el_2_blades": 10,
+    "sfl_4_blades": 5,
+    "el_4_blades": 5,
+    "sfl_6_blades": 4,
+    "el_6_blades": 4,
+    "sfl_d_4_blades": 10,
+    "fl_d_4_blades": 8
+   },
+   {
+    "key": "FLB-650",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 650,
+    "sfl_2_blades": 11,
+    "el_2_blades": 11,
+    "sfl_4_blades": 6,
+    "el_4_blades": 6,
+    "sfl_6_blades": 4,
+    "el_6_blades": 4,
+    "sfl_d_4_blades": 11,
+    "fl_d_4_blades": 9
+   },
+   {
+    "key": "FLB-700",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 700,
+    "sfl_2_blades": 11,
+    "el_2_blades": 11,
+    "sfl_4_blades": 6,
+    "el_4_blades": 6,
+    "sfl_6_blades": 4,
+    "el_6_blades": 4,
+    "sfl_d_4_blades": 12,
+    "fl_d_4_blades": 10
+   },
+   {
+    "key": "FLB-750",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 750,
+    "sfl_2_blades": 12,
+    "el_2_blades": 12,
+    "sfl_4_blades": 7,
+    "el_4_blades": 7,
+    "sfl_6_blades": 5,
+    "el_6_blades": 5,
+    "sfl_d_4_blades": 13,
+    "fl_d_4_blades": 10
+   },
+   {
+    "key": "FLB-800",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 800,
+    "sfl_2_blades": 13,
+    "el_2_blades": 13,
+    "sfl_4_blades": 7,
+    "el_4_blades": 7,
+    "sfl_6_blades": 5,
+    "el_6_blades": 5,
+    "sfl_d_4_blades": 14,
+    "fl_d_4_blades": 11
+   },
+   {
+    "key": "FLB-850",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 850,
+    "sfl_2_blades": 14,
+    "el_2_blades": 14,
+    "sfl_4_blades": 8,
+    "el_4_blades": 8,
+    "sfl_6_blades": 5,
+    "el_6_blades": 5,
+    "sfl_d_4_blades": 15,
+    "fl_d_4_blades": 12
+   },
+   {
+    "key": "FLB-900",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 900,
+    "sfl_2_blades": 15,
+    "el_2_blades": 15,
+    "sfl_4_blades": 8,
+    "el_4_blades": 8,
+    "sfl_6_blades": 6,
+    "el_6_blades": 6,
+    "sfl_d_4_blades": 16,
+    "fl_d_4_blades": 12
+   },
+   {
+    "key": "FLB-950",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 950,
+    "sfl_2_blades": 16,
+    "el_2_blades": 16,
+    "sfl_4_blades": 9,
+    "el_4_blades": 9,
+    "sfl_6_blades": 6,
+    "el_6_blades": 6,
+    "sfl_d_4_blades": 17,
+    "fl_d_4_blades": 13
+   },
+   {
+    "key": "FLB-1000",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 1000,
+    "sfl_2_blades": 16,
+    "el_2_blades": 16,
+    "sfl_4_blades": 9,
+    "el_4_blades": 9,
+    "sfl_6_blades": 6,
+    "el_6_blades": 6,
+    "sfl_d_4_blades": 17,
+    "fl_d_4_blades": 14
+   },
+   {
+    "key": "FLB-1050",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 1050,
+    "sfl_2_blades": 17,
+    "el_2_blades": 17,
+    "sfl_4_blades": 10,
+    "el_4_blades": 10,
+    "sfl_6_blades": 7,
+    "el_6_blades": 7,
+    "sfl_d_4_blades": 18,
+    "fl_d_4_blades": 14
+   },
+   {
+    "key": "FLB-1100",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 1100,
+    "sfl_2_blades": 18,
+    "el_2_blades": 18,
+    "sfl_4_blades": 10,
+    "el_4_blades": 10,
+    "sfl_6_blades": 7,
+    "el_6_blades": 7,
+    "sfl_d_4_blades": 19,
+    "fl_d_4_blades": 15
+   },
+   {
+    "key": "FLB-1150",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 1150,
+    "sfl_2_blades": 19,
+    "el_2_blades": 19,
+    "sfl_4_blades": 11,
+    "el_4_blades": 11,
+    "sfl_6_blades": 7,
+    "el_6_blades": 7,
+    "sfl_d_4_blades": 20,
+    "fl_d_4_blades": 16
+   },
+   {
+    "key": "FLB-1200",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 1200,
+    "sfl_2_blades": 20,
+    "el_2_blades": 20,
+    "sfl_4_blades": 11,
+    "el_4_blades": 11,
+    "sfl_6_blades": 8,
+    "el_6_blades": 8,
+    "sfl_d_4_blades": 21,
+    "fl_d_4_blades": 16
+   },
+   {
+    "key": "FLB-1250",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 1250,
+    "sfl_2_blades": 21,
+    "el_2_blades": 21,
+    "sfl_4_blades": 12,
+    "el_4_blades": 12,
+    "sfl_6_blades": 8,
+    "el_6_blades": 8,
+    "sfl_d_4_blades": 22,
+    "fl_d_4_blades": 17
+   },
+   {
+    "key": "FLB-1300",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 1300,
+    "sfl_2_blades": 21,
+    "el_2_blades": 21,
+    "sfl_4_blades": 12,
+    "el_4_blades": 12,
+    "sfl_6_blades": 8,
+    "el_6_blades": 8,
+    "sfl_d_4_blades": 23,
+    "fl_d_4_blades": 18
+   },
+   {
+    "key": "FLB-1350",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 1350,
+    "sfl_2_blades": 22,
+    "el_2_blades": 22,
+    "sfl_4_blades": 13,
+    "el_4_blades": 13,
+    "sfl_6_blades": 9,
+    "el_6_blades": 9,
+    "sfl_d_4_blades": 24,
+    "fl_d_4_blades": 18
+   },
+   {
+    "key": "FLB-1400",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 1400,
+    "sfl_2_blades": 23,
+    "el_2_blades": 23,
+    "sfl_4_blades": 13,
+    "el_4_blades": 13,
+    "sfl_6_blades": 9,
+    "el_6_blades": 9,
+    "sfl_d_4_blades": 25,
+    "fl_d_4_blades": 19
+   },
+   {
+    "key": "FLB-1450",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 1450,
+    "sfl_2_blades": 24,
+    "el_2_blades": 24,
+    "sfl_4_blades": 14,
+    "el_4_blades": 14,
+    "sfl_6_blades": 9,
+    "el_6_blades": 9,
+    "sfl_d_4_blades": 26,
+    "fl_d_4_blades": 20
+   },
+   {
+    "key": "FLB-1500",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 1500,
+    "sfl_2_blades": 25,
+    "el_2_blades": 25,
+    "sfl_4_blades": 14,
+    "el_4_blades": 14,
+    "sfl_6_blades": 10,
+    "el_6_blades": 10,
+    "sfl_d_4_blades": 27,
+    "fl_d_4_blades": 20
+   },
+   {
+    "key": "FLB-1550",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 1550,
+    "sfl_2_blades": 26,
+    "el_2_blades": 26,
+    "sfl_4_blades": 15,
+    "el_4_blades": 15,
+    "sfl_6_blades": 10,
+    "el_6_blades": 10,
+    "sfl_d_4_blades": 27,
+    "fl_d_4_blades": 21
+   },
+   {
+    "key": "FLB-1600",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 1600,
+    "sfl_2_blades": 26,
+    "el_2_blades": 26,
+    "sfl_4_blades": 15,
+    "el_4_blades": 15,
+    "sfl_6_blades": 10,
+    "el_6_blades": 10,
+    "sfl_d_4_blades": 28,
+    "fl_d_4_blades": 22
+   },
+   {
+    "key": "FLB-1650",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 1650,
+    "sfl_2_blades": 27,
+    "el_2_blades": 27,
+    "sfl_4_blades": 16,
+    "el_4_blades": 16,
+    "sfl_6_blades": 11,
+    "el_6_blades": 11,
+    "sfl_d_4_blades": 29,
+    "fl_d_4_blades": 23
+   },
+   {
+    "key": "FLB-1700",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 1700,
+    "sfl_2_blades": 28,
+    "el_2_blades": 28,
+    "sfl_4_blades": 16,
+    "el_4_blades": 16,
+    "sfl_6_blades": 11,
+    "el_6_blades": 11,
+    "sfl_d_4_blades": 30,
+    "fl_d_4_blades": 23
+   },
+   {
+    "key": "FLB-1750",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 1750,
+    "sfl_2_blades": 29,
+    "el_2_blades": 29,
+    "sfl_4_blades": 17,
+    "el_4_blades": 17,
+    "sfl_6_blades": 11,
+    "el_6_blades": 11,
+    "sfl_d_4_blades": 31,
+    "fl_d_4_blades": 24
+   },
+   {
+    "key": "FLB-1800",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 1800,
+    "sfl_2_blades": 30,
+    "el_2_blades": 30,
+    "sfl_4_blades": 17,
+    "el_4_blades": 17,
+    "sfl_6_blades": 12,
+    "el_6_blades": 12,
+    "sfl_d_4_blades": 32,
+    "fl_d_4_blades": 25
+   },
+   {
+    "key": "FLB-1850",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 1850,
+    "sfl_2_blades": 31,
+    "el_2_blades": 31,
+    "sfl_4_blades": 18,
+    "el_4_blades": 18,
+    "sfl_6_blades": 12,
+    "el_6_blades": 12,
+    "sfl_d_4_blades": 33,
+    "fl_d_4_blades": 25
+   },
+   {
+    "key": "FLB-1900",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 1900,
+    "sfl_2_blades": 31,
+    "el_2_blades": 31,
+    "sfl_4_blades": 18,
+    "el_4_blades": 18,
+    "sfl_6_blades": 12,
+    "el_6_blades": 12,
+    "sfl_d_4_blades": 34,
+    "fl_d_4_blades": 26
+   },
+   {
+    "key": "FLB-1950",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 1950,
+    "sfl_2_blades": 32,
+    "el_2_blades": 32,
+    "sfl_4_blades": 19,
+    "el_4_blades": 19,
+    "sfl_6_blades": 13,
+    "el_6_blades": 13,
+    "sfl_d_4_blades": 35,
+    "fl_d_4_blades": 27
+   },
+   {
+    "key": "FLB-2000",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 2000,
+    "sfl_2_blades": 33,
+    "el_2_blades": 33,
+    "sfl_4_blades": 19,
+    "el_4_blades": 19,
+    "sfl_6_blades": 13,
+    "el_6_blades": 13,
+    "sfl_d_4_blades": 36,
+    "fl_d_4_blades": 27
+   },
+   {
+    "key": "FLB-2050",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 2050,
+    "sfl_2_blades": 34,
+    "el_2_blades": 34,
+    "sfl_4_blades": 20,
+    "el_4_blades": 20,
+    "sfl_6_blades": 13,
+    "el_6_blades": 13,
+    "sfl_d_4_blades": 37,
+    "fl_d_4_blades": 28
+   },
+   {
+    "key": "FLB-2100",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 2100,
+    "sfl_2_blades": 35,
+    "el_2_blades": 35,
+    "sfl_4_blades": 20,
+    "el_4_blades": 20,
+    "sfl_6_blades": 13,
+    "el_6_blades": 13,
+    "sfl_d_4_blades": 37,
+    "fl_d_4_blades": 29
+   },
+   {
+    "key": "FLB-2150",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 2150,
+    "sfl_2_blades": 36,
+    "el_2_blades": 36,
+    "sfl_4_blades": 21,
+    "el_4_blades": 21,
+    "sfl_6_blades": 14,
+    "el_6_blades": 14,
+    "sfl_d_4_blades": 38,
+    "fl_d_4_blades": 29
+   },
+   {
+    "key": "FLB-2200",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 2200,
+    "sfl_2_blades": 36,
+    "el_2_blades": 36,
+    "sfl_4_blades": 21,
+    "el_4_blades": 21,
+    "sfl_6_blades": 14,
+    "el_6_blades": 14,
+    "sfl_d_4_blades": 39,
+    "fl_d_4_blades": 30
+   },
+   {
+    "key": "FLB-2250",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 2250,
+    "sfl_2_blades": 37,
+    "el_2_blades": 37,
+    "sfl_4_blades": 22,
+    "el_4_blades": 22,
+    "sfl_6_blades": 14,
+    "el_6_blades": 14,
+    "sfl_d_4_blades": 40,
+    "fl_d_4_blades": 31
+   },
+   {
+    "key": "FLB-2300",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 2300,
+    "sfl_2_blades": 38,
+    "el_2_blades": 38,
+    "sfl_4_blades": 22,
+    "el_4_blades": 22,
+    "sfl_6_blades": 15,
+    "el_6_blades": 15,
+    "sfl_d_4_blades": 41,
+    "fl_d_4_blades": 31
+   },
+   {
+    "key": "FLB-2350",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 2350,
+    "sfl_2_blades": 39,
+    "el_2_blades": 39,
+    "sfl_4_blades": 23,
+    "el_4_blades": 23,
+    "sfl_6_blades": 15,
+    "el_6_blades": 15,
+    "sfl_d_4_blades": 42,
+    "fl_d_4_blades": 32
+   },
+   {
+    "key": "FLB-2400",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 2400,
+    "sfl_2_blades": 40,
+    "el_2_blades": 40,
+    "sfl_4_blades": 23,
+    "el_4_blades": 23,
+    "sfl_6_blades": 15,
+    "el_6_blades": 15,
+    "sfl_d_4_blades": 43,
+    "fl_d_4_blades": 33
+   },
+   {
+    "key": "FLB-2450",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 2450,
+    "sfl_2_blades": 41,
+    "el_2_blades": 41,
+    "sfl_4_blades": 24,
+    "el_4_blades": 24,
+    "sfl_6_blades": 16,
+    "el_6_blades": 16,
+    "sfl_d_4_blades": 44,
+    "fl_d_4_blades": 33
+   },
+   {
+    "key": "FLB-2500",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 2500,
+    "sfl_2_blades": 41,
+    "el_2_blades": 41,
+    "sfl_4_blades": 24,
+    "el_4_blades": 24,
+    "sfl_6_blades": 16,
+    "el_6_blades": 16,
+    "sfl_d_4_blades": 45,
+    "fl_d_4_blades": 34
+   },
+   {
+    "key": "FLB-2550",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 2550,
+    "sfl_2_blades": 42,
+    "el_2_blades": 42,
+    "sfl_4_blades": 25,
+    "el_4_blades": 25,
+    "sfl_6_blades": 16,
+    "el_6_blades": 16,
+    "sfl_d_4_blades": 46,
+    "fl_d_4_blades": 35
+   },
+   {
+    "key": "FLB-2600",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 2600,
+    "sfl_2_blades": 43,
+    "el_2_blades": 43,
+    "sfl_4_blades": 25,
+    "el_4_blades": 25,
+    "sfl_6_blades": 17,
+    "el_6_blades": 17,
+    "sfl_d_4_blades": 47,
+    "fl_d_4_blades": 36
+   },
+   {
+    "key": "FLB-2650",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 2650,
+    "sfl_2_blades": 44,
+    "el_2_blades": 44,
+    "sfl_4_blades": 26,
+    "el_4_blades": 26,
+    "sfl_6_blades": 17,
+    "el_6_blades": 17,
+    "sfl_d_4_blades": 47,
+    "fl_d_4_blades": 36
+   },
+   {
+    "key": "FLB-2700",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 2700,
+    "sfl_2_blades": 45,
+    "el_2_blades": 45,
+    "sfl_4_blades": 26,
+    "el_4_blades": 26,
+    "sfl_6_blades": 17,
+    "el_6_blades": 17,
+    "sfl_d_4_blades": 48,
+    "fl_d_4_blades": 37
+   },
+   {
+    "key": "FLB-2750",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 2750,
+    "sfl_2_blades": 46,
+    "el_2_blades": 46,
+    "sfl_4_blades": 27,
+    "el_4_blades": 27,
+    "sfl_6_blades": 18,
+    "el_6_blades": 18,
+    "sfl_d_4_blades": 49,
+    "fl_d_4_blades": 38
+   },
+   {
+    "key": "FLB-2800",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 2800,
+    "sfl_2_blades": 46,
+    "el_2_blades": 46,
+    "sfl_4_blades": 27,
+    "el_4_blades": 27,
+    "sfl_6_blades": 18,
+    "el_6_blades": 18,
+    "sfl_d_4_blades": 50,
+    "fl_d_4_blades": 38
+   },
+   {
+    "key": "FLB-2850",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 2850,
+    "sfl_2_blades": 47,
+    "el_2_blades": 47,
+    "sfl_4_blades": 28,
+    "el_4_blades": 28,
+    "sfl_6_blades": 18,
+    "el_6_blades": 18,
+    "sfl_d_4_blades": 51,
+    "fl_d_4_blades": 39
+   },
+   {
+    "key": "FLB-2900",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 2900,
+    "sfl_2_blades": 48,
+    "el_2_blades": 48,
+    "sfl_4_blades": 28,
+    "el_4_blades": 28,
+    "sfl_6_blades": 19,
+    "el_6_blades": 19,
+    "sfl_d_4_blades": 52,
+    "fl_d_4_blades": 40
+   },
+   {
+    "key": "FLB-2950",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 2950,
+    "sfl_2_blades": 49,
+    "el_2_blades": 49,
+    "sfl_4_blades": 29,
+    "el_4_blades": 29,
+    "sfl_6_blades": 19,
+    "el_6_blades": 19,
+    "sfl_d_4_blades": 53,
+    "fl_d_4_blades": 40
+   },
+   {
+    "key": "FLB-3000",
+    "doctype": "FTOFixedLouverBlades",
+    "height_mm": 3000,
+    "sfl_2_blades": 50,
+    "el_2_blades": 50,
+    "sfl_4_blades": 29,
+    "el_4_blades": 29,
+    "sfl_6_blades": 19,
+    "el_6_blades": 19,
+    "sfl_d_4_blades": 54,
+    "fl_d_4_blades": 41
+   },
+   {
+    "key": "SKU43 selling",
+    "doctype": "BtbPriceListDetail",
+    "detail_type": "Item",
+    "detail": "SKU43",
+    "price_list": "Standard Selling",
+    "active": 1,
+    "price_type": "Fixed",
+    "operation_type": "One Time",
+    "include_quantity": 1,
+    "use_price_picker": 0,
+    "is_matrix": 0,
+    "matrix_type": "Volume",
+    "price": 0,
+    "valid_from": "2026-12-19 00:00:00"
+   }
+  ],
+  "feature_type_options": [
+   {
+    "feature_type": "FT89",
+    "object_type": "Item",
+    "object": "SKU43"
+   }
+  ],
+  "late_objects": [
+   {
+    "key": "boq1",
+    "doctype": "BOQ Rule",
+    "name": "BOQ-FSL-00001",
+    "product_family": "FSL",
+    "active": 1,
+    "sequence": 10,
+    "condition_logic": "and",
+    "conditions": [
+     {
+      "field": "construction",
+      "operator": "eq",
+      "value": "Extruded"
+     }
+    ],
+    "dimensions": [
+     {
+      "field": "model",
+      "value_format": "As is",
+      "value_order": "STL4.2,STL4.2-XT,SFL-2,EL-2,SFL-4,EL-4,SFL-6,EL-6,SFL-D-4,FL-D-4"
+     }
+    ],
+    "source_type": "Templated",
+    "aggregate": "{\"logic\": \"SUM\", \"aggregate\": [{\"logic\": \"MUL\", \"fields\": [\"topFrameWeight\", \"cartQty\"]}]}",
+    "identifier_template": "{model} extruded top frame",
+    "uom": "Kg"
+   },
+   {
+    "key": "boq2",
+    "doctype": "BOQ Rule",
+    "name": "BOQ-FSL-00002",
+    "product_family": "FSL",
+    "active": 1,
+    "sequence": 20,
+    "condition_logic": "and",
+    "conditions": [
+     {
+      "field": "construction",
+      "operator": "eq",
+      "value": "Extruded"
+     }
+    ],
+    "dimensions": [
+     {
+      "field": "model",
+      "value_format": "As is",
+      "value_order": "STL4.2,STL4.2-XT,SFL-2,EL-2,SFL-4,EL-4,SFL-6,EL-6,SFL-D-4,FL-D-4"
+     }
+    ],
+    "source_type": "Templated",
+    "aggregate": "{\"logic\": \"SUM\", \"aggregate\": [{\"logic\": \"MUL\", \"fields\": [\"bottomFrameWeight\", \"cartQty\"]}]}",
+    "identifier_template": "{model} extruded bottom frame",
+    "uom": "Kg"
+   },
+   {
+    "key": "boq3",
+    "doctype": "BOQ Rule",
+    "name": "BOQ-FSL-00003",
+    "product_family": "FSL",
+    "active": 1,
+    "sequence": 30,
+    "condition_logic": "and",
+    "conditions": [
+     {
+      "field": "construction",
+      "operator": "eq",
+      "value": "Extruded"
+     }
+    ],
+    "dimensions": [
+     {
+      "field": "model",
+      "value_format": "As is",
+      "value_order": "STL4.2,STL4.2-XT,SFL-2,EL-2,SFL-4,EL-4,SFL-6,EL-6,SFL-D-4,FL-D-4"
+     }
+    ],
+    "source_type": "Templated",
+    "aggregate": "{\"logic\": \"SUM\", \"aggregate\": [{\"logic\": \"MUL\", \"fields\": [\"sideFrameWeight\", \"cartQty\"]}]}",
+    "identifier_template": "{model} extruded side frame",
+    "uom": "Kg"
+   },
+   {
+    "key": "boq4",
+    "doctype": "BOQ Rule",
+    "name": "BOQ-FSL-00004",
+    "product_family": "FSL",
+    "active": 1,
+    "sequence": 40,
+    "condition_logic": "and",
+    "conditions": [
+     {
+      "field": "construction",
+      "operator": "eq",
+      "value": "Extruded"
+     }
+    ],
+    "dimensions": [
+     {
+      "field": "model",
+      "value_format": "As is",
+      "value_order": "STL4.2,STL4.2-XT,SFL-2,EL-2,SFL-4,EL-4,SFL-6,EL-6,SFL-D-4,FL-D-4"
+     }
+    ],
+    "source_type": "Templated",
+    "aggregate": "{\"logic\": \"SUM\", \"aggregate\": [{\"logic\": \"MUL\", \"fields\": [\"bladeWeight\", \"cartQty\"]}]}",
+    "identifier_template": "{model} extruded blade",
+    "uom": "Kg"
+   },
+   {
+    "key": "boq5",
+    "doctype": "BOQ Rule",
+    "name": "BOQ-FSL-00005",
+    "product_family": "FSL",
+    "active": 1,
+    "sequence": 50,
+    "condition_logic": "and",
+    "conditions": [],
+    "dimensions": [
+     {
+      "field": "material",
+      "value_format": "As is",
+      "value_order": "GI,SS304L,SS316L,AL"
+     },
+     {
+      "field": "frameCoilThickness|bladeCoilThickness",
+      "value_format": "As is",
+      "value_order": "1.00,1.20,1.50,2.00"
+     }
+    ],
+    "source_type": "Templated",
+    "aggregate": "{\"logic\": \"SUM\", \"aggregate\": [{\"slot\": \"frameCoilThickness\", \"logic\": \"MUL\", \"fields\": [\"coilWeightFrameThk\", \"cartQty\"]}, {\"slot\": \"bladeCoilThickness\", \"logic\": \"MUL\", \"fields\": [\"coilWeightBladeThk\", \"cartQty\"]}]}",
+    "identifier_template": "{material} Coil {frameCoilThickness|bladeCoilThickness}",
+    "uom": "Kg"
+   },
+   {
+    "key": "boq6",
+    "doctype": "BOQ Rule",
+    "name": "BOQ-FSL-00006",
+    "product_family": "FSL",
+    "active": 1,
+    "sequence": 60,
+    "condition_logic": "and",
+    "conditions": [
+     {
+      "field": "aluminiumFilter",
+      "operator": "neq",
+      "value": "None"
+     }
+    ],
+    "dimensions": [],
+    "source_type": "Templated",
+    "aggregate": "{\"logic\": \"SUM\", \"aggregate\": [{\"logic\": \"MUL\", \"fields\": [\"filterFrameWeight\", \"cartQty\"]}]}",
+    "identifier_literal": "AL Coil 1.50",
+    "uom": "Kg"
+   },
+   {
+    "key": "boq7",
+    "doctype": "BOQ Rule",
+    "name": "BOQ-FSL-00007",
+    "product_family": "FSL",
+    "active": 1,
+    "sequence": 70,
+    "condition_logic": "and",
+    "conditions": [
+     {
+      "field": "birdScreen",
+      "operator": "neq",
+      "value": "None"
+     }
+    ],
+    "dimensions": [
+     {
+      "field": "birdScreenLookup",
+      "value_format": "As is"
+     }
+    ],
+    "source_type": "Sourced",
+    "aggregate": "{\"logic\": \"SUM\", \"aggregate\": [{\"logic\": \"MUL\", \"fields\": [\"birdScreenArea\", \"cartQty\"]}]}",
+    "identifier_template": "{birdScreenLookup}"
+   },
+   {
+    "key": "boq8",
+    "doctype": "BOQ Rule",
+    "name": "BOQ-FSL-00008",
+    "product_family": "FSL",
+    "active": 1,
+    "sequence": 80,
+    "condition_logic": "and",
+    "conditions": [
+     {
+      "field": "aluminiumFilter",
+      "operator": "eq",
+      "value": "15mm"
+     }
+    ],
+    "dimensions": [],
+    "source_type": "Sourced",
+    "aggregate": "{\"logic\": \"SUM\", \"aggregate\": [{\"logic\": \"MUL\", \"fields\": [\"filterQty\", \"cartQty\"]}]}",
+    "identifier_literal": "Washable Aluminium Media Filter 1000x1600x15mm"
+   },
+   {
+    "key": "boq9",
+    "doctype": "BOQ Rule",
+    "name": "BOQ-FSL-00009",
+    "product_family": "FSL",
+    "active": 1,
+    "sequence": 90,
+    "condition_logic": "and",
+    "conditions": [
+     {
+      "field": "aluminiumFilter",
+      "operator": "eq",
+      "value": "25mm"
+     }
+    ],
+    "dimensions": [],
+    "source_type": "Sourced",
+    "aggregate": "{\"logic\": \"SUM\", \"aggregate\": [{\"logic\": \"MUL\", \"fields\": [\"filterQty\", \"cartQty\"]}]}",
+    "identifier_literal": "Washable Aluminium Media Filter 1000x1600x25mm"
+   },
+   {
+    "key": "boq10",
+    "doctype": "BOQ Rule",
+    "name": "BOQ-FSL-00010",
+    "product_family": "FSL",
+    "active": 1,
+    "sequence": 100,
+    "condition_logic": "and",
+    "conditions": [
+     {
+      "field": "constructionType",
+      "operator": "eq",
+      "value": "Standard"
+     }
+    ],
+    "dimensions": [],
+    "source_type": "Sourced",
+    "aggregate": "{\"logic\": \"SUM\", \"aggregate\": [{\"logic\": \"MUL\", \"fields\": [\"screwQty\", \"cartQty\"]}]}",
+    "identifier_literal": "Screws (Self-Hex head Screw 4.2X13 MM)"
+   },
+   {
+    "key": "boq11",
+    "doctype": "BOQ Rule",
+    "name": "BOQ-FSL-00011",
+    "product_family": "FSL",
+    "active": 1,
+    "sequence": 110,
+    "condition_logic": "and",
+    "conditions": [
+     {
+      "field": "productFinish",
+      "operator": "neq",
+      "value": "Mill"
+     }
+    ],
+    "dimensions": [
+     {
+      "field": "productFinish",
+      "value_format": "As is",
+      "value_order": "Powder Coated,Painted,PVDF-Kynar,PVDF-Hylar"
+     }
+    ],
+    "source_type": "Templated",
+    "aggregate": "{\"logic\": \"SUM\", \"aggregate\": [{\"logic\": \"MUL\", \"fields\": [\"coatingArea\", \"cartQty\"]}]}",
+    "identifier_template": "{productFinish} area",
+    "uom": "Sqm"
+   },
+   {
+    "key": "boq12",
+    "doctype": "BOQ Rule",
+    "name": "BOQ-FSL-00012",
+    "product_family": "FSL",
+    "active": 1,
+    "sequence": 120,
+    "condition_logic": "and",
+    "conditions": [
+     {
+      "field": "packing",
+      "operator": "neq",
+      "value": "None"
+     }
+    ],
+    "dimensions": [
+     {
+      "field": "packing",
+      "value_format": "As is",
+      "value_order": "Standard Stretch Film Wrapping,Wrapping + Cratting"
+     }
+    ],
+    "source_type": "Templated",
+    "aggregate": "{\"logic\": \"SUM\", \"aggregate\": [{\"logic\": \"MUL\", \"fields\": [\"packingArea\", \"cartQty\"]}]}",
+    "identifier_template": "Packing - {packing}",
+    "uom": "Sqm"
+   }
+  ]
+ },
+ "bundle": {
+  "label": "Fixed & Sand Trap Louvers",
+  "external_id": null,
+  "export_template": [
+   "subcategory",
+   "model",
+   "frameConstructionType",
+   "frameType",
+   "material",
+   "frameThickness",
+   "bladeThickness",
+   "widthWi",
+   "heightHi",
+   "constructionType",
+   "productFinish",
+   "colorCoating",
+   "birdScreen",
+   "aluminiumFilter",
+   "extendedSill",
+   "flangeMounting",
+   "wallFrame",
+   "msVertical",
+   "msHorizontal",
+   "packing",
+   "tagRef",
+   "noteInput"
+  ]
+ },
+ "items": {
+  "anchor": [
+   "SKU43"
+  ],
+  "catalog_categories": [
+   "CAT2"
+  ]
+ },
+ "cost_objects": {
+  "doctype": "FTOCountryWiseCost",
+  "label_field": "product_name",
+  "identifier_suffix": "FSL",
+  "rows": [
+   {
+    "product_name": "GI",
+    "existing": "FTOCountryWiseCost1"
+   },
+   {
+    "product_name": "SS304L",
+    "existing": "FTOCountryWiseCost2"
+   },
+   {
+    "product_name": "SS316L",
+    "existing": "FTOCountryWiseCost3"
+   },
+   {
+    "product_name": "AL",
+    "existing": "FTOCountryWiseCost5"
+   },
+   {
+    "product_name": "GI Density Factor",
+    "existing": "FTOCountryWiseCost389"
+   },
+   {
+    "product_name": "SS Density Factor",
+    "existing": "FTOCountryWiseCost388"
+   },
+   {
+    "product_name": "AL/EALDensityFactor",
+    "existing": "FTO44216"
+   },
+   {
+    "product_name": "Standard Stretch Film Wrapping Cost",
+    "existing": "FTO00019"
+   },
+   {
+    "product_name": "Wrapping + Cratting Cost",
+    "existing": "FTO00057"
+   },
+   {
+    "product_name": "Washable Aluminium Media Filter 1000x1600x15mm",
+    "existing": "FTO00082"
+   },
+   {
+    "product_name": "Washable Aluminium Media Filter 1000x1600x25mm",
+    "existing": "FTO00083"
+   },
+   {
+    "product_name": "Screws (Self-Hex head Screw 4.2X13 MM)",
+    "existing": "FTOCountryWiseCost146"
+   },
+   {
+    "product_name": "GI 6.35x6.35x0.80mm",
+    "existing": "FTO00058"
+   },
+   {
+    "product_name": "GI 9.5x9.5x0.80mm",
+    "existing": "FTO00059"
+   },
+   {
+    "product_name": "GI 9.5x9.5x1.00mm",
+    "existing": "FTO00060"
+   },
+   {
+    "product_name": "GI 12.5x12.5x1.00mm",
+    "existing": "FTO00061"
+   },
+   {
+    "product_name": "GI 12.5x12.5x1.20mm",
+    "existing": "FTO00062"
+   },
+   {
+    "product_name": "GI 12.5x12.5x1.50mm",
+    "existing": "FTO00063"
+   },
+   {
+    "product_name": "GI 25x25x1.00mm",
+    "existing": "FTO00064"
+   },
+   {
+    "product_name": "GI 25x25x1.50mm",
+    "existing": "FTO00065"
+   },
+   {
+    "product_name": "SS 6.35x6.35x0.80mm",
+    "existing": "FTO00066"
+   },
+   {
+    "product_name": "SS 9.5x9.5x0.80mm",
+    "existing": "FTO00067"
+   },
+   {
+    "product_name": "SS 9.5x9.5x1.00mm",
+    "existing": "FTO00068"
+   },
+   {
+    "product_name": "SS 12.5x12.5x1.00mm",
+    "existing": "FTO00069"
+   },
+   {
+    "product_name": "SS 12.5x12.5x1.20mm",
+    "existing": "FTO00070"
+   },
+   {
+    "product_name": "SS 12.5x12.5x1.50mm",
+    "existing": "FTO00071"
+   },
+   {
+    "product_name": "SS 25x25x1.00mm",
+    "existing": "FTO00072"
+   },
+   {
+    "product_name": "SS 25x25x1.50mm",
+    "existing": "FTO00073"
+   },
+   {
+    "product_name": "AL 6.35x6.35x0.80mm",
+    "existing": "FTO00074"
+   },
+   {
+    "product_name": "AL 9.5x9.5x0.80mm",
+    "existing": "FTO00075"
+   },
+   {
+    "product_name": "AL 9.5x9.5x1.00mm",
+    "existing": "FTO00076"
+   },
+   {
+    "product_name": "AL 12.5x12.5x1.00mm",
+    "existing": "FTO00077"
+   },
+   {
+    "product_name": "AL 12.5x12.5x1.20mm",
+    "existing": "FTO00078"
+   },
+   {
+    "product_name": "AL 12.5x12.5x1.50mm",
+    "existing": "FTO00079"
+   },
+   {
+    "product_name": "AL 25x25x1.00mm",
+    "existing": "FTO00080"
+   },
+   {
+    "product_name": "AL 25x25x1.50mm",
+    "existing": "FTO00081"
+   },
+   {
+    "product_name": "Powder Coated Cost",
+    "existing": "FTO00087"
+   },
+   {
+    "product_name": "Painted Cost",
+    "existing": "FTO00088"
+   },
+   {
+    "product_name": "PVDF-Kynar Cost",
+    "existing": "FTO00089"
+   },
+   {
+    "product_name": "PVDF-Hylar Cost",
+    "existing": "FTO00090"
+   },
+   {
+    "product_name": "RAL 1013 - Oyster White Factor",
+    "existing": "FTO00095"
+   },
+   {
+    "product_name": "RAL 1014 - Ivory Factor",
+    "existing": "FTO00098"
+   },
+   {
+    "product_name": "RAL 1015 - Light Ivory Factor",
+    "existing": "FTO00096"
+   },
+   {
+    "product_name": "RAL 1019 - Grey Beige Factor",
+    "existing": "FTO00097"
+   },
+   {
+    "product_name": "RAL 3003 - Ruby Red Factor",
+    "existing": "FTO00112"
+   },
+   {
+    "product_name": "RAL 3016 - Coral Red Factor",
+    "existing": "FTO00113"
+   },
+   {
+    "product_name": "RAL 5010 - Gentian Blue Factor",
+    "existing": "FTO00111"
+   },
+   {
+    "product_name": "RAL 6005 - Moss Green Factor",
+    "existing": "FTO00109"
+   },
+   {
+    "product_name": "RAL 6009 - Fir Green Factor",
+    "existing": "FTO00110"
+   },
+   {
+    "product_name": "RAL 7016 - Anthracite Grey Factor",
+    "existing": "FTO00101"
+   },
+   {
+    "product_name": "RAL 7024 - Graphite Grey Factor",
+    "existing": "FTO00102"
+   },
+   {
+    "product_name": "RAL 7035 - Light Grey Factor",
+    "existing": "FTO00092"
+   },
+   {
+    "product_name": "RAL 7037 - Dusty Grey Factor",
+    "existing": "FTO00100"
+   },
+   {
+    "product_name": "RAL 7040 - Window Grey Factor",
+    "existing": "FTO00099"
+   },
+   {
+    "product_name": "RAL 8017 - Chocolate Brown Factor",
+    "existing": "FTO00104"
+   },
+   {
+    "product_name": "RAL 8019 - Grey Brown Factor",
+    "existing": "FTO00105"
+   },
+   {
+    "product_name": "RAL 8028 - Terra Brown Factor",
+    "existing": "FTO00106"
+   },
+   {
+    "product_name": "RAL 9001 - Cream Factor",
+    "existing": "FTO00094"
+   },
+   {
+    "product_name": "RAL 9003 - Signal White Factor",
+    "existing": "FTO00093"
+   },
+   {
+    "product_name": "RAL 9005 - Jet Black Factor",
+    "existing": "FTO00103"
+   },
+   {
+    "product_name": "RAL 9006 - White Aluminium Factor",
+    "existing": "FTO00107"
+   },
+   {
+    "product_name": "RAL 9007 - Grey Aluminium Factor",
+    "existing": "FTO00108"
+   },
+   {
+    "product_name": "RAL 9010 - Pure White Factor",
+    "existing": "FTO00091"
+   },
+   {
+    "product_name": "Special RAL Factor",
+    "existing": "FTO00114"
+   },
+   {
+    "product_name": "AL Extrusion Profile",
+    "boq_identifier": "AL Extrusion Profile (FSL)",
+    "item_code": "AL Extrusion Profile (Frame & Blade)",
+    "category": "Extrusion",
+    "custom_cost_type": "Country Specific",
+    "unit": "Kg",
+    "cost": 20.0,
+    "site_costs": {
+     "UAE": 20.0,
+     "Qatar": 20.0,
+     "KSA": 20.0,
+     "Egypt": 20.0
+    }
+   },
+   {
+    "product_name": "AL Welding Cost",
+    "boq_identifier": "AL Welding Cost (FSL)",
+    "item_code": "AL Welding Cost",
+    "category": "Welding",
+    "custom_cost_type": "Country Specific",
+    "unit": "m",
+    "cost": 100.0,
+    "site_costs": {
+     "UAE": 96.0,
+     "Qatar": 100.0,
+     "KSA": 100.0,
+     "Egypt": 1450.0
+    }
+   },
+   {
+    "product_name": "GI Welding Cost",
+    "boq_identifier": "GI Welding Cost (FSL)",
+    "item_code": "GI Welding Cost",
+    "category": "Welding",
+    "custom_cost_type": "Country Specific",
+    "unit": "m",
+    "cost": 25.0,
+    "site_costs": {
+     "UAE": 24.0,
+     "Qatar": 25.0,
+     "KSA": 25.0,
+     "Egypt": 363.0
+    }
+   },
+   {
+    "product_name": "SS Welding Cost",
+    "boq_identifier": "SS Welding Cost (FSL)",
+    "item_code": "SS Welding Cost",
+    "category": "Welding",
+    "custom_cost_type": "Country Specific",
+    "unit": "m",
+    "cost": 88.0,
+    "site_costs": {
+     "UAE": 84.0,
+     "Qatar": 88.0,
+     "KSA": 88.0,
+     "Egypt": 1270.0
+    }
+   },
+   {
+    "product_name": "Fixed Frame Minutes per Section",
+    "boq_identifier": "Fixed Frame Minutes per Section (FSL)",
+    "item_code": "Fixed Frame Minutes per Section",
+    "category": "Labour & Assembly",
+    "custom_cost_type": "Country Specific",
+    "unit": "Minutes",
+    "cost": 15.0,
+    "site_costs": {
+     "UAE": 15.0,
+     "Qatar": 15.0,
+     "KSA": 15.0,
+     "Egypt": 15.0
+    }
+   },
+   {
+    "product_name": "Variable Frame Minutes per M",
+    "boq_identifier": "Variable Frame Minutes per M (FSL)",
+    "item_code": "Variable Frame Minutes per M",
+    "category": "Labour & Assembly",
+    "custom_cost_type": "Country Specific",
+    "unit": "Minutes",
+    "cost": 7.0,
+    "site_costs": {
+     "UAE": 7.0,
+     "Qatar": 7.0,
+     "KSA": 7.0,
+     "Egypt": 7.0
+    }
+   },
+   {
+    "product_name": "Fixed Blade Minutes per Blade",
+    "boq_identifier": "Fixed Blade Minutes per Blade (FSL)",
+    "item_code": "Fixed Blade Minutes per Blade",
+    "category": "Labour & Assembly",
+    "custom_cost_type": "Country Specific",
+    "unit": "Minutes",
+    "cost": 5.0,
+    "site_costs": {
+     "UAE": 5.0,
+     "Qatar": 5.0,
+     "KSA": 5.0,
+     "Egypt": 5.0
+    }
+   },
+   {
+    "product_name": "Variable Blade Minutes per Blade",
+    "boq_identifier": "Variable Blade Minutes per Blade (FSL)",
+    "item_code": "Variable Blade Minutes per Blade",
+    "category": "Labour & Assembly",
+    "custom_cost_type": "Country Specific",
+    "unit": "Minutes",
+    "cost": 5.0,
+    "site_costs": {
+     "UAE": 5.0,
+     "Qatar": 5.0,
+     "KSA": 5.0,
+     "Egypt": 5.0
+    }
+   },
+   {
+    "product_name": "Cost per Hour",
+    "boq_identifier": "Cost per Hour (FSL)",
+    "item_code": "Cost per Hour",
+    "category": "Hourly Rate",
+    "custom_cost_type": "Country Specific",
+    "unit": "Currency",
+    "cost": 20.0,
+    "site_costs": {
+     "UAE": 15.0,
+     "Qatar": 20.0,
+     "KSA": 25.0,
+     "Egypt": 15.0
+    }
+   },
+   {
+    "product_name": "Overhead Percentage",
+    "boq_identifier": "Overhead Percentage (FSL)",
+    "item_code": "Overhead Percentage",
+    "category": "Overhead",
+    "custom_cost_type": "Country Specific",
+    "unit": "%",
+    "cost": 0.3,
+    "site_costs": {
+     "UAE": 0.3,
+     "Qatar": 0.3,
+     "KSA": 0.3,
+     "Egypt": 0.3
+    }
+   },
+   {
+    "product_name": "Profit",
+    "boq_identifier": "Profit (FSL)",
+    "item_code": "Profit",
+    "category": "Factor",
+    "custom_cost_type": "Country Specific",
+    "unit": "%",
+    "cost": 0.4,
+    "site_costs": {
+     "UAE": 0.4,
+     "Qatar": 0.4,
+     "KSA": 0.5,
+     "Egypt": 0.4
+    }
+   },
+   {
+    "product_name": "Accessories Wastage",
+    "boq_identifier": "Accessories Wastage (FSL)",
+    "item_code": "Accessories Wastage",
+    "category": "Wastage",
+    "custom_cost_type": "Country Specific",
+    "unit": "%",
+    "cost": 0.03,
+    "site_costs": {
+     "UAE": 0.03,
+     "Qatar": 0.03,
+     "KSA": 0.03,
+     "Egypt": 0.03
+    }
+   },
+   {
+    "product_name": "Blade Wastage",
+    "boq_identifier": "Blade Wastage (FSL)",
+    "item_code": "Blade Wastage",
+    "category": "Wastage",
+    "custom_cost_type": "Country Specific",
+    "unit": "%",
+    "cost": 0.12,
+    "site_costs": {
+     "UAE": 0.12,
+     "Qatar": 0.12,
+     "KSA": 0.12,
+     "Egypt": 0.12
+    }
+   },
+   {
+    "product_name": "Frame Wastage",
+    "boq_identifier": "Frame Wastage (FSL)",
+    "item_code": "Frame Wastage",
+    "category": "Wastage",
+    "custom_cost_type": "Country Specific",
+    "unit": "%",
+    "cost": 0.1,
+    "site_costs": {
+     "UAE": 0.1,
+     "Qatar": 0.1,
+     "KSA": 0.1,
+     "Egypt": 0.1
+    }
+   }
+  ]
+ },
+ "feature_types": [
+  {
+   "key": "subcategory",
+   "label": "FSL Sub-Category",
+   "data_type": "Value List",
+   "values": [
+    {
+     "value": "Sand Trap Louvers"
+    },
+    {
+     "value": "Fixed Louvers"
+    },
+    {
+     "value": "Fixed Drainable Louvers"
+    }
+   ]
+  },
+  {
+   "key": "model",
+   "label": "FSL Model",
+   "data_type": "Object List",
+   "object_type": "FTOCVSUnique",
+   "data_text_field": "custom_unique_id",
+   "additional_fields": "custom_unique_id,blade_type,min_width,min_height,max_single_section_width,max_single_section_height,max_multi_section_width2,max_multi_section_height2,frame_thickness,blade_thickness,frameoil_width",
+   "objects": [
+    {
+     "master": "STL4.2"
+    },
+    {
+     "master": "STL4.2-XT"
+    },
+    {
+     "master": "SFL-2"
+    },
+    {
+     "master": "EL-2"
+    },
+    {
+     "master": "SFL-4"
+    },
+    {
+     "master": "EL-4"
+    },
+    {
+     "master": "SFL-6"
+    },
+    {
+     "master": "EL-6"
+    },
+    {
+     "master": "SFL-D-4"
+    },
+    {
+     "master": "FL-D-4"
+    }
+   ]
+  },
+  {
+   "key": "modelItems",
+   "label": "FSL Model Items",
+   "data_type": "Object List",
+   "object_type": "Item",
+   "data_text_field": "item_code",
+   "additional_fields": "item_code,item_name",
+   "objects": [
+    {
+     "object": "STL4.2"
+    },
+    {
+     "object": "STL4.2-XT"
+    },
+    {
+     "object": "SFL-2"
+    },
+    {
+     "object": "EL-2"
+    },
+    {
+     "object": "SFL-4"
+    },
+    {
+     "object": "EL-4"
+    },
+    {
+     "object": "SFL-6"
+    },
+    {
+     "object": "EL-6"
+    },
+    {
+     "object": "SFL-D-4"
+    },
+    {
+     "object": "FL-D-4"
+    }
+   ]
+  },
+  {
+   "key": "frameConstruction",
+   "label": "FSL Frame Construction Type",
+   "data_type": "Value List",
+   "values": [
+    {
+     "value": "Extruded"
+    },
+    {
+     "value": "Formed"
+    }
+   ]
+  },
+  {
+   "key": "frameType",
+   "label": "FSL Frame Type",
+   "data_type": "Value List",
+   "values": [
+    {
+     "value": "Duct Mount Frame"
+    },
+    {
+     "value": "Box Frame"
+    },
+    {
+     "value": "U Frame"
+    },
+    {
+     "value": "Inverted U Frame"
+    },
+    {
+     "value": "L Frame"
+    }
+   ]
+  },
+  {
+   "key": "material",
+   "label": "FSL Material",
+   "data_type": "Value List",
+   "values": [
+    {
+     "value": "GI"
+    },
+    {
+     "value": "SS304L"
+    },
+    {
+     "value": "SS316L"
+    },
+    {
+     "value": "AL"
+    }
+   ]
+  },
+  {
+   "key": "frameThickness",
+   "label": "FSL Frame Thickness",
+   "data_type": "Value List",
+   "values": [
+    {
+     "value": "1.0"
+    },
+    {
+     "value": "1.2"
+    },
+    {
+     "value": "1.5"
+    },
+    {
+     "value": "2.0"
+    }
+   ]
+  },
+  {
+   "key": "bladeThickness",
+   "label": "FSL Blade Thickness",
+   "data_type": "Value List",
+   "values": [
+    {
+     "value": "1.0"
+    },
+    {
+     "value": "1.2"
+    },
+    {
+     "value": "1.5"
+    },
+    {
+     "value": "2.0"
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "label": "FSL Construction Type",
+   "data_type": "Value List",
+   "values": [
+    {
+     "value": "Standard"
+    },
+    {
+     "value": "Welded"
+    }
+   ]
+  },
+  {
+   "key": "finish",
+   "label": "FSL Product Finish",
+   "data_type": "Value List",
+   "values": [
+    {
+     "value": "Mill"
+    },
+    {
+     "value": "Powder Coated"
+    },
+    {
+     "value": "Painted"
+    },
+    {
+     "value": "PVDF-Kynar"
+    },
+    {
+     "value": "PVDF-Hylar"
+    }
+   ]
+  },
+  {
+   "key": "color",
+   "label": "FSL Color Coating",
+   "data_type": "Value List",
+   "values": [
+    {
+     "value": "RAL 1013 - Oyster White"
+    },
+    {
+     "value": "RAL 1014 - Ivory"
+    },
+    {
+     "value": "RAL 1015 - Light Ivory"
+    },
+    {
+     "value": "RAL 1019 - Grey Beige"
+    },
+    {
+     "value": "RAL 3003 - Ruby Red"
+    },
+    {
+     "value": "RAL 3016 - Coral Red"
+    },
+    {
+     "value": "RAL 5010 - Gentian Blue"
+    },
+    {
+     "value": "RAL 6005 - Moss Green"
+    },
+    {
+     "value": "RAL 6009 - Fir Green"
+    },
+    {
+     "value": "RAL 7016 - Anthracite Grey"
+    },
+    {
+     "value": "RAL 7024 - Graphite Grey"
+    },
+    {
+     "value": "RAL 7035 - Light Grey"
+    },
+    {
+     "value": "RAL 7037 - Dusty Grey"
+    },
+    {
+     "value": "RAL 7040 - Window Grey"
+    },
+    {
+     "value": "RAL 8017 - Chocolate Brown"
+    },
+    {
+     "value": "RAL 8019 - Grey Brown"
+    },
+    {
+     "value": "RAL 8028 - Terra Brown"
+    },
+    {
+     "value": "RAL 9001 - Cream"
+    },
+    {
+     "value": "RAL 9003 - Signal White"
+    },
+    {
+     "value": "RAL 9005 - Jet Black"
+    },
+    {
+     "value": "RAL 9006 - White Aluminium"
+    },
+    {
+     "value": "RAL 9007 - Grey Aluminium"
+    },
+    {
+     "value": "RAL 9010 - Pure White"
+    },
+    {
+     "value": "Special RAL"
+    }
+   ]
+  },
+  {
+   "key": "bird",
+   "label": "FSL Bird Screen",
+   "data_type": "Value List",
+   "values": [
+    {
+     "value": "None"
+    },
+    {
+     "value": "6.35x6.35x0.80mm"
+    },
+    {
+     "value": "9.5x9.5x0.80mm"
+    },
+    {
+     "value": "9.5x9.5x1.00mm"
+    },
+    {
+     "value": "12.5x12.5x1.00mm"
+    },
+    {
+     "value": "12.5x12.5x1.20mm"
+    },
+    {
+     "value": "12.5x12.5x1.50mm"
+    },
+    {
+     "value": "25x25x1.00mm"
+    },
+    {
+     "value": "25x25x1.50mm"
+    }
+   ]
+  },
+  {
+   "key": "filter",
+   "label": "FSL Aluminium Filter",
+   "data_type": "Value List",
+   "values": [
+    {
+     "value": "None"
+    },
+    {
+     "value": "15mm"
+    },
+    {
+     "value": "25mm"
+    }
+   ]
+  },
+  {
+   "key": "flange",
+   "label": "FSL Flange Mounting",
+   "data_type": "Value List",
+   "values": [
+    {
+     "value": "None"
+    },
+    {
+     "value": "25X25"
+    },
+    {
+     "value": "25X38"
+    },
+    {
+     "value": "25X50"
+    }
+   ]
+  },
+  {
+   "key": "wallFrame",
+   "label": "FSL Wall Installation Frame",
+   "data_type": "Value List",
+   "values": [
+    {
+     "value": "None"
+    },
+    {
+     "value": "25x50"
+    },
+    {
+     "value": "50x50"
+    },
+    {
+     "value": "75X75"
+    }
+   ]
+  },
+  {
+   "key": "ms",
+   "label": "FSL Multi-Section Assembly",
+   "data_type": "Value List",
+   "values": [
+    {
+     "value": "None"
+    },
+    {
+     "value": "Flat Bar"
+    },
+    {
+     "value": "U Channel"
+    }
+   ]
+  },
+  {
+   "key": "packing",
+   "label": "FSL Packing",
+   "data_type": "Value List",
+   "values": [
+    {
+     "value": "None"
+    },
+    {
+     "value": "Standard Stretch Film Wrapping"
+    },
+    {
+     "value": "Wrapping + Cratting"
+    }
+   ]
+  },
+  {
+   "key": "variant",
+   "label": "FSL Variant",
+   "data_type": "Value List",
+   "values": [
+    {
+     "value": "STL Extruded"
+    },
+    {
+     "value": "STL Formed"
+    },
+    {
+     "value": "SFL Extruded"
+    },
+    {
+     "value": "SFL Formed"
+    },
+    {
+     "value": "FLD Extruded"
+    }
+   ]
+  },
+  {
+   "key": "cost",
+   "label": "FSL Cost",
+   "data_type": "Object List",
+   "object_type": "FTOCountryWiseCost",
+   "data_text_field": "boq_identifier",
+   "additional_fields": "item_code,cost",
+   "objects": [
+    {
+     "object": "FTOCountryWiseCost1"
+    },
+    {
+     "object": "FTOCountryWiseCost2"
+    },
+    {
+     "object": "FTOCountryWiseCost3"
+    },
+    {
+     "object": "FTOCountryWiseCost5"
+    },
+    {
+     "object": "FTOCountryWiseCost389"
+    },
+    {
+     "object": "FTOCountryWiseCost388"
+    },
+    {
+     "object": "FTO44216"
+    },
+    {
+     "object": "FTO00019"
+    },
+    {
+     "object": "FTO00057"
+    },
+    {
+     "object": "FTO00082"
+    },
+    {
+     "object": "FTO00083"
+    },
+    {
+     "object": "FTOCountryWiseCost146"
+    },
+    {
+     "object": "FTO00058"
+    },
+    {
+     "object": "FTO00059"
+    },
+    {
+     "object": "FTO00060"
+    },
+    {
+     "object": "FTO00061"
+    },
+    {
+     "object": "FTO00062"
+    },
+    {
+     "object": "FTO00063"
+    },
+    {
+     "object": "FTO00064"
+    },
+    {
+     "object": "FTO00065"
+    },
+    {
+     "object": "FTO00066"
+    },
+    {
+     "object": "FTO00067"
+    },
+    {
+     "object": "FTO00068"
+    },
+    {
+     "object": "FTO00069"
+    },
+    {
+     "object": "FTO00070"
+    },
+    {
+     "object": "FTO00071"
+    },
+    {
+     "object": "FTO00072"
+    },
+    {
+     "object": "FTO00073"
+    },
+    {
+     "object": "FTO00074"
+    },
+    {
+     "object": "FTO00075"
+    },
+    {
+     "object": "FTO00076"
+    },
+    {
+     "object": "FTO00077"
+    },
+    {
+     "object": "FTO00078"
+    },
+    {
+     "object": "FTO00079"
+    },
+    {
+     "object": "FTO00080"
+    },
+    {
+     "object": "FTO00081"
+    },
+    {
+     "object": "FTO00087"
+    },
+    {
+     "object": "FTO00088"
+    },
+    {
+     "object": "FTO00089"
+    },
+    {
+     "object": "FTO00090"
+    },
+    {
+     "object": "FTO00095"
+    },
+    {
+     "object": "FTO00098"
+    },
+    {
+     "object": "FTO00096"
+    },
+    {
+     "object": "FTO00097"
+    },
+    {
+     "object": "FTO00112"
+    },
+    {
+     "object": "FTO00113"
+    },
+    {
+     "object": "FTO00111"
+    },
+    {
+     "object": "FTO00109"
+    },
+    {
+     "object": "FTO00110"
+    },
+    {
+     "object": "FTO00101"
+    },
+    {
+     "object": "FTO00102"
+    },
+    {
+     "object": "FTO00092"
+    },
+    {
+     "object": "FTO00100"
+    },
+    {
+     "object": "FTO00099"
+    },
+    {
+     "object": "FTO00104"
+    },
+    {
+     "object": "FTO00105"
+    },
+    {
+     "object": "FTO00106"
+    },
+    {
+     "object": "FTO00094"
+    },
+    {
+     "object": "FTO00093"
+    },
+    {
+     "object": "FTO00103"
+    },
+    {
+     "object": "FTO00107"
+    },
+    {
+     "object": "FTO00108"
+    },
+    {
+     "object": "FTO00091"
+    },
+    {
+     "object": "FTO00114"
+    },
+    {
+     "cost_row": "AL Extrusion Profile"
+    },
+    {
+     "cost_row": "AL Welding Cost"
+    },
+    {
+     "cost_row": "GI Welding Cost"
+    },
+    {
+     "cost_row": "SS Welding Cost"
+    },
+    {
+     "cost_row": "Fixed Frame Minutes per Section"
+    },
+    {
+     "cost_row": "Variable Frame Minutes per M"
+    },
+    {
+     "cost_row": "Fixed Blade Minutes per Blade"
+    },
+    {
+     "cost_row": "Variable Blade Minutes per Blade"
+    },
+    {
+     "cost_row": "Cost per Hour"
+    },
+    {
+     "cost_row": "Overhead Percentage"
+    },
+    {
+     "cost_row": "Profit"
+    },
+    {
+     "cost_row": "Accessories Wastage"
+    },
+    {
+     "cost_row": "Blade Wastage"
+    },
+    {
+     "cost_row": "Frame Wastage"
+    }
+   ]
+  },
+  {
+   "key": "bladeRow",
+   "label": "FSL Blade Table",
+   "data_type": "Object List",
+   "object_type": "FTOFixedLouverBlades",
+   "data_text_field": "height_mm",
+   "additional_fields": "height_mm,sfl_2_blades,el_2_blades,sfl_4_blades,el_4_blades,sfl_6_blades,el_6_blades,sfl_d_4_blades,fl_d_4_blades",
+   "objects": [
+    {
+     "master": "FLB-300"
+    },
+    {
+     "master": "FLB-350"
+    },
+    {
+     "master": "FLB-400"
+    },
+    {
+     "master": "FLB-450"
+    },
+    {
+     "master": "FLB-500"
+    },
+    {
+     "master": "FLB-550"
+    },
+    {
+     "master": "FLB-600"
+    },
+    {
+     "master": "FLB-650"
+    },
+    {
+     "master": "FLB-700"
+    },
+    {
+     "master": "FLB-750"
+    },
+    {
+     "master": "FLB-800"
+    },
+    {
+     "master": "FLB-850"
+    },
+    {
+     "master": "FLB-900"
+    },
+    {
+     "master": "FLB-950"
+    },
+    {
+     "master": "FLB-1000"
+    },
+    {
+     "master": "FLB-1050"
+    },
+    {
+     "master": "FLB-1100"
+    },
+    {
+     "master": "FLB-1150"
+    },
+    {
+     "master": "FLB-1200"
+    },
+    {
+     "master": "FLB-1250"
+    },
+    {
+     "master": "FLB-1300"
+    },
+    {
+     "master": "FLB-1350"
+    },
+    {
+     "master": "FLB-1400"
+    },
+    {
+     "master": "FLB-1450"
+    },
+    {
+     "master": "FLB-1500"
+    },
+    {
+     "master": "FLB-1550"
+    },
+    {
+     "master": "FLB-1600"
+    },
+    {
+     "master": "FLB-1650"
+    },
+    {
+     "master": "FLB-1700"
+    },
+    {
+     "master": "FLB-1750"
+    },
+    {
+     "master": "FLB-1800"
+    },
+    {
+     "master": "FLB-1850"
+    },
+    {
+     "master": "FLB-1900"
+    },
+    {
+     "master": "FLB-1950"
+    },
+    {
+     "master": "FLB-2000"
+    },
+    {
+     "master": "FLB-2050"
+    },
+    {
+     "master": "FLB-2100"
+    },
+    {
+     "master": "FLB-2150"
+    },
+    {
+     "master": "FLB-2200"
+    },
+    {
+     "master": "FLB-2250"
+    },
+    {
+     "master": "FLB-2300"
+    },
+    {
+     "master": "FLB-2350"
+    },
+    {
+     "master": "FLB-2400"
+    },
+    {
+     "master": "FLB-2450"
+    },
+    {
+     "master": "FLB-2500"
+    },
+    {
+     "master": "FLB-2550"
+    },
+    {
+     "master": "FLB-2600"
+    },
+    {
+     "master": "FLB-2650"
+    },
+    {
+     "master": "FLB-2700"
+    },
+    {
+     "master": "FLB-2750"
+    },
+    {
+     "master": "FLB-2800"
+    },
+    {
+     "master": "FLB-2850"
+    },
+    {
+     "master": "FLB-2900"
+    },
+    {
+     "master": "FLB-2950"
+    },
+    {
+     "master": "FLB-3000"
+    }
+   ]
+  },
+  {
+   "key": "yesno",
+   "existing": "FT60"
+  },
+  {
+   "key": "product",
+   "existing": "FT89"
+  }
+ ],
+ "structures": [
+  {
+   "key": "Fixed & Sand Trap Louvers",
+   "label": "Fixed & Sand Trap Louvers",
+   "parent": null,
+   "sequence": 0
+  },
+  {
+   "key": "Lookups",
+   "label": "Lookups",
+   "parent": "Fixed & Sand Trap Louvers",
+   "sequence": 1
+  },
+  {
+   "key": "Sections",
+   "label": "Sections",
+   "parent": "Fixed & Sand Trap Louvers",
+   "sequence": 2
+  },
+  {
+   "key": "Frame",
+   "label": "Frame",
+   "parent": "Fixed & Sand Trap Louvers",
+   "sequence": 3
+  },
+  {
+   "key": "Blades",
+   "label": "Blades",
+   "parent": "Fixed & Sand Trap Louvers",
+   "sequence": 4
+  },
+  {
+   "key": "Options",
+   "label": "Options",
+   "parent": "Fixed & Sand Trap Louvers",
+   "sequence": 5
+  },
+  {
+   "key": "Processing Minutes",
+   "label": "Processing Minutes",
+   "parent": "Fixed & Sand Trap Louvers",
+   "sequence": 6
+  },
+  {
+   "key": "Cost",
+   "label": "Cost",
+   "parent": "Fixed & Sand Trap Louvers",
+   "sequence": 7
+  },
+  {
+   "key": "Factors",
+   "label": "Factors",
+   "parent": "Fixed & Sand Trap Louvers",
+   "sequence": 8
+  }
+ ],
+ "features": [
+  {
+   "structure": "Fixed & Sand Trap Louvers",
+   "field": "tagRef",
+   "label": "Tag Ref",
+   "control_type": "Textbox",
+   "sequence": 1
+  },
+  {
+   "structure": "Fixed & Sand Trap Louvers",
+   "field": "notes",
+   "label": "Notes (printed)",
+   "control_type": "Textbox",
+   "sequence": 2
+  },
+  {
+   "structure": "Fixed & Sand Trap Louvers",
+   "field": "noteInput",
+   "label": "Notes",
+   "control_type": "Textbox",
+   "sequence": 2
+  },
+  {
+   "structure": "Fixed & Sand Trap Louvers",
+   "field": "subcategory",
+   "label": "Sub-Category",
+   "control_type": "Dropdown",
+   "sequence": 3,
+   "feature_types": [
+    "subcategory"
+   ]
+  },
+  {
+   "structure": "Fixed & Sand Trap Louvers",
+   "field": "model",
+   "label": "Model No.",
+   "control_type": "Dropdown",
+   "sequence": 4,
+   "feature_types": [
+    "model"
+   ]
+  },
+  {
+   "structure": "Fixed & Sand Trap Louvers",
+   "field": "modelDescription",
+   "label": "Model Description",
+   "control_type": "Textbox",
+   "sequence": 5
+  },
+  {
+   "structure": "Fixed & Sand Trap Louvers",
+   "field": "frameConstructionType",
+   "label": "Frame Construction Type",
+   "control_type": "Dropdown",
+   "sequence": 6,
+   "feature_types": [
+    "frameConstruction"
+   ]
+  },
+  {
+   "structure": "Fixed & Sand Trap Louvers",
+   "field": "frameType",
+   "label": "Frame Type",
+   "control_type": "Dropdown",
+   "sequence": 7,
+   "feature_types": [
+    "frameType"
+   ]
+  },
+  {
+   "structure": "Fixed & Sand Trap Louvers",
+   "field": "material",
+   "label": "Material",
+   "control_type": "Dropdown",
+   "sequence": 8,
+   "feature_types": [
+    "material"
+   ]
+  },
+  {
+   "structure": "Fixed & Sand Trap Louvers",
+   "field": "frameThickness",
+   "label": "Frame Thickness",
+   "control_type": "Dropdown",
+   "sequence": 9,
+   "feature_types": [
+    "frameThickness"
+   ]
+  },
+  {
+   "structure": "Fixed & Sand Trap Louvers",
+   "field": "bladeThickness",
+   "label": "Blade Thickness",
+   "control_type": "Dropdown",
+   "sequence": 10,
+   "feature_types": [
+    "bladeThickness"
+   ]
+  },
+  {
+   "structure": "Fixed & Sand Trap Louvers",
+   "field": "widthWi",
+   "label": "Width (WI)",
+   "control_type": "Number",
+   "sequence": 11,
+   "settings": {
+    "displayFormat": "1.0-0"
+   }
+  },
+  {
+   "structure": "Fixed & Sand Trap Louvers",
+   "field": "heightHi",
+   "label": "Height (HI)",
+   "control_type": "Number",
+   "sequence": 12,
+   "settings": {
+    "displayFormat": "1.0-0"
+   }
+  },
+  {
+   "structure": "Fixed & Sand Trap Louvers",
+   "field": "constructionType",
+   "label": "Construction Type",
+   "control_type": "Dropdown",
+   "sequence": 13,
+   "feature_types": [
+    "construction"
+   ]
+  },
+  {
+   "structure": "Fixed & Sand Trap Louvers",
+   "field": "productFinish",
+   "label": "Product Finish",
+   "control_type": "Dropdown",
+   "sequence": 14,
+   "feature_types": [
+    "finish"
+   ]
+  },
+  {
+   "structure": "Fixed & Sand Trap Louvers",
+   "field": "colorCoating",
+   "label": "Color Coating",
+   "control_type": "Dropdown",
+   "sequence": 15,
+   "feature_types": [
+    "color"
+   ]
+  },
+  {
+   "structure": "Fixed & Sand Trap Louvers",
+   "field": "birdScreen",
+   "label": "Bird Screen",
+   "control_type": "Dropdown",
+   "sequence": 16,
+   "feature_types": [
+    "bird"
+   ]
+  },
+  {
+   "structure": "Fixed & Sand Trap Louvers",
+   "field": "aluminiumFilter",
+   "label": "Aluminium Filter",
+   "control_type": "Dropdown",
+   "sequence": 17,
+   "feature_types": [
+    "filter"
+   ]
+  },
+  {
+   "structure": "Fixed & Sand Trap Louvers",
+   "field": "extendedSill",
+   "label": "Extended Sill",
+   "control_type": "Dropdown",
+   "sequence": 18,
+   "feature_types": [
+    "yesno"
+   ]
+  },
+  {
+   "structure": "Fixed & Sand Trap Louvers",
+   "field": "flangeMounting",
+   "label": "Flange Mounting",
+   "control_type": "Dropdown",
+   "sequence": 19,
+   "feature_types": [
+    "flange"
+   ]
+  },
+  {
+   "structure": "Fixed & Sand Trap Louvers",
+   "field": "wallFrame",
+   "label": "Wall Installation Frame",
+   "control_type": "Dropdown",
+   "sequence": 20,
+   "feature_types": [
+    "wallFrame"
+   ]
+  },
+  {
+   "structure": "Fixed & Sand Trap Louvers",
+   "field": "msVertical",
+   "label": "Multi-Section Assembly (Vertical)",
+   "control_type": "Dropdown",
+   "sequence": 21,
+   "feature_types": [
+    "ms"
+   ],
+   "caption": "Qty only - quote as separate Quotation Item"
+  },
+  {
+   "structure": "Fixed & Sand Trap Louvers",
+   "field": "msHorizontal",
+   "label": "Multi-Section Assembly (Horizontal)",
+   "control_type": "Dropdown",
+   "sequence": 22,
+   "feature_types": [
+    "ms"
+   ],
+   "caption": "Qty only - quote as separate Quotation Item"
+  },
+  {
+   "structure": "Fixed & Sand Trap Louvers",
+   "field": "packing",
+   "label": "Packing",
+   "control_type": "Dropdown",
+   "sequence": 23,
+   "feature_types": [
+    "packing"
+   ]
+  },
+  {
+   "structure": "Lookups",
+   "field": "subCategoryCode",
+   "label": "Sub-Category Code",
+   "control_type": "Textbox",
+   "sequence": 24
+  },
+  {
+   "structure": "Lookups",
+   "field": "construction",
+   "label": "Construction for Calculation",
+   "control_type": "Textbox",
+   "sequence": 25
+  },
+  {
+   "structure": "Lookups",
+   "field": "bladeOrientation",
+   "label": "Blade Orientation",
+   "control_type": "Textbox",
+   "sequence": 26
+  },
+  {
+   "structure": "Lookups",
+   "field": "materialCalc",
+   "label": "Material for Calculation",
+   "control_type": "Textbox",
+   "sequence": 27
+  },
+  {
+   "structure": "Lookups",
+   "field": "frameThicknessCalc",
+   "label": "Frame Thickness for Calculation",
+   "control_type": "Number",
+   "sequence": 28,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Lookups",
+   "field": "bladeThicknessCalc",
+   "label": "Blade Thickness for Calculation",
+   "control_type": "Number",
+   "sequence": 29,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Lookups",
+   "field": "materialDensity",
+   "label": "Material Density",
+   "control_type": "Number",
+   "sequence": 30,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Lookups",
+   "field": "materialCost",
+   "label": "Material Cost",
+   "control_type": "Number",
+   "sequence": 31,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Lookups",
+   "field": "extrusionRate",
+   "label": "Extrusion Cost",
+   "control_type": "Number",
+   "sequence": 32,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Lookups",
+   "field": "frameDepth",
+   "label": "Frame Depth",
+   "control_type": "Number",
+   "sequence": 33,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Lookups",
+   "field": "frameSlitTopBottom",
+   "label": "Frame Slit Top & Bottom",
+   "control_type": "Number",
+   "sequence": 34,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Lookups",
+   "field": "frameSlitSides",
+   "label": "Frame Slit Sides",
+   "control_type": "Number",
+   "sequence": 35,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Lookups",
+   "field": "frameAllowance",
+   "label": "Frame Width Allowance",
+   "control_type": "Number",
+   "sequence": 36,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Lookups",
+   "field": "maxSectionWidth1",
+   "label": "Max Single Section Width 1",
+   "control_type": "Number",
+   "sequence": 37,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Lookups",
+   "field": "maxSectionHeight1",
+   "label": "Max Single Section Height 1",
+   "control_type": "Number",
+   "sequence": 38,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Lookups",
+   "field": "maxSectionWidth2",
+   "label": "Max Single Section Width 2",
+   "control_type": "Number",
+   "sequence": 39,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Lookups",
+   "field": "maxSectionHeight2",
+   "label": "Max Single Section Height 2",
+   "control_type": "Number",
+   "sequence": 40,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Sections",
+   "field": "sectionsOption1",
+   "label": "Sections (Option 1)",
+   "control_type": "Number",
+   "sequence": 41,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Sections",
+   "field": "sectionsOption2",
+   "label": "Sections (Option 2)",
+   "control_type": "Number",
+   "sequence": 42,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Sections",
+   "field": "widthSections",
+   "label": "# of Width Sections",
+   "control_type": "Number",
+   "sequence": 43,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Sections",
+   "field": "heightSections",
+   "label": "# of Height Sections",
+   "control_type": "Number",
+   "sequence": 44,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Sections",
+   "field": "noOfSections",
+   "label": "No. of Sections",
+   "control_type": "Number",
+   "sequence": 45,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Sections",
+   "field": "widthY",
+   "label": "Width (Y)",
+   "control_type": "Number",
+   "sequence": 46,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Sections",
+   "field": "heightX",
+   "label": "Height (X)",
+   "control_type": "Number",
+   "sequence": 47,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Sections",
+   "field": "msVerticalLength",
+   "label": "Multi-Section Assembly (Vertical) Length",
+   "control_type": "Number",
+   "sequence": 48,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Sections",
+   "field": "msHorizontalLength",
+   "label": "Multi-Section Assembly (Horizontal) Length",
+   "control_type": "Number",
+   "sequence": 49,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Frame",
+   "field": "frameArea",
+   "label": "Frame Area",
+   "control_type": "Number",
+   "sequence": 50,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Frame",
+   "field": "topFrameWeight",
+   "label": "Extruded Top Frame Weight",
+   "control_type": "Number",
+   "sequence": 51,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Frame",
+   "field": "bottomFrameWeight",
+   "label": "Extruded Bottom Frame Weight",
+   "control_type": "Number",
+   "sequence": 52,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Frame",
+   "field": "sideFrameWeight",
+   "label": "Extruded Side Frame Weight",
+   "control_type": "Number",
+   "sequence": 53,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Frame",
+   "field": "frameWeight",
+   "label": "Frame Weight",
+   "control_type": "Number",
+   "sequence": 54,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Frame",
+   "field": "frameCost",
+   "label": "Frame Cost",
+   "control_type": "Number",
+   "sequence": 55,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Blades",
+   "field": "bladeHeightLookup",
+   "label": "Blade Height Lookup",
+   "control_type": "Number",
+   "sequence": 56,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Blades",
+   "field": "noOfBlades",
+   "label": "No of Blades per Section",
+   "control_type": "Number",
+   "sequence": 57,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Blades",
+   "field": "bladeLength",
+   "label": "Blade Length per Blade",
+   "control_type": "Number",
+   "sequence": 58,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Blades",
+   "field": "totalBladeLength",
+   "label": "Total Blade Length",
+   "control_type": "Number",
+   "sequence": 59,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Blades",
+   "field": "bladeArea",
+   "label": "Blade Area (Formed)",
+   "control_type": "Number",
+   "sequence": 60,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Blades",
+   "field": "bladeWeight",
+   "label": "Blade Weight",
+   "control_type": "Number",
+   "sequence": 61,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Blades",
+   "field": "bladeCost",
+   "label": "Blade Cost",
+   "control_type": "Number",
+   "sequence": 62,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Options",
+   "field": "uChannelArea",
+   "label": "U-Channel (Drain) Area",
+   "control_type": "Number",
+   "sequence": 63,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Options",
+   "field": "uChannelWeight",
+   "label": "U-Channel Weight",
+   "control_type": "Number",
+   "sequence": 64,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Options",
+   "field": "uChannelCost",
+   "label": "U-Channel Cost",
+   "control_type": "Number",
+   "sequence": 65,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Options",
+   "field": "sandChuteArea",
+   "label": "Sand Chute Area",
+   "control_type": "Number",
+   "sequence": 66,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Options",
+   "field": "sandChuteWeight",
+   "label": "Sand Chute Weight",
+   "control_type": "Number",
+   "sequence": 67,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Options",
+   "field": "sandChuteCost",
+   "label": "Sand Chute Cost",
+   "control_type": "Number",
+   "sequence": 68,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Options",
+   "field": "birdScreenArea",
+   "label": "Bird Screen Area",
+   "control_type": "Number",
+   "sequence": 69,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Options",
+   "field": "birdScreenCost",
+   "label": "Bird Screen Cost",
+   "control_type": "Number",
+   "sequence": 70,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Options",
+   "field": "birdScreenFrameArea",
+   "label": "Bird Screen Frame Area",
+   "control_type": "Number",
+   "sequence": 71,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Options",
+   "field": "birdScreenFrameWeight",
+   "label": "Bird Screen Frame Weight",
+   "control_type": "Number",
+   "sequence": 72,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Options",
+   "field": "birdScreenFrameCost",
+   "label": "Bird Screen Frame Cost",
+   "control_type": "Number",
+   "sequence": 73,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Options",
+   "field": "filterFrameArea",
+   "label": "Aluminium Filter Frame Area",
+   "control_type": "Number",
+   "sequence": 74,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Options",
+   "field": "filterFrameWeight",
+   "label": "Aluminium Filter Frame Weight",
+   "control_type": "Number",
+   "sequence": 75,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Options",
+   "field": "filterFrameCost",
+   "label": "Aluminium Filter Frame Cost",
+   "control_type": "Number",
+   "sequence": 76,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Options",
+   "field": "filterArea",
+   "label": "Aluminium Filter Area",
+   "control_type": "Number",
+   "sequence": 77,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Options",
+   "field": "filterQty",
+   "label": "Aluminium Filter Qty",
+   "control_type": "Number",
+   "sequence": 78,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Options",
+   "field": "filterCost",
+   "label": "Aluminium Filter Cost",
+   "control_type": "Number",
+   "sequence": 79,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Options",
+   "field": "extendedSillArea",
+   "label": "Extended Sill Area",
+   "control_type": "Number",
+   "sequence": 80,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Options",
+   "field": "extendedSillWeight",
+   "label": "Extended Sill Weight",
+   "control_type": "Number",
+   "sequence": 81,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Options",
+   "field": "extendedSillCost",
+   "label": "Extended Sill Cost",
+   "control_type": "Number",
+   "sequence": 82,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Options",
+   "field": "flangeArea",
+   "label": "Flange Area",
+   "control_type": "Number",
+   "sequence": 83,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Options",
+   "field": "flangeWeight",
+   "label": "Flange Weight",
+   "control_type": "Number",
+   "sequence": 84,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Options",
+   "field": "flangeCost",
+   "label": "Flange Cost",
+   "control_type": "Number",
+   "sequence": 85,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Options",
+   "field": "wallFrameArea",
+   "label": "Wall Installation Frame Area",
+   "control_type": "Number",
+   "sequence": 86,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Options",
+   "field": "wallFrameWeight",
+   "label": "Wall Installation Frame Weight",
+   "control_type": "Number",
+   "sequence": 87,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Options",
+   "field": "wallFrameCost",
+   "label": "Wall Installation Frame Cost",
+   "control_type": "Number",
+   "sequence": 88,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Options",
+   "field": "screwQty",
+   "label": "Self Hex Head Screws",
+   "control_type": "Number",
+   "sequence": 89,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Options",
+   "field": "screwCost",
+   "label": "Screw Cost",
+   "control_type": "Number",
+   "sequence": 90,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Options",
+   "field": "totalOptionsCost",
+   "label": "Total Cost of Options",
+   "control_type": "Number",
+   "sequence": 91,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Options",
+   "field": "coilWeightFrameThk",
+   "label": "Coil Weight at Frame Thickness",
+   "control_type": "Number",
+   "sequence": 92,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Options",
+   "field": "coilWeightBladeThk",
+   "label": "Coil Weight at Blade Thickness",
+   "control_type": "Number",
+   "sequence": 93,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Options",
+   "field": "frameCoilThickness",
+   "label": "Frame Coil Thickness (BOQ)",
+   "control_type": "Textbox",
+   "sequence": 94
+  },
+  {
+   "structure": "Options",
+   "field": "bladeCoilThickness",
+   "label": "Blade Coil Thickness (BOQ)",
+   "control_type": "Textbox",
+   "sequence": 95
+  },
+  {
+   "structure": "Processing Minutes",
+   "field": "frameProcessingMinutes",
+   "label": "Frame Processing Minutes",
+   "control_type": "Number",
+   "sequence": 96,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Processing Minutes",
+   "field": "bladeProcessingMinutes",
+   "label": "Blade Processing Minutes",
+   "control_type": "Number",
+   "sequence": 97,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Processing Minutes",
+   "field": "totalProcessingMinutes",
+   "label": "Total Processing Minutes",
+   "control_type": "Number",
+   "sequence": 98,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Cost",
+   "field": "totalMaterialCost",
+   "label": "Total Material Cost",
+   "control_type": "Number",
+   "sequence": 99,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Cost",
+   "field": "coatingArea",
+   "label": "Product Finish Coating Area",
+   "control_type": "Number",
+   "sequence": 100,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Cost",
+   "field": "finishRate",
+   "label": "Product Finish Rate",
+   "control_type": "Number",
+   "sequence": 101,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Cost",
+   "field": "colorFactor",
+   "label": "Color Factor",
+   "control_type": "Number",
+   "sequence": 102,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Cost",
+   "field": "coatingCost",
+   "label": "Product Finish Coating Cost",
+   "control_type": "Number",
+   "sequence": 103,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Cost",
+   "field": "packingArea",
+   "label": "Packing Area",
+   "control_type": "Number",
+   "sequence": 104,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Cost",
+   "field": "packingCost",
+   "label": "Packing Cost",
+   "control_type": "Number",
+   "sequence": 105,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Cost",
+   "field": "totalOutsourcedCost",
+   "label": "Total Outsourced Cost",
+   "control_type": "Number",
+   "sequence": 106,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Cost",
+   "field": "totalAssemblyCost",
+   "label": "Total Assembly Cost",
+   "control_type": "Number",
+   "sequence": 107,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Cost",
+   "field": "weldLength",
+   "label": "Weld Length",
+   "control_type": "Number",
+   "sequence": 108,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Cost",
+   "field": "weldingCost",
+   "label": "Welding Cost",
+   "control_type": "Number",
+   "sequence": 109,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Cost",
+   "field": "overhead",
+   "label": "Overhead",
+   "control_type": "Number",
+   "sequence": 110,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Cost",
+   "field": "totalCost",
+   "label": "Total Cost",
+   "control_type": "Number",
+   "sequence": 111,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Cost",
+   "field": "listPrice",
+   "label": "List Price",
+   "control_type": "Number",
+   "sequence": 112,
+   "settings": {
+    "displayFormat": "1.2-2"
+   }
+  },
+  {
+   "structure": "Factors",
+   "field": "modelItem",
+   "label": "Model Item",
+   "control_type": "Dropdown",
+   "sequence": 113,
+   "feature_types": [
+    "modelItems"
+   ]
+  },
+  {
+   "structure": "Factors",
+   "field": "countryWiseCost",
+   "label": "Country Wise Cost",
+   "control_type": "Dropdown",
+   "sequence": 114,
+   "feature_types": [
+    "cost"
+   ],
+   "settings": {
+    "displayFormat": "1.0-2"
+   }
+  },
+  {
+   "structure": "Factors",
+   "field": "product",
+   "label": "Product",
+   "control_type": "Dropdown",
+   "sequence": 115,
+   "feature_types": [
+    "product"
+   ]
+  },
+  {
+   "structure": "Factors",
+   "field": "variant",
+   "label": "Variant",
+   "control_type": "Dropdown",
+   "sequence": 116,
+   "feature_types": [
+    "variant"
+   ]
+  },
+  {
+   "structure": "Factors",
+   "field": "bladeRow",
+   "label": "Blade Table Row",
+   "control_type": "Dropdown",
+   "sequence": 117,
+   "feature_types": [
+    "bladeRow"
+   ]
+  },
+  {
+   "structure": "Factors",
+   "field": "birdScreenLookup",
+   "label": "Bird Screen Lookup",
+   "control_type": "Dropdown",
+   "sequence": 118,
+   "feature_types": [
+    "cost"
+   ],
+   "settings": {
+    "displayFormat": "1.0-2"
+   }
+  },
+  {
+   "structure": "Factors",
+   "field": "colorFactorLookup",
+   "label": "Color Factor Lookup",
+   "control_type": "Dropdown",
+   "sequence": 119,
+   "feature_types": [
+    "cost"
+   ],
+   "settings": {
+    "displayFormat": "1.0-2"
+   }
+  },
+  {
+   "structure": "Factors",
+   "field": "productDescription",
+   "label": "Product Description",
+   "control_type": "Textbox",
+   "sequence": 120
+  }
+ ],
+ "lookups": [
+  {
+   "field": "isCartLocked",
+   "path": "cart.locked"
+  }
+ ],
+ "mappings": [
+  {
+   "key": "subcategoryModel",
+   "left": "subcategory",
+   "right": "model",
+   "active": 1,
+   "entries": [
+    [
+     "Sand Trap Louvers",
+     "STL4.2"
+    ],
+    [
+     "Sand Trap Louvers",
+     "STL4.2-XT"
+    ],
+    [
+     "Fixed Louvers",
+     "SFL-2"
+    ],
+    [
+     "Fixed Louvers",
+     "EL-2"
+    ],
+    [
+     "Fixed Louvers",
+     "SFL-4"
+    ],
+    [
+     "Fixed Louvers",
+     "EL-4"
+    ],
+    [
+     "Fixed Louvers",
+     "SFL-6"
+    ],
+    [
+     "Fixed Louvers",
+     "EL-6"
+    ],
+    [
+     "Fixed Louvers",
+     "SFL-D-4"
+    ],
+    [
+     "Fixed Drainable Louvers",
+     "FL-D-4"
+    ]
+   ]
+  },
+  {
+   "key": "variantFrameType",
+   "left": "variant",
+   "right": "frameType",
+   "active": 1,
+   "entries": [
+    [
+     "STL Extruded",
+     "Duct Mount Frame"
+    ],
+    [
+     "STL Extruded",
+     "Box Frame"
+    ],
+    [
+     "STL Formed",
+     "Duct Mount Frame"
+    ],
+    [
+     "STL Formed",
+     "Box Frame"
+    ],
+    [
+     "SFL Extruded",
+     "U Frame"
+    ],
+    [
+     "SFL Formed",
+     "U Frame"
+    ],
+    [
+     "SFL Formed",
+     "Inverted U Frame"
+    ],
+    [
+     "SFL Formed",
+     "L Frame"
+    ],
+    [
+     "FLD Extruded",
+     "Box Frame"
+    ]
+   ]
+  },
+  {
+   "key": "variantMaterial",
+   "left": "variant",
+   "right": "material",
+   "active": 1,
+   "entries": [
+    [
+     "STL Extruded",
+     "AL"
+    ],
+    [
+     "STL Formed",
+     "GI"
+    ],
+    [
+     "STL Formed",
+     "SS304L"
+    ],
+    [
+     "STL Formed",
+     "SS316L"
+    ],
+    [
+     "STL Formed",
+     "AL"
+    ],
+    [
+     "SFL Extruded",
+     "AL"
+    ],
+    [
+     "SFL Formed",
+     "GI"
+    ],
+    [
+     "SFL Formed",
+     "SS304L"
+    ],
+    [
+     "SFL Formed",
+     "SS316L"
+    ],
+    [
+     "SFL Formed",
+     "AL"
+    ],
+    [
+     "FLD Extruded",
+     "AL"
+    ]
+   ]
+  },
+  {
+   "key": "variantFrameThickness",
+   "left": "variant",
+   "right": "frameThickness",
+   "active": 1,
+   "entries": [
+    [
+     "STL Formed",
+     "1.0"
+    ],
+    [
+     "STL Formed",
+     "1.2"
+    ],
+    [
+     "STL Formed",
+     "1.5"
+    ],
+    [
+     "STL Formed",
+     "2.0"
+    ],
+    [
+     "SFL Formed",
+     "1.2"
+    ],
+    [
+     "SFL Formed",
+     "1.5"
+    ],
+    [
+     "SFL Formed",
+     "2.0"
+    ]
+   ]
+  },
+  {
+   "key": "variantBladeThickness",
+   "left": "variant",
+   "right": "bladeThickness",
+   "active": 1,
+   "entries": [
+    [
+     "STL Formed",
+     "1.0"
+    ],
+    [
+     "STL Formed",
+     "1.2"
+    ],
+    [
+     "STL Formed",
+     "1.5"
+    ],
+    [
+     "STL Formed",
+     "2.0"
+    ],
+    [
+     "SFL Formed",
+     "1.2"
+    ],
+    [
+     "SFL Formed",
+     "1.5"
+    ],
+    [
+     "SFL Formed",
+     "2.0"
+    ]
+   ]
+  },
+  {
+   "key": "variantConstructionType",
+   "left": "variant",
+   "right": "constructionType",
+   "active": 1,
+   "entries": [
+    [
+     "STL Extruded",
+     "Standard"
+    ],
+    [
+     "STL Formed",
+     "Welded"
+    ],
+    [
+     "SFL Extruded",
+     "Standard"
+    ],
+    [
+     "SFL Formed",
+     "Standard"
+    ],
+    [
+     "SFL Formed",
+     "Welded"
+    ],
+    [
+     "FLD Extruded",
+     "Standard"
+    ]
+   ]
+  },
+  {
+   "key": "variantMsVertical",
+   "left": "variant",
+   "right": "msVertical",
+   "active": 1,
+   "entries": [
+    [
+     "STL Extruded",
+     "None"
+    ],
+    [
+     "STL Extruded",
+     "Flat Bar"
+    ],
+    [
+     "STL Formed",
+     "None"
+    ],
+    [
+     "STL Formed",
+     "Flat Bar"
+    ],
+    [
+     "STL Formed",
+     "U Channel"
+    ],
+    [
+     "SFL Extruded",
+     "None"
+    ],
+    [
+     "SFL Extruded",
+     "Flat Bar"
+    ],
+    [
+     "SFL Formed",
+     "None"
+    ],
+    [
+     "SFL Formed",
+     "Flat Bar"
+    ],
+    [
+     "FLD Extruded",
+     "None"
+    ],
+    [
+     "FLD Extruded",
+     "Flat Bar"
+    ]
+   ]
+  },
+  {
+   "key": "variantMsHorizontal",
+   "left": "variant",
+   "right": "msHorizontal",
+   "active": 1,
+   "entries": [
+    [
+     "STL Extruded",
+     "None"
+    ],
+    [
+     "STL Extruded",
+     "Flat Bar"
+    ],
+    [
+     "STL Formed",
+     "None"
+    ],
+    [
+     "STL Formed",
+     "Flat Bar"
+    ],
+    [
+     "STL Formed",
+     "U Channel"
+    ],
+    [
+     "SFL Extruded",
+     "None"
+    ],
+    [
+     "SFL Extruded",
+     "Flat Bar"
+    ],
+    [
+     "SFL Formed",
+     "None"
+    ],
+    [
+     "SFL Formed",
+     "Flat Bar"
+    ],
+    [
+     "FLD Extruded",
+     "None"
+    ],
+    [
+     "FLD Extruded",
+     "Flat Bar"
+    ]
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "key": "Section Detail",
+   "label": "Section Detail",
+   "features": [
+    "subcategory",
+    "construction",
+    "constructionType",
+    "productFinish"
+   ],
+   "properties": "feature.label,featureTypeItem.value",
+   "show_summary": 0,
+   "sequence": 0
+  },
+  {
+   "key": "Cost",
+   "label": "Cost",
+   "features": [
+    "materialCost",
+    "totalMaterialCost",
+    "totalOutsourcedCost",
+    "totalAssemblyCost",
+    "weldingCost",
+    "overhead",
+    "totalCost"
+   ],
+   "properties": "feature.label,featureTypeItem.value",
+   "show_summary": 0,
+   "sequence": 1,
+   "template": "@if(ecomStore.userInfo().roles.indexOf(\"OneCPQ Admin\") != -1){\n    @if(bundleGroup(); as bg){\n                @if(toggleable()){    \n                <div class=\"pt-2\">\n                    <p-panel class=\"pt-2\" [collapsed]=\"collapsed()\" [toggleable]=\"toggleable()\" collapseIcon=\"pi pi-angle-left\"\n                        expandIcon=\"pi pi-angle-down\">\n                        <ng-template #header>\n                            <div class=\"flex align-items-center gap-2\">\n                                <span class=\"font-bold\">\n                                    {{bg.label}}\n                                </span>\n                            </div>\n                        </ng-template>\n                        @if(toggleable()){\n                        <ng-template #icons>\n                            <button\n                                class=\"p-0 p-ripple p-button p-component p-button-icon-only p-button-secondary p-button-rounded p-button-text p-panel-header-icon p-panel-toggler p-link\"\n                                (click)=\"setExpanded()\">\n                                <span [class]=\"'pi pi-angle-double-'+(collapsed() ? 'left':'down')\"></span>\n                            </button>\n                        </ng-template>\n                        }\n                        <ng-container *ngTemplateOutlet=\"table\"></ng-container>\n                    </p-panel>\n                </div>\n            }\n            @else {\n                <ng-container *ngTemplateOutlet=\"table\"></ng-container>\n            }\n            <ng-template #table>\n    @if(bundleGroup(); as bg){\n    @if(cartItemFeatureModels(); as cifs){\n    <p-table size=\"small\" styleClass=\"text-base \" paginatorDropdownAppendTo=\"body\"\n        [paginator]=\"cifs.length >5?true:false\" [rows]=\"10\" [rowsPerPageOptions]=\"[5,10,20,50,75,100]\" #dt\n        responsiveLayout=\"stack\" [value]=\"cifs\">\n\n        <ng-template #header>\n            <tr>\n                @for(property of bg.properties; track property){\n                @let md = _.get(AppConst.bundleGroupColumns,property);\n                <th\n                    [class]=\"(md.type === 'number' ||md.type === 'currency' || md.type === 'percentage') ? 'text-right':''\">\n                    {{_.get(AppConst.bundleGroupColumns,property)?.label}}</th>\n                }\n            </tr>\n        </ng-template>\n        <ng-template #body let-item let-rowIndex=\"rowIndex\">\n            <tr class=\"bundleGroupTable\" (click)=\"navigate(item)\">\n                @for(property of bg.properties; track property){\n\n                @let md = _.get(AppConst.bundleGroupColumns,property);\n                @if(md?.editable && editable()) {\n                <td [class]=\"(md.type === 'number' ||md.type === 'currency' || md.type === 'percentage') ? 'text-right':''\"\n                    [pEditableColumn]=\"property\" [pEditableColumnField]=\"property\">\n                    <span class=\"p-column-title\">{{md.label}}</span>\n                    @if(property === 'unitPrice'){\n\n                    @let ftip = this.bundleGroupInterface()?.getPriceListDetail(item.featureTypeItem.id,'One Time');\n\n\n                    @if(ftip?.isMatrix){\n                    <span>\n\n                        <p-button (click)=\"handleToggleMatrix(item.featureTypeItem,$event)\" title=\"Matrix Detail\"\n                            styleClass=\"btb-rotate-45\" icon=\"pi pi-thumbtack\" [rounded]=\"true\" [text]=\"true\" />\n                        <btb-shared-matrix-price-detail [cartItemFeature]=\"item\"\n                            [headerTitle]=\"(ftip?.matrixType ?? '') +' pricing - '+item.featureTypeItem.value\"\n                            [items]=\"ftip?.entries\" [displayModal]=\"toggleViewModel()[item.featureTypeItem.id]\">\n                        </btb-shared-matrix-price-detail>\n                    </span>\n                    }\n                    }\n                    <p-cellEditor class=\"align-content-end\">\n                        <ng-template pTemplate=\"input\">\n                            @if(md.type === 'currency' || md.type === 'number'|| md.type === 'percentage') {\n                            <input pInputText type=\"number\" [(ngModel)]=\"item[property]\">\n                            }\n                        </ng-template>\n                        <ng-template pTemplate=\"output\">\n                            <span class=\"ref-link cursor-pointer\">\n                                {{getValue(item, property)}}\n                            </span>\n                        </ng-template>\n                    </p-cellEditor>\n                </td>    \n                \n                }\n                @else {\n                <td\n                    [class]=\"(md.type === 'number' ||md.type === 'currency' || md.type === 'percentage') ? 'text-right':''\">\n                    <span class=\"p-column-title\">{{md?.label}}</span>\n                    {{getValue(item, property)}}\n                </td>\n                }\n                }\n            </tr>\n        </ng-template>\n        <ng-template #footer *ngIf=\"bg.showSummary\">\n            <tr>\n                @for(property of bg.properties; track property){\n                @let md = _.get(AppConst.bundleGroupColumns,property);\n                <td\n                    [class]=\"(md.type === 'number' ||md.type === 'currency' || md.type === 'percentage') ? 'text-right':''\">\n                    @if (md?.showSummary) {\n                    {{_.get(summary(),property)}}\n                    }\n\n                </td>\n                }\n            </tr>\n        </ng-template>\n    </p-table>\n    }\n    }\n</ng-template>\n        }\n}"
+  }
+ ],
+ "constraints": [
+  {
+   "key": "defaults",
+   "label": "Defaults",
+   "parent": null,
+   "sequence": 1,
+   "when": "LOADDEFAULTS()",
+   "actions": [
+    {
+     "type": "Include",
+     "fields": [
+      "frameConstructionType"
+     ],
+     "options": [
+      "Extruded"
+     ]
+    },
+    {
+     "type": "Include",
+     "fields": [
+      "material"
+     ],
+     "options": [
+      "GI"
+     ]
+    },
+    {
+     "type": "Include",
+     "fields": [
+      "constructionType"
+     ],
+     "options": [
+      "Standard"
+     ]
+    },
+    {
+     "type": "Include",
+     "fields": [
+      "productFinish"
+     ],
+     "options": [
+      "Mill"
+     ]
+    },
+    {
+     "type": "Include",
+     "fields": [
+      "birdScreen"
+     ],
+     "options": [
+      "None"
+     ]
+    },
+    {
+     "type": "Include",
+     "fields": [
+      "aluminiumFilter"
+     ],
+     "options": [
+      "None"
+     ]
+    },
+    {
+     "type": "Include",
+     "fields": [
+      "extendedSill"
+     ],
+     "options": [
+      "No"
+     ]
+    },
+    {
+     "type": "Include",
+     "fields": [
+      "flangeMounting"
+     ],
+     "options": [
+      "None"
+     ]
+    },
+    {
+     "type": "Include",
+     "fields": [
+      "wallFrame"
+     ],
+     "options": [
+      "None"
+     ]
+    },
+    {
+     "type": "Include",
+     "fields": [
+      "msVertical"
+     ],
+     "options": [
+      "None"
+     ]
+    },
+    {
+     "type": "Include",
+     "fields": [
+      "msHorizontal"
+     ],
+     "options": [
+      "None"
+     ]
+    },
+    {
+     "type": "Include",
+     "fields": [
+      "packing"
+     ],
+     "options": [
+      "None"
+     ]
+    },
+    {
+     "type": "Include",
+     "fields": [
+      "product"
+     ],
+     "options": [
+      "Fixed & Sand Trap Louvers"
+     ]
+    }
+   ],
+   "result": 0
+  },
+  {
+   "key": "always",
+   "label": "Always: locks, read-only fields, model item",
+   "parent": null,
+   "sequence": 2,
+   "when": "true",
+   "actions": [
+    {
+     "type": "Hide Bundle Property",
+     "fields": [
+      "basePrice",
+      "search",
+      "return"
+     ]
+    },
+    {
+     "type": "Lock Field",
+     "fields": [
+      "subcategory",
+      "model",
+      "frameConstructionType",
+      "frameType",
+      "material",
+      "frameThickness",
+      "bladeThickness",
+      "constructionType",
+      "productFinish",
+      "colorCoating",
+      "birdScreen",
+      "aluminiumFilter",
+      "extendedSill",
+      "flangeMounting",
+      "wallFrame",
+      "msVertical",
+      "msHorizontal",
+      "packing",
+      "modelItem",
+      "countryWiseCost",
+      "product",
+      "variant",
+      "bladeRow",
+      "birdScreenLookup",
+      "colorFactorLookup"
+     ]
+    },
+    {
+     "type": "Include Value",
+     "fields": [
+      "modelItem"
+     ],
+     "expr": "SELECTEDVALUE(model)"
+    },
+    {
+     "type": "Disable Field",
+     "fields": [
+      "subCategoryCode",
+      "construction",
+      "bladeOrientation",
+      "materialCalc",
+      "frameThicknessCalc",
+      "bladeThicknessCalc",
+      "materialDensity",
+      "materialCost",
+      "extrusionRate",
+      "frameDepth",
+      "frameSlitTopBottom",
+      "frameSlitSides",
+      "frameAllowance",
+      "maxSectionWidth1",
+      "maxSectionHeight1",
+      "maxSectionWidth2",
+      "maxSectionHeight2"
+     ]
+    },
+    {
+     "type": "Disable Field",
+     "fields": [
+      "sectionsOption1",
+      "sectionsOption2",
+      "widthSections",
+      "heightSections",
+      "noOfSections",
+      "widthY",
+      "heightX",
+      "msVerticalLength",
+      "msHorizontalLength"
+     ]
+    },
+    {
+     "type": "Disable Field",
+     "fields": [
+      "frameArea",
+      "topFrameWeight",
+      "bottomFrameWeight",
+      "sideFrameWeight",
+      "frameWeight",
+      "frameCost"
+     ]
+    },
+    {
+     "type": "Disable Field",
+     "fields": [
+      "bladeHeightLookup",
+      "noOfBlades",
+      "bladeLength",
+      "totalBladeLength",
+      "bladeArea",
+      "bladeWeight",
+      "bladeCost"
+     ]
+    },
+    {
+     "type": "Disable Field",
+     "fields": [
+      "uChannelArea",
+      "uChannelWeight",
+      "uChannelCost",
+      "sandChuteArea",
+      "sandChuteWeight",
+      "sandChuteCost",
+      "birdScreenArea",
+      "birdScreenCost",
+      "birdScreenFrameArea",
+      "birdScreenFrameWeight",
+      "birdScreenFrameCost",
+      "filterFrameArea",
+      "filterFrameWeight",
+      "filterFrameCost",
+      "filterArea",
+      "filterQty",
+      "filterCost",
+      "extendedSillArea",
+      "extendedSillWeight",
+      "extendedSillCost",
+      "flangeArea",
+      "flangeWeight",
+      "flangeCost",
+      "wallFrameArea",
+      "wallFrameWeight",
+      "wallFrameCost",
+      "screwQty",
+      "screwCost",
+      "totalOptionsCost",
+      "coilWeightFrameThk",
+      "coilWeightBladeThk",
+      "frameCoilThickness",
+      "bladeCoilThickness"
+     ]
+    },
+    {
+     "type": "Disable Field",
+     "fields": [
+      "frameProcessingMinutes",
+      "bladeProcessingMinutes",
+      "totalProcessingMinutes"
+     ]
+    },
+    {
+     "type": "Disable Field",
+     "fields": [
+      "totalMaterialCost",
+      "coatingArea",
+      "finishRate",
+      "colorFactor",
+      "coatingCost",
+      "packingArea",
+      "packingCost",
+      "totalOutsourcedCost",
+      "totalAssemblyCost",
+      "weldLength",
+      "weldingCost",
+      "overhead",
+      "totalCost",
+      "listPrice"
+     ]
+    },
+    {
+     "type": "Disable Field",
+     "fields": [
+      "modelItem",
+      "countryWiseCost",
+      "product",
+      "variant",
+      "bladeRow",
+      "birdScreenLookup",
+      "colorFactorLookup",
+      "productDescription"
+     ]
+    },
+    {
+     "type": "Disable Field",
+     "fields": [
+      "modelDescription",
+      "notes"
+     ]
+    },
+    {
+     "type": "Disable Bundle Property",
+     "fields": [
+      "title"
+     ]
+    },
+    {
+     "type": "Disable Field Quantity",
+     "fields": [
+      "subcategory",
+      "model",
+      "frameConstructionType",
+      "frameType",
+      "material",
+      "frameThickness",
+      "bladeThickness",
+      "constructionType",
+      "productFinish",
+      "colorCoating",
+      "birdScreen",
+      "aluminiumFilter",
+      "extendedSill",
+      "flangeMounting",
+      "wallFrame",
+      "msVertical",
+      "msHorizontal",
+      "packing",
+      "modelItem",
+      "countryWiseCost",
+      "product",
+      "variant",
+      "bladeRow",
+      "birdScreenLookup",
+      "colorFactorLookup"
+     ]
+    },
+    {
+     "type": "Hide Field",
+     "fields": [
+      "notes"
+     ]
+    }
+   ],
+   "result": 0
+  },
+  {
+   "key": "product",
+   "label": "Product line",
+   "parent": "always",
+   "sequence": 0,
+   "when": "(COUNT(product) == 0)",
+   "actions": [
+    {
+     "type": "Include",
+     "fields": [
+      "product"
+     ],
+     "options": [
+      "Fixed & Sand Trap Louvers"
+     ]
+    }
+   ],
+   "result": 1
+  },
+  {
+   "key": "cartLocked",
+   "label": "Cart locked: read-only",
+   "parent": "always",
+   "sequence": 0,
+   "when": "REFERENCE(isCartLocked)",
+   "actions": [
+    {
+     "type": "Hide Bundle Property",
+     "fields": [
+      "save"
+     ]
+    },
+    {
+     "type": "Lock"
+    }
+   ],
+   "result": 1
+  },
+  {
+   "key": "noSubcategory",
+   "label": "Error: sub-category missing",
+   "parent": "always",
+   "sequence": 0,
+   "when": "(COUNT(subcategory) == 0)",
+   "actions": [
+    {
+     "type": "Show Error",
+     "expr": "'Please select sub-category'"
+    }
+   ],
+   "result": 1
+  },
+  {
+   "key": "noModel",
+   "label": "Error: model missing",
+   "parent": "always",
+   "sequence": 0,
+   "when": "(COUNT(subcategory) > 0) && (COUNT(model) == 0)",
+   "actions": [
+    {
+     "type": "Show Error",
+     "expr": "'Please select model'"
+    }
+   ],
+   "result": 1
+  },
+  {
+   "key": "widthMin",
+   "label": "Error: width below the model minimum",
+   "parent": "always",
+   "sequence": 0,
+   "when": "(COUNT(model) > 0) && ((ISNULLORBLANK(widthWi)) || (NUMBER(widthWi) < CFLOAT(OBJECTATTRIBUTEF(model,'min_width'))))",
+   "actions": [
+    {
+     "type": "Show Error",
+     "expr": "CONCAT('Width must be at least ', OBJECTATTRIBUTEF(model,'min_width'), ' mm')"
+    }
+   ],
+   "result": 1
+  },
+  {
+   "key": "heightMin",
+   "label": "Error: height below the model minimum",
+   "parent": "always",
+   "sequence": 0,
+   "when": "(COUNT(model) > 0) && ((ISNULLORBLANK(heightHi)) || (NUMBER(heightHi) < CFLOAT(OBJECTATTRIBUTEF(model,'min_height'))))",
+   "actions": [
+    {
+     "type": "Show Error",
+     "expr": "CONCAT('Height must be at least ', OBJECTATTRIBUTEF(model,'min_height'), ' mm')"
+    }
+   ],
+   "result": 1
+  },
+  {
+   "key": "colorRequired",
+   "label": "Error: color missing",
+   "parent": "always",
+   "sequence": 0,
+   "when": "(COUNT(productFinish) > 0) && (NOT(CONTAINS(productFinish,'$[Mill]'))) && (COUNT(colorCoating) == 0)",
+   "actions": [
+    {
+     "type": "Show Error",
+     "expr": "'Please select color coating'"
+    }
+   ],
+   "result": 1
+  },
+  {
+   "key": "thicknessRequired",
+   "label": "Error: thickness missing",
+   "parent": "always",
+   "sequence": 0,
+   "when": "(COUNT(model) > 0) && ((EVALUATE(' var s = {\"STL4.2\": \"STL\", \"STL4.2-XT\": \"STL\", \"SFL-2\": \"SFL\", \"EL-2\": \"SFL\", \"SFL-4\": \"SFL\", \"EL-4\": \"SFL\", \"SFL-6\": \"SFL\", \"EL-6\": \"SFL\", \"SFL-D-4\": \"SFL\", \"FL-D-4\": \"FLD\"}; var c = {\"STL4.2\": \"\", \"STL4.2-XT\": \"\", \"SFL-2\": \"Formed\", \"EL-2\": \"Extruded\", \"SFL-4\": \"Formed\", \"EL-4\": \"Extruded\", \"SFL-6\": \"Formed\", \"EL-6\": \"Extruded\", \"SFL-D-4\": \"Formed\", \"FL-D-4\": \"Extruded\"}; var k = s[input.arg1]; if (k === undefined) return \"\"; if (k == \"STL\") { var f = input.arg2; if ((f === undefined) || (f === null) || (f === \"\")) f = \"Extruded\"; return \"STL \" + f; } return k + \" \" + c[input.arg1]; ', SELECTEDVALUE(model), SELECTEDVALUE(frameConstructionType)) == 'STL Formed') || (EVALUATE(' var s = {\"STL4.2\": \"STL\", \"STL4.2-XT\": \"STL\", \"SFL-2\": \"SFL\", \"EL-2\": \"SFL\", \"SFL-4\": \"SFL\", \"EL-4\": \"SFL\", \"SFL-6\": \"SFL\", \"EL-6\": \"SFL\", \"SFL-D-4\": \"SFL\", \"FL-D-4\": \"FLD\"}; var c = {\"STL4.2\": \"\", \"STL4.2-XT\": \"\", \"SFL-2\": \"Formed\", \"EL-2\": \"Extruded\", \"SFL-4\": \"Formed\", \"EL-4\": \"Extruded\", \"SFL-6\": \"Formed\", \"EL-6\": \"Extruded\", \"SFL-D-4\": \"Formed\", \"FL-D-4\": \"Extruded\"}; var k = s[input.arg1]; if (k === undefined) return \"\"; if (k == \"STL\") { var f = input.arg2; if ((f === undefined) || (f === null) || (f === \"\")) f = \"Extruded\"; return \"STL \" + f; } return k + \" \" + c[input.arg1]; ', SELECTEDVALUE(model), SELECTEDVALUE(frameConstructionType)) == 'SFL Formed')) && ((COUNT(frameThickness) == 0) || (COUNT(bladeThickness) == 0))",
+   "actions": [
+    {
+     "type": "Show Error",
+     "expr": "'Please select frame and blade thickness'"
+    }
+   ],
+   "result": 1
+  },
+  {
+   "key": "constructionField",
+   "label": "Frame Construction Type only for Sand Trap Louvers",
+   "parent": "always",
+   "sequence": 0,
+   "when": "CONTAINS(subcategory,'$[Sand Trap Louvers]')",
+   "actions": [
+    {
+     "type": "Show Field",
+     "fields": [
+      "frameConstructionType"
+     ]
+    },
+    {
+     "type": "Hide Field",
+     "fields": [
+      "frameConstructionType"
+     ],
+     "result": 0
+    }
+   ],
+   "result": 1
+  },
+  {
+   "key": "thicknessFields",
+   "label": "Thickness only for formed louvers (extruded = model thickness)",
+   "parent": "always",
+   "sequence": 0,
+   "when": "(COUNT(model) > 0) && ((EVALUATE(' var s = {\"STL4.2\": \"STL\", \"STL4.2-XT\": \"STL\", \"SFL-2\": \"SFL\", \"EL-2\": \"SFL\", \"SFL-4\": \"SFL\", \"EL-4\": \"SFL\", \"SFL-6\": \"SFL\", \"EL-6\": \"SFL\", \"SFL-D-4\": \"SFL\", \"FL-D-4\": \"FLD\"}; var c = {\"STL4.2\": \"\", \"STL4.2-XT\": \"\", \"SFL-2\": \"Formed\", \"EL-2\": \"Extruded\", \"SFL-4\": \"Formed\", \"EL-4\": \"Extruded\", \"SFL-6\": \"Formed\", \"EL-6\": \"Extruded\", \"SFL-D-4\": \"Formed\", \"FL-D-4\": \"Extruded\"}; var k = s[input.arg1]; if (k === undefined) return \"\"; if (k == \"STL\") { var f = input.arg2; if ((f === undefined) || (f === null) || (f === \"\")) f = \"Extruded\"; return \"STL \" + f; } return k + \" \" + c[input.arg1]; ', SELECTEDVALUE(model), SELECTEDVALUE(frameConstructionType)) == 'STL Formed') || (EVALUATE(' var s = {\"STL4.2\": \"STL\", \"STL4.2-XT\": \"STL\", \"SFL-2\": \"SFL\", \"EL-2\": \"SFL\", \"SFL-4\": \"SFL\", \"EL-4\": \"SFL\", \"SFL-6\": \"SFL\", \"EL-6\": \"SFL\", \"SFL-D-4\": \"SFL\", \"FL-D-4\": \"FLD\"}; var c = {\"STL4.2\": \"\", \"STL4.2-XT\": \"\", \"SFL-2\": \"Formed\", \"EL-2\": \"Extruded\", \"SFL-4\": \"Formed\", \"EL-4\": \"Extruded\", \"SFL-6\": \"Formed\", \"EL-6\": \"Extruded\", \"SFL-D-4\": \"Formed\", \"FL-D-4\": \"Extruded\"}; var k = s[input.arg1]; if (k === undefined) return \"\"; if (k == \"STL\") { var f = input.arg2; if ((f === undefined) || (f === null) || (f === \"\")) f = \"Extruded\"; return \"STL \" + f; } return k + \" \" + c[input.arg1]; ', SELECTEDVALUE(model), SELECTEDVALUE(frameConstructionType)) == 'SFL Formed'))",
+   "actions": [
+    {
+     "type": "Show Field",
+     "fields": [
+      "frameThickness",
+      "bladeThickness"
+     ]
+    },
+    {
+     "type": "Hide Field",
+     "fields": [
+      "frameThickness",
+      "bladeThickness"
+     ],
+     "result": 0
+    }
+   ],
+   "result": 1
+  },
+  {
+   "key": "stlFields",
+   "label": "Flange and wall frame only for Sand Trap Louvers",
+   "parent": "always",
+   "sequence": 0,
+   "when": "CONTAINS(subcategory,'$[Sand Trap Louvers]')",
+   "actions": [
+    {
+     "type": "Show Field",
+     "fields": [
+      "flangeMounting",
+      "wallFrame"
+     ]
+    },
+    {
+     "type": "Hide Field",
+     "fields": [
+      "flangeMounting",
+      "wallFrame"
+     ],
+     "result": 0
+    }
+   ],
+   "result": 1
+  },
+  {
+   "key": "colorField",
+   "label": "Color only when not Mill",
+   "parent": "always",
+   "sequence": 0,
+   "when": "CONTAINS(productFinish,'$[Mill]')",
+   "actions": [
+    {
+     "type": "Hide Field",
+     "fields": [
+      "colorCoating"
+     ]
+    },
+    {
+     "type": "Show Field",
+     "fields": [
+      "colorCoating"
+     ],
+     "result": 0
+    }
+   ],
+   "result": 1
+  },
+  {
+   "key": "msFields",
+   "label": "Multi-section assembly only when more than one section",
+   "parent": "always",
+   "sequence": 0,
+   "when": "(COUNT(model) > 0) && (NUMBER(widthWi) > 0) && (NUMBER(heightHi) > 0) && (EVALUATE(' var W = input.arg1; var H = input.arg2; var w1 = input.arg3; var h1 = input.arg4; var w2 = input.arg5; var h2 = input.arg6; var c = function (a, b) { return Math.ceil(Math.round(a/b*1000000)/1000000); }; var o1 = c(W, w1)*c(H, h1); var o2 = (w2 == 0) ? o1 : c(W, w2)*c(H, h2); var two = (o2 < o1); var ws = two ? c(W, w2) : c(W, w1); var hs = two ? c(H, h2) : c(H, h1); return ws*hs; ', NUMBER(widthWi), NUMBER(heightHi), CFLOAT(OBJECTATTRIBUTEF(model,'max_single_section_width')), CFLOAT(OBJECTATTRIBUTEF(model,'max_single_section_height')), CFLOAT(OBJECTATTRIBUTEF(model,'max_multi_section_width2')), CFLOAT(OBJECTATTRIBUTEF(model,'max_multi_section_height2'))) > 1)",
+   "actions": [
+    {
+     "type": "Show Field",
+     "fields": [
+      "msVertical",
+      "msHorizontal"
+     ]
+    },
+    {
+     "type": "Hide Field",
+     "fields": [
+      "msVertical",
+      "msHorizontal"
+     ],
+     "result": 0
+    }
+   ],
+   "result": 1
+  },
+  {
+   "key": "frameTypeFixed",
+   "label": "Frame Type fixed by the model (EL, FL-D-4)",
+   "parent": "always",
+   "sequence": 0,
+   "when": "(EVALUATE(' var s = {\"STL4.2\": \"STL\", \"STL4.2-XT\": \"STL\", \"SFL-2\": \"SFL\", \"EL-2\": \"SFL\", \"SFL-4\": \"SFL\", \"EL-4\": \"SFL\", \"SFL-6\": \"SFL\", \"EL-6\": \"SFL\", \"SFL-D-4\": \"SFL\", \"FL-D-4\": \"FLD\"}; var c = {\"STL4.2\": \"\", \"STL4.2-XT\": \"\", \"SFL-2\": \"Formed\", \"EL-2\": \"Extruded\", \"SFL-4\": \"Formed\", \"EL-4\": \"Extruded\", \"SFL-6\": \"Formed\", \"EL-6\": \"Extruded\", \"SFL-D-4\": \"Formed\", \"FL-D-4\": \"Extruded\"}; var k = s[input.arg1]; if (k === undefined) return \"\"; if (k == \"STL\") { var f = input.arg2; if ((f === undefined) || (f === null) || (f === \"\")) f = \"Extruded\"; return \"STL \" + f; } return k + \" \" + c[input.arg1]; ', SELECTEDVALUE(model), SELECTEDVALUE(frameConstructionType)) == 'SFL Extruded') || (EVALUATE(' var s = {\"STL4.2\": \"STL\", \"STL4.2-XT\": \"STL\", \"SFL-2\": \"SFL\", \"EL-2\": \"SFL\", \"SFL-4\": \"SFL\", \"EL-4\": \"SFL\", \"SFL-6\": \"SFL\", \"EL-6\": \"SFL\", \"SFL-D-4\": \"SFL\", \"FL-D-4\": \"FLD\"}; var c = {\"STL4.2\": \"\", \"STL4.2-XT\": \"\", \"SFL-2\": \"Formed\", \"EL-2\": \"Extruded\", \"SFL-4\": \"Formed\", \"EL-4\": \"Extruded\", \"SFL-6\": \"Formed\", \"EL-6\": \"Extruded\", \"SFL-D-4\": \"Formed\", \"FL-D-4\": \"Extruded\"}; var k = s[input.arg1]; if (k === undefined) return \"\"; if (k == \"STL\") { var f = input.arg2; if ((f === undefined) || (f === null) || (f === \"\")) f = \"Extruded\"; return \"STL \" + f; } return k + \" \" + c[input.arg1]; ', SELECTEDVALUE(model), SELECTEDVALUE(frameConstructionType)) == 'FLD Extruded')",
+   "actions": [
+    {
+     "type": "Disable Field",
+     "fields": [
+      "frameType"
+     ]
+    },
+    {
+     "type": "Enable Field",
+     "fields": [
+      "frameType"
+     ],
+     "result": 0
+    }
+   ],
+   "result": 1
+  },
+  {
+   "key": "materialFixed",
+   "label": "Material fixed to AL for extruded louvers",
+   "parent": "always",
+   "sequence": 0,
+   "when": "(COUNT(model) > 0) && (NOT(((EVALUATE(' var s = {\"STL4.2\": \"STL\", \"STL4.2-XT\": \"STL\", \"SFL-2\": \"SFL\", \"EL-2\": \"SFL\", \"SFL-4\": \"SFL\", \"EL-4\": \"SFL\", \"SFL-6\": \"SFL\", \"EL-6\": \"SFL\", \"SFL-D-4\": \"SFL\", \"FL-D-4\": \"FLD\"}; var c = {\"STL4.2\": \"\", \"STL4.2-XT\": \"\", \"SFL-2\": \"Formed\", \"EL-2\": \"Extruded\", \"SFL-4\": \"Formed\", \"EL-4\": \"Extruded\", \"SFL-6\": \"Formed\", \"EL-6\": \"Extruded\", \"SFL-D-4\": \"Formed\", \"FL-D-4\": \"Extruded\"}; var k = s[input.arg1]; if (k === undefined) return \"\"; if (k == \"STL\") { var f = input.arg2; if ((f === undefined) || (f === null) || (f === \"\")) f = \"Extruded\"; return \"STL \" + f; } return k + \" \" + c[input.arg1]; ', SELECTEDVALUE(model), SELECTEDVALUE(frameConstructionType)) == 'STL Formed') || (EVALUATE(' var s = {\"STL4.2\": \"STL\", \"STL4.2-XT\": \"STL\", \"SFL-2\": \"SFL\", \"EL-2\": \"SFL\", \"SFL-4\": \"SFL\", \"EL-4\": \"SFL\", \"SFL-6\": \"SFL\", \"EL-6\": \"SFL\", \"SFL-D-4\": \"SFL\", \"FL-D-4\": \"FLD\"}; var c = {\"STL4.2\": \"\", \"STL4.2-XT\": \"\", \"SFL-2\": \"Formed\", \"EL-2\": \"Extruded\", \"SFL-4\": \"Formed\", \"EL-4\": \"Extruded\", \"SFL-6\": \"Formed\", \"EL-6\": \"Extruded\", \"SFL-D-4\": \"Formed\", \"FL-D-4\": \"Extruded\"}; var k = s[input.arg1]; if (k === undefined) return \"\"; if (k == \"STL\") { var f = input.arg2; if ((f === undefined) || (f === null) || (f === \"\")) f = \"Extruded\"; return \"STL \" + f; } return k + \" \" + c[input.arg1]; ', SELECTEDVALUE(model), SELECTEDVALUE(frameConstructionType)) == 'SFL Formed'))))",
+   "actions": [
+    {
+     "type": "Disable Field",
+     "fields": [
+      "material"
+     ]
+    },
+    {
+     "type": "Enable Field",
+     "fields": [
+      "material"
+     ],
+     "result": 0
+    }
+   ],
+   "result": 1
+  },
+  {
+   "key": "constructionTypeFixed",
+   "label": "Construction Type fixed unless Fixed Louvers formed",
+   "parent": "always",
+   "sequence": 0,
+   "when": "(COUNT(model) > 0) && (EVALUATE(' var s = {\"STL4.2\": \"STL\", \"STL4.2-XT\": \"STL\", \"SFL-2\": \"SFL\", \"EL-2\": \"SFL\", \"SFL-4\": \"SFL\", \"EL-4\": \"SFL\", \"SFL-6\": \"SFL\", \"EL-6\": \"SFL\", \"SFL-D-4\": \"SFL\", \"FL-D-4\": \"FLD\"}; var c = {\"STL4.2\": \"\", \"STL4.2-XT\": \"\", \"SFL-2\": \"Formed\", \"EL-2\": \"Extruded\", \"SFL-4\": \"Formed\", \"EL-4\": \"Extruded\", \"SFL-6\": \"Formed\", \"EL-6\": \"Extruded\", \"SFL-D-4\": \"Formed\", \"FL-D-4\": \"Extruded\"}; var k = s[input.arg1]; if (k === undefined) return \"\"; if (k == \"STL\") { var f = input.arg2; if ((f === undefined) || (f === null) || (f === \"\")) f = \"Extruded\"; return \"STL \" + f; } return k + \" \" + c[input.arg1]; ', SELECTEDVALUE(model), SELECTEDVALUE(frameConstructionType)) != 'SFL Formed')",
+   "actions": [
+    {
+     "type": "Disable Field",
+     "fields": [
+      "constructionType"
+     ]
+    },
+    {
+     "type": "Enable Field",
+     "fields": [
+      "constructionType"
+     ],
+     "result": 0
+    }
+   ],
+   "result": 1
+  },
+  {
+   "key": "price",
+   "label": "Price from list price",
+   "parent": "always",
+   "sequence": 0,
+   "when": "(NUMBER(listPrice) > 0) || (NUMBER(listPrice) == 0)",
+   "actions": [
+    {
+     "type": "Change Value Price",
+     "fields": [
+      "product"
+     ],
+     "options": [
+      "Fixed & Sand Trap Louvers"
+     ],
+     "expr": "NUMBER(listPrice)"
+    }
+   ],
+   "result": 1
+  },
+  {
+   "key": "subcategoryChanged",
+   "label": "Sub-category change: choose the model again",
+   "parent": null,
+   "sequence": 3,
+   "when": "ISCHANGED(subcategory) && NOT(ISIMPORT())",
+   "actions": [
+    {
+     "type": "Reset Field",
+     "fields": [
+      "model"
+     ]
+    }
+   ],
+   "result": 0
+  },
+  {
+   "key": "defaultsSTLExtruded",
+   "label": "Model change: defaults for STL Extruded",
+   "parent": null,
+   "sequence": 3,
+   "when": "(ISCHANGED(model) || ISCHANGED(frameConstructionType)) && (EVALUATE(' var s = {\"STL4.2\": \"STL\", \"STL4.2-XT\": \"STL\", \"SFL-2\": \"SFL\", \"EL-2\": \"SFL\", \"SFL-4\": \"SFL\", \"EL-4\": \"SFL\", \"SFL-6\": \"SFL\", \"EL-6\": \"SFL\", \"SFL-D-4\": \"SFL\", \"FL-D-4\": \"FLD\"}; var c = {\"STL4.2\": \"\", \"STL4.2-XT\": \"\", \"SFL-2\": \"Formed\", \"EL-2\": \"Extruded\", \"SFL-4\": \"Formed\", \"EL-4\": \"Extruded\", \"SFL-6\": \"Formed\", \"EL-6\": \"Extruded\", \"SFL-D-4\": \"Formed\", \"FL-D-4\": \"Extruded\"}; var k = s[input.arg1]; if (k === undefined) return \"\"; if (k == \"STL\") { var f = input.arg2; if ((f === undefined) || (f === null) || (f === \"\")) f = \"Extruded\"; return \"STL \" + f; } return k + \" \" + c[input.arg1]; ', SELECTEDVALUE(model), SELECTEDVALUE(frameConstructionType)) == 'STL Extruded') && NOT(ISIMPORT())",
+   "actions": [
+    {
+     "type": "Include",
+     "fields": [
+      "frameType"
+     ],
+     "options": [
+      "Duct Mount Frame"
+     ]
+    },
+    {
+     "type": "Include",
+     "fields": [
+      "material"
+     ],
+     "options": [
+      "AL"
+     ]
+    },
+    {
+     "type": "Include",
+     "fields": [
+      "constructionType"
+     ],
+     "options": [
+      "Standard"
+     ]
+    },
+    {
+     "type": "Reset Field",
+     "fields": [
+      "frameThickness",
+      "bladeThickness"
+     ]
+    }
+   ],
+   "result": 0
+  },
+  {
+   "key": "defaultsSTLFormed",
+   "label": "Model change: defaults for STL Formed",
+   "parent": null,
+   "sequence": 3,
+   "when": "(ISCHANGED(model) || ISCHANGED(frameConstructionType)) && (EVALUATE(' var s = {\"STL4.2\": \"STL\", \"STL4.2-XT\": \"STL\", \"SFL-2\": \"SFL\", \"EL-2\": \"SFL\", \"SFL-4\": \"SFL\", \"EL-4\": \"SFL\", \"SFL-6\": \"SFL\", \"EL-6\": \"SFL\", \"SFL-D-4\": \"SFL\", \"FL-D-4\": \"FLD\"}; var c = {\"STL4.2\": \"\", \"STL4.2-XT\": \"\", \"SFL-2\": \"Formed\", \"EL-2\": \"Extruded\", \"SFL-4\": \"Formed\", \"EL-4\": \"Extruded\", \"SFL-6\": \"Formed\", \"EL-6\": \"Extruded\", \"SFL-D-4\": \"Formed\", \"FL-D-4\": \"Extruded\"}; var k = s[input.arg1]; if (k === undefined) return \"\"; if (k == \"STL\") { var f = input.arg2; if ((f === undefined) || (f === null) || (f === \"\")) f = \"Extruded\"; return \"STL \" + f; } return k + \" \" + c[input.arg1]; ', SELECTEDVALUE(model), SELECTEDVALUE(frameConstructionType)) == 'STL Formed') && NOT(ISIMPORT())",
+   "actions": [
+    {
+     "type": "Include",
+     "fields": [
+      "frameType"
+     ],
+     "options": [
+      "Duct Mount Frame"
+     ]
+    },
+    {
+     "type": "Include",
+     "fields": [
+      "material"
+     ],
+     "options": [
+      "GI"
+     ]
+    },
+    {
+     "type": "Include",
+     "fields": [
+      "constructionType"
+     ],
+     "options": [
+      "Welded"
+     ]
+    },
+    {
+     "type": "Include",
+     "fields": [
+      "frameThickness"
+     ],
+     "options": [
+      "1.0"
+     ]
+    },
+    {
+     "type": "Include",
+     "fields": [
+      "bladeThickness"
+     ],
+     "options": [
+      "1.0"
+     ]
+    }
+   ],
+   "result": 0
+  },
+  {
+   "key": "defaultsSFLExtruded",
+   "label": "Model change: defaults for SFL Extruded",
+   "parent": null,
+   "sequence": 3,
+   "when": "(ISCHANGED(model) || ISCHANGED(frameConstructionType)) && (EVALUATE(' var s = {\"STL4.2\": \"STL\", \"STL4.2-XT\": \"STL\", \"SFL-2\": \"SFL\", \"EL-2\": \"SFL\", \"SFL-4\": \"SFL\", \"EL-4\": \"SFL\", \"SFL-6\": \"SFL\", \"EL-6\": \"SFL\", \"SFL-D-4\": \"SFL\", \"FL-D-4\": \"FLD\"}; var c = {\"STL4.2\": \"\", \"STL4.2-XT\": \"\", \"SFL-2\": \"Formed\", \"EL-2\": \"Extruded\", \"SFL-4\": \"Formed\", \"EL-4\": \"Extruded\", \"SFL-6\": \"Formed\", \"EL-6\": \"Extruded\", \"SFL-D-4\": \"Formed\", \"FL-D-4\": \"Extruded\"}; var k = s[input.arg1]; if (k === undefined) return \"\"; if (k == \"STL\") { var f = input.arg2; if ((f === undefined) || (f === null) || (f === \"\")) f = \"Extruded\"; return \"STL \" + f; } return k + \" \" + c[input.arg1]; ', SELECTEDVALUE(model), SELECTEDVALUE(frameConstructionType)) == 'SFL Extruded') && NOT(ISIMPORT())",
+   "actions": [
+    {
+     "type": "Include",
+     "fields": [
+      "frameType"
+     ],
+     "options": [
+      "U Frame"
+     ]
+    },
+    {
+     "type": "Include",
+     "fields": [
+      "material"
+     ],
+     "options": [
+      "AL"
+     ]
+    },
+    {
+     "type": "Include",
+     "fields": [
+      "constructionType"
+     ],
+     "options": [
+      "Standard"
+     ]
+    },
+    {
+     "type": "Reset Field",
+     "fields": [
+      "frameThickness",
+      "bladeThickness"
+     ]
+    },
+    {
+     "type": "Include",
+     "fields": [
+      "flangeMounting"
+     ],
+     "options": [
+      "None"
+     ]
+    },
+    {
+     "type": "Include",
+     "fields": [
+      "wallFrame"
+     ],
+     "options": [
+      "None"
+     ]
+    }
+   ],
+   "result": 0
+  },
+  {
+   "key": "defaultsSFLFormed",
+   "label": "Model change: defaults for SFL Formed",
+   "parent": null,
+   "sequence": 3,
+   "when": "(ISCHANGED(model) || ISCHANGED(frameConstructionType)) && (EVALUATE(' var s = {\"STL4.2\": \"STL\", \"STL4.2-XT\": \"STL\", \"SFL-2\": \"SFL\", \"EL-2\": \"SFL\", \"SFL-4\": \"SFL\", \"EL-4\": \"SFL\", \"SFL-6\": \"SFL\", \"EL-6\": \"SFL\", \"SFL-D-4\": \"SFL\", \"FL-D-4\": \"FLD\"}; var c = {\"STL4.2\": \"\", \"STL4.2-XT\": \"\", \"SFL-2\": \"Formed\", \"EL-2\": \"Extruded\", \"SFL-4\": \"Formed\", \"EL-4\": \"Extruded\", \"SFL-6\": \"Formed\", \"EL-6\": \"Extruded\", \"SFL-D-4\": \"Formed\", \"FL-D-4\": \"Extruded\"}; var k = s[input.arg1]; if (k === undefined) return \"\"; if (k == \"STL\") { var f = input.arg2; if ((f === undefined) || (f === null) || (f === \"\")) f = \"Extruded\"; return \"STL \" + f; } return k + \" \" + c[input.arg1]; ', SELECTEDVALUE(model), SELECTEDVALUE(frameConstructionType)) == 'SFL Formed') && NOT(ISIMPORT())",
+   "actions": [
+    {
+     "type": "Include",
+     "fields": [
+      "frameType"
+     ],
+     "options": [
+      "U Frame"
+     ]
+    },
+    {
+     "type": "Include",
+     "fields": [
+      "material"
+     ],
+     "options": [
+      "GI"
+     ]
+    },
+    {
+     "type": "Include",
+     "fields": [
+      "constructionType"
+     ],
+     "options": [
+      "Standard"
+     ]
+    },
+    {
+     "type": "Include",
+     "fields": [
+      "frameThickness"
+     ],
+     "options": [
+      "1.2"
+     ]
+    },
+    {
+     "type": "Include",
+     "fields": [
+      "bladeThickness"
+     ],
+     "options": [
+      "1.2"
+     ]
+    },
+    {
+     "type": "Include",
+     "fields": [
+      "flangeMounting"
+     ],
+     "options": [
+      "None"
+     ]
+    },
+    {
+     "type": "Include",
+     "fields": [
+      "wallFrame"
+     ],
+     "options": [
+      "None"
+     ]
+    }
+   ],
+   "result": 0
+  },
+  {
+   "key": "defaultsFLDExtruded",
+   "label": "Model change: defaults for FLD Extruded",
+   "parent": null,
+   "sequence": 3,
+   "when": "(ISCHANGED(model) || ISCHANGED(frameConstructionType)) && (EVALUATE(' var s = {\"STL4.2\": \"STL\", \"STL4.2-XT\": \"STL\", \"SFL-2\": \"SFL\", \"EL-2\": \"SFL\", \"SFL-4\": \"SFL\", \"EL-4\": \"SFL\", \"SFL-6\": \"SFL\", \"EL-6\": \"SFL\", \"SFL-D-4\": \"SFL\", \"FL-D-4\": \"FLD\"}; var c = {\"STL4.2\": \"\", \"STL4.2-XT\": \"\", \"SFL-2\": \"Formed\", \"EL-2\": \"Extruded\", \"SFL-4\": \"Formed\", \"EL-4\": \"Extruded\", \"SFL-6\": \"Formed\", \"EL-6\": \"Extruded\", \"SFL-D-4\": \"Formed\", \"FL-D-4\": \"Extruded\"}; var k = s[input.arg1]; if (k === undefined) return \"\"; if (k == \"STL\") { var f = input.arg2; if ((f === undefined) || (f === null) || (f === \"\")) f = \"Extruded\"; return \"STL \" + f; } return k + \" \" + c[input.arg1]; ', SELECTEDVALUE(model), SELECTEDVALUE(frameConstructionType)) == 'FLD Extruded') && NOT(ISIMPORT())",
+   "actions": [
+    {
+     "type": "Include",
+     "fields": [
+      "frameType"
+     ],
+     "options": [
+      "Box Frame"
+     ]
+    },
+    {
+     "type": "Include",
+     "fields": [
+      "material"
+     ],
+     "options": [
+      "AL"
+     ]
+    },
+    {
+     "type": "Include",
+     "fields": [
+      "constructionType"
+     ],
+     "options": [
+      "Standard"
+     ]
+    },
+    {
+     "type": "Reset Field",
+     "fields": [
+      "frameThickness",
+      "bladeThickness"
+     ]
+    },
+    {
+     "type": "Include",
+     "fields": [
+      "flangeMounting"
+     ],
+     "options": [
+      "None"
+     ]
+    },
+    {
+     "type": "Include",
+     "fields": [
+      "wallFrame"
+     ],
+     "options": [
+      "None"
+     ]
+    }
+   ],
+   "result": 0
+  },
+  {
+   "key": "finishMill",
+   "label": "Finish Mill: no color",
+   "parent": null,
+   "sequence": 3,
+   "when": "ISCHANGED(productFinish) && (CONTAINS(productFinish,'$[Mill]')) && NOT(ISIMPORT())",
+   "actions": [
+    {
+     "type": "Reset Field",
+     "fields": [
+      "colorCoating"
+     ]
+    }
+   ],
+   "result": 0
+  },
+  {
+   "key": "finishColor",
+   "label": "Finish not Mill: default color RAL 9010",
+   "parent": null,
+   "sequence": 3,
+   "when": "ISCHANGED(productFinish) && (NOT(CONTAINS(productFinish,'$[Mill]'))) && (COUNT(colorCoating) == 0) && NOT(ISIMPORT())",
+   "actions": [
+    {
+     "type": "Include",
+     "fields": [
+      "colorCoating"
+     ],
+     "options": [
+      "RAL 9010 - Pure White"
+     ]
+    }
+   ],
+   "result": 0
+  },
+  {
+   "key": "variantLookup",
+   "label": "Variant (sub-category + construction) for the option tables",
+   "parent": null,
+   "sequence": 4,
+   "when": "(COUNT(model) > 0)",
+   "actions": [
+    {
+     "type": "Include Value",
+     "fields": [
+      "variant"
+     ],
+     "expr": "EVALUATE(' var s = {\"STL4.2\": \"STL\", \"STL4.2-XT\": \"STL\", \"SFL-2\": \"SFL\", \"EL-2\": \"SFL\", \"SFL-4\": \"SFL\", \"EL-4\": \"SFL\", \"SFL-6\": \"SFL\", \"EL-6\": \"SFL\", \"SFL-D-4\": \"SFL\", \"FL-D-4\": \"FLD\"}; var c = {\"STL4.2\": \"\", \"STL4.2-XT\": \"\", \"SFL-2\": \"Formed\", \"EL-2\": \"Extruded\", \"SFL-4\": \"Formed\", \"EL-4\": \"Extruded\", \"SFL-6\": \"Formed\", \"EL-6\": \"Extruded\", \"SFL-D-4\": \"Formed\", \"FL-D-4\": \"Extruded\"}; var k = s[input.arg1]; if (k === undefined) return \"\"; if (k == \"STL\") { var f = input.arg2; if ((f === undefined) || (f === null) || (f === \"\")) f = \"Extruded\"; return \"STL \" + f; } return k + \" \" + c[input.arg1]; ', SELECTEDVALUE(model), SELECTEDVALUE(frameConstructionType))"
+    }
+   ],
+   "result": 0
+  },
+  {
+   "key": "bladeRowLookup",
+   "label": "Blade table row (section height rounded up to 50 mm, 300-3000)",
+   "parent": null,
+   "sequence": 4,
+   "when": "(COUNT(model) > 0) && (NUMBER(widthWi) > 0) && (NUMBER(heightHi) > 0) && (CSTR(OBJECTATTRIBUTEF(model,'blade_type')) == 'Horizontal')",
+   "actions": [
+    {
+     "type": "Include Value",
+     "fields": [
+      "bladeRow"
+     ],
+     "expr": "EVALUATE(' var W = input.arg1; var H = input.arg2; var w1 = input.arg3; var h1 = input.arg4; var w2 = input.arg5; var h2 = input.arg6; var c = function (a, b) { return Math.ceil(Math.round(a/b*1000000)/1000000); }; var o1 = c(W, w1)*c(H, h1); var o2 = (w2 == 0) ? o1 : c(W, w2)*c(H, h2); var two = (o2 < o1); var ws = two ? c(W, w2) : c(W, w1); var hs = two ? c(H, h2) : c(H, h1); var x = Math.round(H/hs*1000)/1000; return String(Math.min(3000, Math.max(300, Math.ceil(x/50)*50))); ', NUMBER(widthWi), NUMBER(heightHi), CFLOAT(OBJECTATTRIBUTEF(model,'max_single_section_width')), CFLOAT(OBJECTATTRIBUTEF(model,'max_single_section_height')), CFLOAT(OBJECTATTRIBUTEF(model,'max_multi_section_width2')), CFLOAT(OBJECTATTRIBUTEF(model,'max_multi_section_height2')))"
+    }
+   ],
+   "result": 0
+  },
+  {
+   "key": "costLookups",
+   "label": "Bird mesh and colour factor cost rows",
+   "parent": null,
+   "sequence": 4,
+   "when": "(COUNT(material) > 0)",
+   "actions": [
+    {
+     "type": "Include Value",
+     "fields": [
+      "birdScreenLookup"
+     ],
+     "expr": "CONCAT(IIF(CONTAINS(material,'$[AL]'),'AL',IIF(CONTAINS(material,'$[SS304L]','$[SS316L]'),'SS','GI')),' ',SELECTEDVALUE(birdScreen))"
+    },
+    {
+     "type": "Include Value",
+     "fields": [
+      "colorFactorLookup"
+     ],
+     "expr": "CONCAT(SELECTEDVALUE(colorCoating),' Factor')"
+    }
+   ],
+   "result": 0
+  },
+  {
+   "key": "calculation",
+   "label": "Calculation",
+   "parent": null,
+   "sequence": 5,
+   "when": "(COUNT(model) > 0) && (COUNT(material) > 0) && (NUMBER(widthWi) > 0) && (NUMBER(heightHi) > 0)",
+   "actions": [
+    {
+     "type": "Change Value",
+     "fields": [
+      "subCategoryCode"
+     ],
+     "expr": "EVALUATE(' var m = {\"Sand Trap Louvers\": \"STL\", \"Fixed Louvers\": \"SFL\", \"Fixed Drainable Louvers\": \"FLD\"}; var v = m[input.arg1]; return (v === undefined) ? \"\" : v; ', SELECTEDVALUE(subcategory))"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "modelDescription"
+     ],
+     "expr": "EVALUATE(' var m = {\"STL4.2\": \"STL4.2 Low Pressure 4 Inch Sand Trap Louver\", \"STL4.2-XT\": \"STL4.2-XT Ultra Low Pressure Sand Trap Louver\", \"SFL-2\": \"SFL-2 2 Inch Steel Fixed Louver\", \"EL-2\": \"EL-2 2 Inch Extruded Fixed Louver\", \"SFL-4\": \"SFL-4 4 Inch Steel Fixed Louver\", \"EL-4\": \"EL-4 4 Inch Extruded Fixed Louver\", \"SFL-6\": \"SFL-6 6 Inch Steel Fixed Louver\", \"EL-6\": \"EL-6 6 Inch Extruded Fixed Louver\", \"SFL-D-4\": \"SFL-D-4 4 Inch Drainable Blade Steel Fixed Louver\", \"FL-D-4\": \"FL-D-4 High Performance 4 Inch Drainable Blade Fixed Louver\"}; var v = m[input.arg1]; return (v === undefined) ? \"\" : v; ', SELECTEDVALUE(model))"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "construction"
+     ],
+     "expr": "IIF(CONTAINS(subcategory,'$[Sand Trap Louvers]'),IIF((COUNT(frameConstructionType) == 0),'Extruded',SELECTEDVALUE(frameConstructionType)),EVALUATE(' var m = {\"SFL-2\": \"Formed\", \"EL-2\": \"Extruded\", \"SFL-4\": \"Formed\", \"EL-4\": \"Extruded\", \"SFL-6\": \"Formed\", \"EL-6\": \"Extruded\", \"SFL-D-4\": \"Formed\", \"FL-D-4\": \"Extruded\"}; var v = m[input.arg1]; return (v === undefined) ? \"\" : v; ', SELECTEDVALUE(model)))"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "bladeOrientation"
+     ],
+     "expr": "CSTR(OBJECTATTRIBUTEF(model,'blade_type'))"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "frameThicknessCalc"
+     ],
+     "expr": "IIF((TEXT(construction) == 'Extruded'),CFLOAT(OBJECTATTRIBUTEF(model,'frame_thickness')),CFLOAT(SELECTEDVALUE(frameThickness)))"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "bladeThicknessCalc"
+     ],
+     "expr": "IIF((TEXT(construction) == 'Extruded'),CFLOAT(OBJECTATTRIBUTEF(model,'blade_thickness')),CFLOAT(SELECTEDVALUE(bladeThickness)))"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "materialCalc"
+     ],
+     "expr": "IIF(CONTAINS(material,'$[AL]'),'AL',IIF(CONTAINS(material,'$[SS304L]','$[SS316L]'),'SS','GI'))"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "materialDensity"
+     ],
+     "expr": "IIF((TEXT(materialCalc) == 'SS'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[SS Density Factor]','cost')),IIF((TEXT(materialCalc) == 'AL'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[AL/EALDensityFactor]','cost')),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[GI Density Factor]','cost'))))"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "materialCost"
+     ],
+     "expr": "IIF(CONTAINS(material,'$[GI]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[GI]','cost')),IIF(CONTAINS(material,'$[SS304L]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[SS304L]','cost')),IIF(CONTAINS(material,'$[SS316L]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[SS316L]','cost')),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[AL]','cost')))))"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "extrusionRate"
+     ],
+     "expr": "CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[AL Extrusion Profile (FSL)]','cost'))"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "frameDepth"
+     ],
+     "expr": "IIF(CONTAINS(subcategory,'$[Sand Trap Louvers]') && (CONTAINS(frameType,'$[Box Frame]')),EVALUATE(' var m = {\"STL4.2\": 76.0, \"STL4.2-XT\": 76.0, \"SFL-2\": 0, \"EL-2\": 0, \"SFL-4\": 0, \"EL-4\": 0, \"SFL-6\": 0, \"EL-6\": 0, \"SFL-D-4\": 0, \"FL-D-4\": 0}; var v = m[input.arg1]; return (v === undefined) ? 0 : v; ', SELECTEDVALUE(model)),EVALUATE(' var m = {\"STL4.2\": 101.0, \"STL4.2-XT\": 101.0, \"SFL-2\": 51.0, \"EL-2\": 51.0, \"SFL-4\": 102.0, \"EL-4\": 102.0, \"SFL-6\": 152.0, \"EL-6\": 152.0, \"SFL-D-4\": 102.0, \"FL-D-4\": 106.0}; var v = m[input.arg1]; return (v === undefined) ? 0 : v; ', SELECTEDVALUE(model)))"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "frameSlitTopBottom"
+     ],
+     "expr": "IIF(CONTAINS(subcategory,'$[Sand Trap Louvers]') && (CONTAINS(frameType,'$[Box Frame]')),EVALUATE(' var m = {\"STL4.2\": 126.0, \"STL4.2-XT\": 126.0, \"SFL-2\": 0, \"EL-2\": 0, \"SFL-4\": 0, \"EL-4\": 0, \"SFL-6\": 0, \"EL-6\": 0, \"SFL-D-4\": 0, \"FL-D-4\": 0}; var v = m[input.arg1]; return (v === undefined) ? 0 : v; ', SELECTEDVALUE(model)),IIF((CFLOAT(OBJECTATTRIBUTEF(model,'frameoil_width')) > 0),CFLOAT(OBJECTATTRIBUTEF(model,'frameoil_width')),NUMBER(frameDepth)))"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "frameSlitSides"
+     ],
+     "expr": "IIF(CONTAINS(subcategory,'$[Sand Trap Louvers]') && (CONTAINS(frameType,'$[Box Frame]')),EVALUATE(' var m = {\"STL4.2\": 126.0, \"STL4.2-XT\": 126.0, \"SFL-2\": 0, \"EL-2\": 0, \"SFL-4\": 0, \"EL-4\": 0, \"SFL-6\": 0, \"EL-6\": 0, \"SFL-D-4\": 0, \"FL-D-4\": 0}; var v = m[input.arg1]; return (v === undefined) ? 0 : v; ', SELECTEDVALUE(model)),IIF((EVALUATE(' var m = {\"STL4.2\": 151.0, \"STL4.2-XT\": 151.0, \"SFL-2\": 91.0, \"EL-2\": 0, \"SFL-4\": 142.0, \"EL-4\": 0, \"SFL-6\": 192.0, \"EL-6\": 0, \"SFL-D-4\": 157.0, \"FL-D-4\": 0}; var v = m[input.arg1]; return (v === undefined) ? 0 : v; ', SELECTEDVALUE(model)) > 0),EVALUATE(' var m = {\"STL4.2\": 151.0, \"STL4.2-XT\": 151.0, \"SFL-2\": 91.0, \"EL-2\": 0, \"SFL-4\": 142.0, \"EL-4\": 0, \"SFL-6\": 192.0, \"EL-6\": 0, \"SFL-D-4\": 157.0, \"FL-D-4\": 0}; var v = m[input.arg1]; return (v === undefined) ? 0 : v; ', SELECTEDVALUE(model)),NUMBER(frameDepth)))"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "frameAllowance"
+     ],
+     "expr": "IIF((EVALUATE(' var m = {\"STL4.2\": 0.0, \"STL4.2-XT\": 0.0, \"SFL-2\": -1, \"EL-2\": -1, \"SFL-4\": -1, \"EL-4\": -1, \"SFL-6\": -1, \"EL-6\": -1, \"SFL-D-4\": 0.0, \"FL-D-4\": 50.0}; var v = m[input.arg1]; return (v === undefined) ? 0 : v; ', SELECTEDVALUE(model)) >= 0),EVALUATE(' var m = {\"STL4.2\": 0.0, \"STL4.2-XT\": 0.0, \"SFL-2\": -1, \"EL-2\": -1, \"SFL-4\": -1, \"EL-4\": -1, \"SFL-6\": -1, \"EL-6\": -1, \"SFL-D-4\": 0.0, \"FL-D-4\": 50.0}; var v = m[input.arg1]; return (v === undefined) ? 0 : v; ', SELECTEDVALUE(model)),EVALUATE(' var m = {\"U Frame\": 40.0, \"L Frame\": 40.0, \"Inverted U Frame\": 0.0, \"Standard Frame\": 50.0, \"Duct Mount Frame\": 0.0, \"Box Frame\": 0.0}; var v = m[input.arg1]; return (v === undefined) ? 0 : v; ', SELECTEDVALUE(frameType)))"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "maxSectionWidth1"
+     ],
+     "expr": "CFLOAT(OBJECTATTRIBUTEF(model,'max_single_section_width'))"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "maxSectionHeight1"
+     ],
+     "expr": "CFLOAT(OBJECTATTRIBUTEF(model,'max_single_section_height'))"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "maxSectionWidth2"
+     ],
+     "expr": "CFLOAT(OBJECTATTRIBUTEF(model,'max_multi_section_width2'))"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "maxSectionHeight2"
+     ],
+     "expr": "CFLOAT(OBJECTATTRIBUTEF(model,'max_multi_section_height2'))"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "sectionsOption1"
+     ],
+     "expr": "EVALUATE(' return Math.ceil(Math.round(input.arg1/input.arg2*1000000)/1000000); ', NUMBER(widthWi), NUMBER(maxSectionWidth1))*EVALUATE(' return Math.ceil(Math.round(input.arg1/input.arg2*1000000)/1000000); ', NUMBER(heightHi), NUMBER(maxSectionHeight1))"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "sectionsOption2"
+     ],
+     "expr": "IIF((NUMBER(maxSectionWidth2) == 0),NUMBER(sectionsOption1),EVALUATE(' return Math.ceil(Math.round(input.arg1/input.arg2*1000000)/1000000); ', NUMBER(widthWi), NUMBER(maxSectionWidth2))*EVALUATE(' return Math.ceil(Math.round(input.arg1/input.arg2*1000000)/1000000); ', NUMBER(heightHi), NUMBER(maxSectionHeight2)))"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "widthSections"
+     ],
+     "expr": "IIF((NUMBER(sectionsOption2) < NUMBER(sectionsOption1)),EVALUATE(' return Math.ceil(Math.round(input.arg1/input.arg2*1000000)/1000000); ', NUMBER(widthWi), NUMBER(maxSectionWidth2)),EVALUATE(' return Math.ceil(Math.round(input.arg1/input.arg2*1000000)/1000000); ', NUMBER(widthWi), NUMBER(maxSectionWidth1)))"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "heightSections"
+     ],
+     "expr": "IIF((NUMBER(sectionsOption2) < NUMBER(sectionsOption1)),EVALUATE(' return Math.ceil(Math.round(input.arg1/input.arg2*1000000)/1000000); ', NUMBER(heightHi), NUMBER(maxSectionHeight2)),EVALUATE(' return Math.ceil(Math.round(input.arg1/input.arg2*1000000)/1000000); ', NUMBER(heightHi), NUMBER(maxSectionHeight1)))"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "noOfSections"
+     ],
+     "expr": "NUMBER(widthSections)*NUMBER(heightSections)"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "widthY"
+     ],
+     "expr": "NUMBER(widthWi)/NUMBER(widthSections)"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "heightX"
+     ],
+     "expr": "NUMBER(heightHi)/NUMBER(heightSections)"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "msVerticalLength"
+     ],
+     "expr": "IIF(((COUNT(msVertical) == 0) || (CONTAINS(msVertical,'$[None]'))),0,(NUMBER(widthSections) - 1)*NUMBER(heightHi)/1000)"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "msHorizontalLength"
+     ],
+     "expr": "IIF(((COUNT(msHorizontal) == 0) || (CONTAINS(msHorizontal,'$[None]'))),0,(NUMBER(heightSections) - 1)*NUMBER(widthWi)/1000)"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "frameArea"
+     ],
+     "expr": "((NUMBER(widthY)+NUMBER(frameAllowance))*2*NUMBER(frameSlitTopBottom)+NUMBER(heightX)*2*NUMBER(frameSlitSides))/1000000*NUMBER(noOfSections)"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "topFrameWeight"
+     ],
+     "expr": "IIF((TEXT(construction) == 'Extruded'),(NUMBER(widthY)+NUMBER(frameAllowance))/1000*EVALUATE(' var m = {\"STL4.2\": 1.045, \"STL4.2-XT\": 1.045, \"SFL-2\": 0, \"EL-2\": 1.045, \"SFL-4\": 0, \"EL-4\": 1.045, \"SFL-6\": 0, \"EL-6\": 1.045, \"SFL-D-4\": 0, \"FL-D-4\": 1.045}; var v = m[input.arg1]; return (v === undefined) ? 0 : v; ', SELECTEDVALUE(model))*NUMBER(noOfSections),0)"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "bottomFrameWeight"
+     ],
+     "expr": "IIF((TEXT(construction) == 'Extruded'),(NUMBER(widthY)+NUMBER(frameAllowance))/1000*EVALUATE(' var m = {\"STL4.2\": 1.427, \"STL4.2-XT\": 1.427, \"SFL-2\": 0, \"EL-2\": 1.427, \"SFL-4\": 0, \"EL-4\": 1.427, \"SFL-6\": 0, \"EL-6\": 1.427, \"SFL-D-4\": 0, \"FL-D-4\": 1.427}; var v = m[input.arg1]; return (v === undefined) ? 0 : v; ', SELECTEDVALUE(model))*NUMBER(noOfSections),0)"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "sideFrameWeight"
+     ],
+     "expr": "IIF((TEXT(construction) == 'Extruded'),NUMBER(heightX)*2/1000*EVALUATE(' var m = {\"STL4.2\": 1.248, \"STL4.2-XT\": 1.248, \"SFL-2\": 0, \"EL-2\": 1.248, \"SFL-4\": 0, \"EL-4\": 1.248, \"SFL-6\": 0, \"EL-6\": 1.248, \"SFL-D-4\": 0, \"FL-D-4\": 1.248}; var v = m[input.arg1]; return (v === undefined) ? 0 : v; ', SELECTEDVALUE(model))*NUMBER(noOfSections),0)"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "frameWeight"
+     ],
+     "expr": "IIF((TEXT(construction) == 'Extruded'),NUMBER(topFrameWeight)+NUMBER(bottomFrameWeight)+NUMBER(sideFrameWeight),NUMBER(frameArea)*NUMBER(frameThicknessCalc)*NUMBER(materialDensity))"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "frameCost"
+     ],
+     "expr": "NUMBER(frameWeight)*IIF((TEXT(construction) == 'Extruded'),NUMBER(extrusionRate),NUMBER(materialCost))*(1+CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Frame Wastage (FSL)]','cost')))"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "bladeHeightLookup"
+     ],
+     "expr": "IIF((TEXT(bladeOrientation) == 'Horizontal'),EVALUATE(' return Math.min(3000, Math.max(300, Math.ceil(Math.round(input.arg1*1000)/1000/50)*50)); ', NUMBER(heightX)),0)"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "noOfBlades"
+     ],
+     "expr": "IIF((TEXT(bladeOrientation) == 'Horizontal'),CFLOAT(OBJECTATTRIBUTEF(bladeRow,CONCAT(EVALUATE(' var m = {\"SFL-2\": \"sfl_2\", \"EL-2\": \"el_2\", \"SFL-4\": \"sfl_4\", \"EL-4\": \"el_4\", \"SFL-6\": \"sfl_6\", \"EL-6\": \"el_6\", \"SFL-D-4\": \"sfl_d_4\", \"FL-D-4\": \"fl_d_4\"}; var v = m[input.arg1]; return (v === undefined) ? \"\" : v; ', SELECTEDVALUE(model)),'_blades'))),EVALUATE(' return Math.ceil(Math.round(input.arg1/input.arg2*1000000)/1000000); ', NUMBER(widthY)*EVALUATE(' var m = {\"STL4.2\": 2.0, \"STL4.2-XT\": 2.0, \"SFL-2\": 1.0, \"EL-2\": 1.0, \"SFL-4\": 1.0, \"EL-4\": 1.0, \"SFL-6\": 1.0, \"EL-6\": 1.0, \"SFL-D-4\": 1.0, \"FL-D-4\": 1.0}; var v = m[input.arg1]; return (v === undefined) ? 0 : v; ', SELECTEDVALUE(model)), EVALUATE(' var m = {\"STL4.2\": 150.0, \"STL4.2-XT\": 150.0, \"SFL-2\": 60.0, \"EL-2\": 60.0, \"SFL-4\": 101.0, \"EL-4\": 101.0, \"SFL-6\": 152.0, \"EL-6\": 152.0, \"SFL-D-4\": 55.0, \"FL-D-4\": 73.15}; var v = m[input.arg1]; return (v === undefined) ? 1 : v; ', SELECTEDVALUE(model))))"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "bladeLength"
+     ],
+     "expr": "IIF((TEXT(bladeOrientation) == 'Horizontal'),(NUMBER(widthY) - 1)/1000,(NUMBER(heightX) - NUMBER(frameThicknessCalc)*2)/1000)"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "totalBladeLength"
+     ],
+     "expr": "NUMBER(bladeLength)*NUMBER(noOfBlades)*NUMBER(noOfSections)"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "bladeArea"
+     ],
+     "expr": "IIF((TEXT(construction) == 'Formed'),NUMBER(totalBladeLength)*EVALUATE(' var m = {\"STL4.2\": 150.0, \"STL4.2-XT\": 150.0, \"SFL-2\": 100.0, \"EL-2\": 0, \"SFL-4\": 214.0, \"EL-4\": 0, \"SFL-6\": 286.0, \"EL-6\": 0, \"SFL-D-4\": 163.0, \"FL-D-4\": 0}; var v = m[input.arg1]; return (v === undefined) ? 0 : v; ', SELECTEDVALUE(model))/1000,0)"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "bladeWeight"
+     ],
+     "expr": "IIF((TEXT(construction) == 'Extruded'),NUMBER(totalBladeLength)*EVALUATE(' var m = {\"STL4.2\": 1.185, \"STL4.2-XT\": 1.185, \"SFL-2\": 0, \"EL-2\": 1.185, \"SFL-4\": 0, \"EL-4\": 1.185, \"SFL-6\": 0, \"EL-6\": 1.185, \"SFL-D-4\": 0, \"FL-D-4\": 1.185}; var v = m[input.arg1]; return (v === undefined) ? 0 : v; ', SELECTEDVALUE(model)),NUMBER(bladeArea)*NUMBER(bladeThicknessCalc)*NUMBER(materialDensity))"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "bladeCost"
+     ],
+     "expr": "NUMBER(bladeWeight)*IIF((TEXT(construction) == 'Extruded'),NUMBER(extrusionRate),NUMBER(materialCost))*(1+CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Blade Wastage (FSL)]','cost')))"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "uChannelArea"
+     ],
+     "expr": "EVALUATE(' var m = {\"STL4.2\": 112.0, \"STL4.2-XT\": 112.0, \"SFL-2\": 0.0, \"EL-2\": 0.0, \"SFL-4\": 0.0, \"EL-4\": 0.0, \"SFL-6\": 0.0, \"EL-6\": 0.0, \"SFL-D-4\": 0.0, \"FL-D-4\": 0.0}; var v = m[input.arg1]; return (v === undefined) ? 0 : v; ', SELECTEDVALUE(model))*NUMBER(widthY)/1000000*NUMBER(noOfSections)"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "uChannelWeight"
+     ],
+     "expr": "NUMBER(uChannelArea)*NUMBER(frameThicknessCalc)*NUMBER(materialDensity)"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "uChannelCost"
+     ],
+     "expr": "NUMBER(uChannelWeight)*NUMBER(materialCost)*(1+CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Accessories Wastage (FSL)]','cost')))"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "sandChuteArea"
+     ],
+     "expr": "IIF(CONTAINS(subcategory,'$[Sand Trap Louvers]') && (CONTAINS(frameType,'$[Box Frame]')),EVALUATE(' var m = {\"STL4.2\": 130.0, \"STL4.2-XT\": 130.0, \"SFL-2\": 0.0, \"EL-2\": 0.0, \"SFL-4\": 0.0, \"EL-4\": 0.0, \"SFL-6\": 0.0, \"EL-6\": 0.0, \"SFL-D-4\": 0.0, \"FL-D-4\": 0.0}; var v = m[input.arg1]; return (v === undefined) ? 0 : v; ', SELECTEDVALUE(model))*NUMBER(widthY)/1000000*NUMBER(noOfSections),0)"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "sandChuteWeight"
+     ],
+     "expr": "NUMBER(sandChuteArea)*NUMBER(frameThicknessCalc)*NUMBER(materialDensity)"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "sandChuteCost"
+     ],
+     "expr": "NUMBER(sandChuteWeight)*NUMBER(materialCost)*(1+CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Accessories Wastage (FSL)]','cost')))"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "birdScreenArea"
+     ],
+     "expr": "IIF(((COUNT(birdScreen) == 0) || (CONTAINS(birdScreen,'$[None]'))),0,NUMBER(widthY)*NUMBER(heightX)*NUMBER(noOfSections)/1000000)"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "birdScreenCost"
+     ],
+     "expr": "IIF((NUMBER(birdScreenArea) > 0),NUMBER(birdScreenArea)*CFLOAT(OBJECTATTRIBUTEF(birdScreenLookup,'cost')),0)"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "birdScreenFrameArea"
+     ],
+     "expr": "IIF(((COUNT(birdScreen) == 0) || (CONTAINS(birdScreen,'$[None]'))),0,(NUMBER(widthY)+NUMBER(heightX))*2*50/1000000*NUMBER(noOfSections))"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "birdScreenFrameWeight"
+     ],
+     "expr": "NUMBER(birdScreenFrameArea)*NUMBER(frameThicknessCalc)*NUMBER(materialDensity)"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "birdScreenFrameCost"
+     ],
+     "expr": "NUMBER(birdScreenFrameWeight)*NUMBER(materialCost)*(1+CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Accessories Wastage (FSL)]','cost')))"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "filterFrameArea"
+     ],
+     "expr": "IIF(((COUNT(aluminiumFilter) == 0) || (CONTAINS(aluminiumFilter,'$[None]'))),0,(NUMBER(widthY)+NUMBER(heightX))*2*60/1000000*NUMBER(noOfSections))"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "filterFrameWeight"
+     ],
+     "expr": "NUMBER(filterFrameArea)*1.5*CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[AL/EALDensityFactor]','cost'))"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "filterFrameCost"
+     ],
+     "expr": "NUMBER(filterFrameWeight)*CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[AL]','cost'))*(1+CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Accessories Wastage (FSL)]','cost')))"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "filterArea"
+     ],
+     "expr": "IIF(((COUNT(aluminiumFilter) == 0) || (CONTAINS(aluminiumFilter,'$[None]'))),0,NUMBER(widthY)*NUMBER(heightX)*NUMBER(noOfSections)/1000000)"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "filterQty"
+     ],
+     "expr": "EVALUATE(' return Math.ceil(Math.round(input.arg1/input.arg2*1000000)/1000000); ', NUMBER(filterArea), 1.6)"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "filterCost"
+     ],
+     "expr": "NUMBER(filterQty)*IIF(CONTAINS(aluminiumFilter,'$[15mm]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Washable Aluminium Media Filter 1000x1600x15mm]','cost')),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Washable Aluminium Media Filter 1000x1600x25mm]','cost')))"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "extendedSillArea"
+     ],
+     "expr": "IIF(CONTAINS(extendedSill,'$[Yes]'),(100+NUMBER(frameDepth))*(NUMBER(widthWi)+40)/1000000,0)"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "extendedSillWeight"
+     ],
+     "expr": "NUMBER(extendedSillArea)*NUMBER(frameThicknessCalc)*NUMBER(materialDensity)"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "extendedSillCost"
+     ],
+     "expr": "NUMBER(extendedSillWeight)*NUMBER(materialCost)*(1+CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Accessories Wastage (FSL)]','cost')))"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "flangeArea"
+     ],
+     "expr": "IIF((NOT(CONTAINS(subcategory,'$[Sand Trap Louvers]'))) || ((COUNT(flangeMounting) == 0) || (CONTAINS(flangeMounting,'$[None]'))),0,(NUMBER(widthY)+NUMBER(heightX))*2*NUMBER(noOfSections)*EVALUATE(' var m = {\"25X25\": 50.0, \"25X38\": 63.0, \"25X50\": 75.0, \"50X50\": 100.0, \"75X75\": 150.0}; var v = m[input.arg1]; return (v === undefined) ? 0 : v; ', EVALUATE(' return String(input.arg1).toUpperCase(); ', SELECTEDVALUE(flangeMounting)))/1000000)"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "flangeWeight"
+     ],
+     "expr": "NUMBER(flangeArea)*NUMBER(frameThicknessCalc)*NUMBER(materialDensity)"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "flangeCost"
+     ],
+     "expr": "NUMBER(flangeWeight)*NUMBER(materialCost)*(1+CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Accessories Wastage (FSL)]','cost')))"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "wallFrameArea"
+     ],
+     "expr": "IIF((NOT(CONTAINS(subcategory,'$[Sand Trap Louvers]'))) || ((COUNT(wallFrame) == 0) || (CONTAINS(wallFrame,'$[None]'))),0,(NUMBER(widthWi)+NUMBER(heightHi))*2*EVALUATE(' var m = {\"25X25\": 50.0, \"25X38\": 63.0, \"25X50\": 75.0, \"50X50\": 100.0, \"75X75\": 150.0}; var v = m[input.arg1]; return (v === undefined) ? 0 : v; ', EVALUATE(' return String(input.arg1).toUpperCase(); ', SELECTEDVALUE(wallFrame)))/1000000)"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "wallFrameWeight"
+     ],
+     "expr": "NUMBER(wallFrameArea)*NUMBER(frameThicknessCalc)*NUMBER(materialDensity)"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "wallFrameCost"
+     ],
+     "expr": "NUMBER(wallFrameWeight)*NUMBER(materialCost)*(1+CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Accessories Wastage (FSL)]','cost')))"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "screwQty"
+     ],
+     "expr": "IIF(CONTAINS(constructionType,'$[Standard]'),(8+NUMBER(noOfBlades)*4)*NUMBER(noOfSections),0)"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "screwCost"
+     ],
+     "expr": "NUMBER(screwQty)*CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Screws (Self-Hex head Screw 4.2X13 MM)]','cost'))"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "totalOptionsCost"
+     ],
+     "expr": "NUMBER(sandChuteCost)+NUMBER(birdScreenCost)+NUMBER(birdScreenFrameCost)+NUMBER(filterFrameCost)+NUMBER(filterCost)+NUMBER(extendedSillCost)+NUMBER(flangeCost)+NUMBER(wallFrameCost)+NUMBER(screwCost)"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "coilWeightFrameThk"
+     ],
+     "expr": "IIF((TEXT(construction) == 'Formed'),NUMBER(frameWeight),0)+NUMBER(uChannelWeight)+NUMBER(sandChuteWeight)+NUMBER(birdScreenFrameWeight)+NUMBER(extendedSillWeight)+NUMBER(flangeWeight)+NUMBER(wallFrameWeight)"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "coilWeightBladeThk"
+     ],
+     "expr": "IIF((TEXT(construction) == 'Formed'),NUMBER(bladeWeight),0)"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "frameCoilThickness"
+     ],
+     "expr": "EVALUATE(' return Number(input.arg1).toFixed(2); ', NUMBER(frameThicknessCalc))"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "bladeCoilThickness"
+     ],
+     "expr": "EVALUATE(' return Number(input.arg1).toFixed(2); ', NUMBER(bladeThicknessCalc))"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "totalMaterialCost"
+     ],
+     "expr": "NUMBER(frameCost)+NUMBER(bladeCost)+NUMBER(uChannelCost)+NUMBER(totalOptionsCost)"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "coatingArea"
+     ],
+     "expr": "IIF(CONTAINS(productFinish,'$[Mill]'),0,2*NUMBER(noOfSections)*NUMBER(widthY)*NUMBER(heightX)/1000000+IIF(CONTAINS(subcategory,'$[Sand Trap Louvers]'),0,NUMBER(frameArea)*2)+NUMBER(extendedSillArea)*2)"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "finishRate"
+     ],
+     "expr": "IIF(CONTAINS(productFinish,'$[Powder Coated]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Powder Coated Cost]','cost')),IIF(CONTAINS(productFinish,'$[Painted]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Painted Cost]','cost')),IIF(CONTAINS(productFinish,'$[PVDF-Kynar]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[PVDF-Kynar Cost]','cost')),IIF(CONTAINS(productFinish,'$[PVDF-Hylar]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[PVDF-Hylar Cost]','cost')),0))))"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "colorFactor"
+     ],
+     "expr": "IIF((COUNT(colorCoating) > 0),CFLOAT(OBJECTATTRIBUTEF(colorFactorLookup,'cost')),0)"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "coatingCost"
+     ],
+     "expr": "IIF((CONTAINS(productFinish,'$[Mill]')) || (COUNT(colorCoating) == 0),0,NUMBER(coatingArea)*NUMBER(finishRate)*NUMBER(colorFactor))"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "packingArea"
+     ],
+     "expr": "IIF(((COUNT(packing) == 0) || (CONTAINS(packing,'$[None]'))),0,NUMBER(widthY)*NUMBER(heightX)/1000000*NUMBER(noOfSections))"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "packingCost"
+     ],
+     "expr": "NUMBER(packingArea)*IIF(CONTAINS(packing,'$[Wrapping + Cratting]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Wrapping + Cratting Cost]','cost')),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Standard Stretch Film Wrapping Cost]','cost')))"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "totalOutsourcedCost"
+     ],
+     "expr": "NUMBER(coatingCost)+NUMBER(packingCost)"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "frameProcessingMinutes"
+     ],
+     "expr": "(CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Fixed Frame Minutes per Section (FSL)]','cost'))+(NUMBER(widthY)+NUMBER(heightX))*2/1000*CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Variable Frame Minutes per M (FSL)]','cost')))*NUMBER(noOfSections)"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "bladeProcessingMinutes"
+     ],
+     "expr": "(NUMBER(noOfBlades)*CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Fixed Blade Minutes per Blade (FSL)]','cost'))+NUMBER(bladeLength)*NUMBER(noOfBlades)*CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Variable Blade Minutes per Blade (FSL)]','cost')))*NUMBER(noOfSections)"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "totalProcessingMinutes"
+     ],
+     "expr": "NUMBER(frameProcessingMinutes)+NUMBER(bladeProcessingMinutes)"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "totalAssemblyCost"
+     ],
+     "expr": "NUMBER(totalProcessingMinutes)/60*CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Cost per Hour (FSL)]','cost'))"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "weldLength"
+     ],
+     "expr": "IIF(CONTAINS(constructionType,'$[Welded]'),NUMBER(noOfSections)*(4*NUMBER(frameDepth)+2*NUMBER(frameDepth)*NUMBER(noOfBlades))/1000,0)"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "weldingCost"
+     ],
+     "expr": "NUMBER(weldLength)*IIF(CONTAINS(material,'$[AL]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[AL Welding Cost (FSL)]','cost')),IIF(CONTAINS(material,'$[SS304L]','$[SS316L]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[SS Welding Cost (FSL)]','cost')),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[GI Welding Cost (FSL)]','cost'))))"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "overhead"
+     ],
+     "expr": "(NUMBER(totalMaterialCost)+NUMBER(totalOutsourcedCost)+NUMBER(totalAssemblyCost)+NUMBER(weldingCost))*CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Overhead Percentage (FSL)]','cost'))"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "totalCost"
+     ],
+     "expr": "NUMBER(totalMaterialCost)+NUMBER(totalOutsourcedCost)+NUMBER(totalAssemblyCost)+NUMBER(weldingCost)+NUMBER(overhead)"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "listPrice"
+     ],
+     "expr": "EVALUATE(' return Math.round(input.arg1);', NUMBER(totalCost)/(1-CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Profit (FSL)]','cost'))))"
+    },
+    {
+     "type": "Change Value Price",
+     "fields": [
+      "product"
+     ],
+     "options": [
+      "Fixed & Sand Trap Louvers"
+     ],
+     "expr": "NUMBER(listPrice)"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "productDescription"
+     ],
+     "expr": "CONCAT('W:',NUMBER(widthWi),' H:',NUMBER(heightHi),' L:',NUMBER(frameDepth),' - ',SELECTEDVALUE(material),' ',TEXT(construction),' ',TEXT(modelDescription),' - ',SELECTEDVALUE(productFinish),IIF(CONTAINS(productFinish,'$[Mill]'),'',CONCAT(' ',SELECTEDVALUE(colorCoating))))"
+    },
+    {
+     "type": "Change Bundle Title",
+     "expr": "TEXT(productDescription)"
+    },
+    {
+     "type": "Change Value",
+     "fields": [
+      "notes"
+     ],
+     "expr": "EVALUATE(' var n = Math.round(input.arg3); var s = \"\"; if (n > 1) s = Math.round(input.arg1) + \" X \" + Math.round(input.arg2) + \" - \" + n + \" Sections\"; var u = input.arg4; if (u === undefined) u = \"\"; if (u === null) u = \"\"; u = String(u).trim(); if (u == \"undefined\") u = \"\"; if (s == \"\") return u; if (u == \"\") return s; return s + String.fromCharCode(10) + u; ', NUMBER(widthY), NUMBER(heightX), NUMBER(noOfSections), TEXT(noteInput))"
+    }
+   ],
+   "result": 0
+  },
+  {
+   "key": "msReset",
+   "label": "Single section: no multi-section assembly",
+   "parent": null,
+   "sequence": 6,
+   "when": "(NUMBER(noOfSections) <= 1) && ((NOT(CONTAINS(msVertical,'$[None]'))) || (NOT(CONTAINS(msHorizontal,'$[None]'))))",
+   "actions": [
+    {
+     "type": "Include",
+     "fields": [
+      "msVertical"
+     ],
+     "options": [
+      "None"
+     ]
+    },
+    {
+     "type": "Include",
+     "fields": [
+      "msHorizontal"
+     ],
+     "options": [
+      "None"
+     ]
+    }
+   ],
+   "result": 0
+  },
+  {
+   "key": "msUChannel",
+   "label": "U Channel only for Sand Trap Louvers formed",
+   "parent": null,
+   "sequence": 6,
+   "when": "(NOT(CONTAINS(variant,'$[STL Formed]'))) && (CONTAINS(msVertical,'$[U Channel]'))",
+   "actions": [
+    {
+     "type": "Include",
+     "fields": [
+      "msVertical"
+     ],
+     "options": [
+      "None"
+     ]
+    }
+   ],
+   "result": 0
+  },
+  {
+   "key": "msUChannelH",
+   "label": "U Channel only for Sand Trap Louvers formed (horizontal)",
+   "parent": null,
+   "sequence": 6,
+   "when": "(NOT(CONTAINS(variant,'$[STL Formed]'))) && (CONTAINS(msHorizontal,'$[U Channel]'))",
+   "actions": [
+    {
+     "type": "Include",
+     "fields": [
+      "msHorizontal"
+     ],
+     "options": [
+      "None"
+     ]
+    }
+   ],
+   "result": 0
+  },
+  {
+   "key": "adminOnly",
+   "label": "Hide calculation sections for non-admins",
+   "parent": null,
+   "sequence": 7,
+   "when": "EVALUATE(' var roles = input.arg1.split(\",\"); if(roles.indexOf(\"OneCPQ Admin\") != -1) return false; return true; ',USERINFO('roles'))",
+   "actions": [
+    {
+     "type": "Hide Structure",
+     "fields": [
+      "@structure:Lookups",
+      "@structure:Sections",
+      "@structure:Frame",
+      "@structure:Blades",
+      "@structure:Options",
+      "@structure:Processing Minutes",
+      "@structure:Cost",
+      "@structure:Factors"
+     ]
+    },
+    {
+     "type": "Show List View"
+    },
+    {
+     "type": "Hide Group",
+     "fields": [
+      "@group:Cost"
+     ]
+    }
+   ],
+   "result": 0
+  }
+ ]
+}
