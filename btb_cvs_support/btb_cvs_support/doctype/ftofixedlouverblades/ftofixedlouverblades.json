@@ -1,0 +1,128 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 0,
+ "autoname": "format:FLB-{height_mm}",
+ "creation": "2026-12-19 10:00:00.000000",
+ "description": "Fixed & Sand Trap Louvers (OneCPQ): number of blades per section for the horizontal-blade models, by section height (workbook 'Blade Table' sheet).",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "height_mm",
+  "blades_section",
+  "sfl_2_blades",
+  "el_2_blades",
+  "sfl_4_blades",
+  "el_4_blades",
+  "blades_column_2",
+  "sfl_6_blades",
+  "el_6_blades",
+  "sfl_d_4_blades",
+  "fl_d_4_blades"
+ ],
+ "fields": [
+  {
+   "fieldname": "height_mm",
+   "fieldtype": "Int",
+   "label": "Section Height (mm)",
+   "reqd": 1,
+   "unique": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "description": "Section height the row is for, in 50 mm steps (300-3000). The configurator picks the row from the louver's section height rounded up to 50 mm."
+  },
+  {
+   "fieldname": "blades_section",
+   "fieldtype": "Section Break",
+   "label": "Blades per Section"
+  },
+  {
+   "fieldname": "sfl_2_blades",
+   "fieldtype": "Int",
+   "label": "SFL-2 Blades",
+   "non_negative": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "el_2_blades",
+   "fieldtype": "Int",
+   "label": "EL-2 Blades",
+   "non_negative": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "sfl_4_blades",
+   "fieldtype": "Int",
+   "label": "SFL-4 Blades",
+   "non_negative": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "el_4_blades",
+   "fieldtype": "Int",
+   "label": "EL-4 Blades",
+   "non_negative": 1,
+   "in_list_view": 0
+  },
+  {
+   "fieldname": "blades_column_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "sfl_6_blades",
+   "fieldtype": "Int",
+   "label": "SFL-6 Blades",
+   "non_negative": 1,
+   "in_list_view": 0
+  },
+  {
+   "fieldname": "el_6_blades",
+   "fieldtype": "Int",
+   "label": "EL-6 Blades",
+   "non_negative": 1,
+   "in_list_view": 0
+  },
+  {
+   "fieldname": "sfl_d_4_blades",
+   "fieldtype": "Int",
+   "label": "SFL-D-4 Blades",
+   "non_negative": 1,
+   "in_list_view": 0
+  },
+  {
+   "fieldname": "fl_d_4_blades",
+   "fieldtype": "Int",
+   "label": "FL-D-4 Blades",
+   "non_negative": 1,
+   "in_list_view": 0
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 0,
+ "links": [],
+ "modified": "2026-12-19 10:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Btb Cvs Support",
+ "name": "FTOFixedLouverBlades",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "height_mm",
+ "sort_order": "ASC",
+ "states": [],
+ "title_field": "height_mm"
+}
