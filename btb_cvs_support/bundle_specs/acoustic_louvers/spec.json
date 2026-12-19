@@ -2727,7 +2727,7 @@
    },
    {
     "product_name": "Powder Coated Cost",
-    "boq_identifier": "Powder Coated Cost (AXL)",
+    "boq_identifier": "Powder Coated Cost",
     "item_code": "Powder Coating Cost",
     "category": "Product Finish",
     "custom_cost_type": "Country Specific",
@@ -2742,7 +2742,7 @@
    },
    {
     "product_name": "Painted Cost",
-    "boq_identifier": "Painted Cost (AXL)",
+    "boq_identifier": "Painted Cost",
     "item_code": "Painted Cost",
     "category": "Product Finish",
     "custom_cost_type": "Country Specific",
@@ -2757,7 +2757,7 @@
    },
    {
     "product_name": "PVDF-Kynar Cost",
-    "boq_identifier": "PVDF-Kynar Cost (AXL)",
+    "boq_identifier": "PVDF-Kynar Cost",
     "item_code": "PVDF-Kynar Cost",
     "category": "Product Finish",
     "custom_cost_type": "Country Specific",
@@ -2772,7 +2772,7 @@
    },
    {
     "product_name": "PVDF-Hylar Cost",
-    "boq_identifier": "PVDF-Hylar Cost (AXL)",
+    "boq_identifier": "PVDF-Hylar Cost",
     "item_code": "PVDF-Hylar Cost",
     "category": "Product Finish",
     "custom_cost_type": "Country Specific",
@@ -2787,7 +2787,7 @@
    },
    {
     "product_name": "RAL 1013 - Oyster White Factor",
-    "boq_identifier": "RAL 1013 - Oyster White Factor (AXL)",
+    "boq_identifier": "RAL 1013 - Oyster White Factor",
     "item_code": "RAL 1013 - Oyster White Factor",
     "category": "Color Options",
     "custom_cost_type": "Country Specific",
@@ -2801,7 +2801,7 @@
    },
    {
     "product_name": "RAL 1014 - Ivory Factor",
-    "boq_identifier": "RAL 1014 - Ivory Factor (AXL)",
+    "boq_identifier": "RAL 1014 - Ivory Factor",
     "item_code": "RAL 1014 - Ivory Factor",
     "category": "Color Options",
     "custom_cost_type": "Country Specific",
@@ -2815,7 +2815,7 @@
    },
    {
     "product_name": "RAL 1015 - Light Ivory Factor",
-    "boq_identifier": "RAL 1015 - Light Ivory Factor (AXL)",
+    "boq_identifier": "RAL 1015 - Light Ivory Factor",
     "item_code": "RAL 1015 - Light Ivory Factor",
     "category": "Color Options",
     "custom_cost_type": "Country Specific",
@@ -2829,7 +2829,7 @@
    },
    {
     "product_name": "RAL 1019 - Grey Beige Factor",
-    "boq_identifier": "RAL 1019 - Grey Beige Factor (AXL)",
+    "boq_identifier": "RAL 1019 - Grey Beige Factor",
     "item_code": "RAL 1019 - Grey Beige Factor",
     "category": "Color Options",
     "custom_cost_type": "Country Specific",
@@ -2843,7 +2843,7 @@
    },
    {
     "product_name": "RAL 3003 - Ruby Red Factor",
-    "boq_identifier": "RAL 3003 - Ruby Red Factor (AXL)",
+    "boq_identifier": "RAL 3003 - Ruby Red Factor",
     "item_code": "RAL 3003 - Ruby Red Factor",
     "category": "Color Options",
     "custom_cost_type": "Country Specific",
@@ -2857,7 +2857,7 @@
    },
    {
     "product_name": "RAL 3016 - Coral Red Factor",
-    "boq_identifier": "RAL 3016 - Coral Red Factor (AXL)",
+    "boq_identifier": "RAL 3016 - Coral Red Factor",
     "item_code": "RAL 3016 - Coral Red Factor",
     "category": "Color Options",
     "custom_cost_type": "Country Specific",
@@ -2871,7 +2871,7 @@
    },
    {
     "product_name": "RAL 5010 - Gentian Blue Factor",
-    "boq_identifier": "RAL 5010 - Gentian Blue Factor (AXL)",
+    "boq_identifier": "RAL 5010 - Gentian Blue Factor",
     "item_code": "RAL 5010 - Gentian Blue Factor",
     "category": "Color Options",
     "custom_cost_type": "Country Specific",
@@ -2885,7 +2885,7 @@
    },
    {
     "product_name": "RAL 6005 - Moss Green Factor",
-    "boq_identifier": "RAL 6005 - Moss Green Factor (AXL)",
+    "boq_identifier": "RAL 6005 - Moss Green Factor",
     "item_code": "RAL 6005 - Moss Green Factor",
     "category": "Color Options",
     "custom_cost_type": "Country Specific",
@@ -2899,7 +2899,7 @@
    },
    {
     "product_name": "RAL 6009 - Fir Green Factor",
-    "boq_identifier": "RAL 6009 - Fir Green Factor (AXL)",
+    "boq_identifier": "RAL 6009 - Fir Green Factor",
     "item_code": "RAL 6009 - Fir Green Factor",
     "category": "Color Options",
     "custom_cost_type": "Country Specific",
@@ -2913,7 +2913,7 @@
    },
    {
     "product_name": "RAL 7016 - Anthracite Grey Factor",
-    "boq_identifier": "RAL 7016 - Anthracite Grey Factor (AXL)",
+    "boq_identifier": "RAL 7016 - Anthracite Grey Factor",
     "item_code": "RAL 7016 - Anthracite Grey Factor",
     "category": "Color Options",
     "custom_cost_type": "Country Specific",
@@ -2927,7 +2927,7 @@
    },
    {
     "product_name": "RAL 7024 - Graphite Grey Factor",
-    "boq_identifier": "RAL 7024 - Graphite Grey Factor (AXL)",
+    "boq_identifier": "RAL 7024 - Graphite Grey Factor",
     "item_code": "RAL 7024 - Graphite Grey Factor",
     "category": "Color Options",
     "custom_cost_type": "Country Specific",
@@ -2941,7 +2941,7 @@
    },
    {
     "product_name": "RAL 7035 - Light Grey Factor",
-    "boq_identifier": "RAL 7035 - Light Grey Factor (AXL)",
+    "boq_identifier": "RAL 7035 - Light Grey Factor",
     "item_code": "RAL 7035 - Light Grey Factor",
     "category": "Color Options",
     "custom_cost_type": "Country Specific",
@@ -2955,7 +2955,7 @@
    },
    {
     "product_name": "RAL 7037 - Dusty Grey Factor",
-    "boq_identifier": "RAL 7037 - Dusty Grey Factor (AXL)",
+    "boq_identifier": "RAL 7037 - Dusty Grey Factor",
     "item_code": "RAL 7037 - Dusty Grey Factor",
     "category": "Color Options",
     "custom_cost_type": "Country Specific",
@@ -2969,7 +2969,7 @@
    },
    {
     "product_name": "RAL 7040 - Window Grey Factor",
-    "boq_identifier": "RAL 7040 - Window Grey Factor (AXL)",
+    "boq_identifier": "RAL 7040 - Window Grey Factor",
     "item_code": "RAL 7040 - Window Grey Factor",
     "category": "Color Options",
     "custom_cost_type": "Country Specific",
@@ -2983,7 +2983,7 @@
    },
    {
     "product_name": "RAL 8017 - Chocolate Brown Factor",
-    "boq_identifier": "RAL 8017 - Chocolate Brown Factor (AXL)",
+    "boq_identifier": "RAL 8017 - Chocolate Brown Factor",
     "item_code": "RAL 8017 - Chocolate Brown Factor",
     "category": "Color Options",
     "custom_cost_type": "Country Specific",
@@ -2997,7 +2997,7 @@
    },
    {
     "product_name": "RAL 8019 - Grey Brown Factor",
-    "boq_identifier": "RAL 8019 - Grey Brown Factor (AXL)",
+    "boq_identifier": "RAL 8019 - Grey Brown Factor",
     "item_code": "RAL 8019 - Grey Brown Factor",
     "category": "Color Options",
     "custom_cost_type": "Country Specific",
@@ -3011,7 +3011,7 @@
    },
    {
     "product_name": "RAL 8028 - Terra Brown Factor",
-    "boq_identifier": "RAL 8028 - Terra Brown Factor (AXL)",
+    "boq_identifier": "RAL 8028 - Terra Brown Factor",
     "item_code": "RAL 8028 - Terra Brown Factor",
     "category": "Color Options",
     "custom_cost_type": "Country Specific",
@@ -3025,7 +3025,7 @@
    },
    {
     "product_name": "RAL 9001 - Cream Factor",
-    "boq_identifier": "RAL 9001 - Cream Factor (AXL)",
+    "boq_identifier": "RAL 9001 - Cream Factor",
     "item_code": "RAL 9001 - Cream Factor",
     "category": "Color Options",
     "custom_cost_type": "Country Specific",
@@ -3039,7 +3039,7 @@
    },
    {
     "product_name": "RAL 9003 - Signal White Factor",
-    "boq_identifier": "RAL 9003 - Signal White Factor (AXL)",
+    "boq_identifier": "RAL 9003 - Signal White Factor",
     "item_code": "RAL 9003 - Signal White Factor",
     "category": "Color Options",
     "custom_cost_type": "Country Specific",
@@ -3053,7 +3053,7 @@
    },
    {
     "product_name": "RAL 9005 - Jet Black Factor",
-    "boq_identifier": "RAL 9005 - Jet Black Factor (AXL)",
+    "boq_identifier": "RAL 9005 - Jet Black Factor",
     "item_code": "RAL 9005 - Jet Black Factor",
     "category": "Color Options",
     "custom_cost_type": "Country Specific",
@@ -3067,7 +3067,7 @@
    },
    {
     "product_name": "RAL 9006 - White Aluminium Factor",
-    "boq_identifier": "RAL 9006 - White Aluminium Factor (AXL)",
+    "boq_identifier": "RAL 9006 - White Aluminium Factor",
     "item_code": "RAL 9006 - White Aluminium Factor",
     "category": "Color Options",
     "custom_cost_type": "Country Specific",
@@ -3081,7 +3081,7 @@
    },
    {
     "product_name": "RAL 9007 - Grey Aluminium Factor",
-    "boq_identifier": "RAL 9007 - Grey Aluminium Factor (AXL)",
+    "boq_identifier": "RAL 9007 - Grey Aluminium Factor",
     "item_code": "RAL 9007 - Grey Aluminium Factor",
     "category": "Color Options",
     "custom_cost_type": "Country Specific",
@@ -3095,7 +3095,7 @@
    },
    {
     "product_name": "RAL 9010 - Pure White Factor",
-    "boq_identifier": "RAL 9010 - Pure White Factor (AXL)",
+    "boq_identifier": "RAL 9010 - Pure White Factor",
     "item_code": "RAL 9010 - Pure White Factor",
     "category": "Color Options",
     "custom_cost_type": "Country Specific",
@@ -3109,7 +3109,7 @@
    },
    {
     "product_name": "Special RAL Factor",
-    "boq_identifier": "Special RAL Factor (AXL)",
+    "boq_identifier": "Special RAL Factor",
     "item_code": "Special RAL Factor",
     "category": "Color Options",
     "custom_cost_type": "Country Specific",
@@ -7503,7 +7503,7 @@
      "fields": [
       "colorFactorLookup"
      ],
-     "expr": "CONCAT(SELECTEDVALUE(colorCoating),' Factor (AXL)')"
+     "expr": "CONCAT(SELECTEDVALUE(colorCoating),' Factor')"
     }
    ],
    "result": 0
@@ -8101,7 +8101,7 @@
      "fields": [
       "finishRate"
      ],
-     "expr": "IIF(CONTAINS(productFinish,'$[Powder Coated]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Powder Coated Cost (AXL)]','cost')),IIF(CONTAINS(productFinish,'$[Painted]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Painted Cost (AXL)]','cost')),IIF(CONTAINS(productFinish,'$[PVDF-Kynar]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[PVDF-Kynar Cost (AXL)]','cost')),IIF(CONTAINS(productFinish,'$[PVDF-Hylar]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[PVDF-Hylar Cost (AXL)]','cost')),0))))"
+     "expr": "IIF(CONTAINS(productFinish,'$[Powder Coated]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Powder Coated Cost]','cost')),IIF(CONTAINS(productFinish,'$[Painted]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Painted Cost]','cost')),IIF(CONTAINS(productFinish,'$[PVDF-Kynar]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[PVDF-Kynar Cost]','cost')),IIF(CONTAINS(productFinish,'$[PVDF-Hylar]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[PVDF-Hylar Cost]','cost')),0))))"
     },
     {
      "type": "Change Value",

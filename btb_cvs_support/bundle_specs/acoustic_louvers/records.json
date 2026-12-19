@@ -3192,7 +3192,7 @@
    "doc": {
     "item_code": "Powder Coating Cost",
     "product_name": "Powder Coated Cost",
-    "boq_identifier": "Powder Coated Cost (AXL)",
+    "boq_identifier": "Powder Coated Cost",
     "custom_product_family_description": "Acoustical Louvers",
     "category": "Product Finish",
     "unit": "Sqm",
@@ -3218,7 +3218,7 @@
    "doc": {
     "item_code": "Painted Cost",
     "product_name": "Painted Cost",
-    "boq_identifier": "Painted Cost (AXL)",
+    "boq_identifier": "Painted Cost",
     "custom_product_family_description": "Acoustical Louvers",
     "category": "Product Finish",
     "unit": "Sqm",
@@ -3244,7 +3244,7 @@
    "doc": {
     "item_code": "PVDF-Kynar Cost",
     "product_name": "PVDF-Kynar Cost",
-    "boq_identifier": "PVDF-Kynar Cost (AXL)",
+    "boq_identifier": "PVDF-Kynar Cost",
     "custom_product_family_description": "Acoustical Louvers",
     "category": "Product Finish",
     "unit": "Sqm",
@@ -3270,7 +3270,7 @@
    "doc": {
     "item_code": "PVDF-Hylar Cost",
     "product_name": "PVDF-Hylar Cost",
-    "boq_identifier": "PVDF-Hylar Cost (AXL)",
+    "boq_identifier": "PVDF-Hylar Cost",
     "custom_product_family_description": "Acoustical Louvers",
     "category": "Product Finish",
     "unit": "Sqm",
@@ -3296,7 +3296,7 @@
    "doc": {
     "item_code": "RAL 9010 - Pure White Factor",
     "product_name": "RAL 9010 - Pure White Factor",
-    "boq_identifier": "RAL 9010 - Pure White Factor (AXL)",
+    "boq_identifier": "RAL 9010 - Pure White Factor",
     "custom_product_family_description": "Acoustical Louvers",
     "category": "Color Options",
     "cost": 1.0,
@@ -3321,7 +3321,7 @@
    "doc": {
     "item_code": "RAL 7035 - Light Grey Factor",
     "product_name": "RAL 7035 - Light Grey Factor",
-    "boq_identifier": "RAL 7035 - Light Grey Factor (AXL)",
+    "boq_identifier": "RAL 7035 - Light Grey Factor",
     "custom_product_family_description": "Acoustical Louvers",
     "category": "Color Options",
     "cost": 1.35,
@@ -3346,7 +3346,7 @@
    "doc": {
     "item_code": "RAL 9003 - Signal White Factor",
     "product_name": "RAL 9003 - Signal White Factor",
-    "boq_identifier": "RAL 9003 - Signal White Factor (AXL)",
+    "boq_identifier": "RAL 9003 - Signal White Factor",
     "custom_product_family_description": "Acoustical Louvers",
     "category": "Color Options",
     "cost": 1.05,
@@ -3371,7 +3371,7 @@
    "doc": {
     "item_code": "RAL 9001 - Cream Factor",
     "product_name": "RAL 9001 - Cream Factor",
-    "boq_identifier": "RAL 9001 - Cream Factor (AXL)",
+    "boq_identifier": "RAL 9001 - Cream Factor",
     "custom_product_family_description": "Acoustical Louvers",
     "category": "Color Options",
     "cost": 1.1,
@@ -3396,7 +3396,7 @@
    "doc": {
     "item_code": "RAL 1013 - Oyster White Factor",
     "product_name": "RAL 1013 - Oyster White Factor",
-    "boq_identifier": "RAL 1013 - Oyster White Factor (AXL)",
+    "boq_identifier": "RAL 1013 - Oyster White Factor",
     "custom_product_family_description": "Acoustical Louvers",
     "category": "Color Options",
     "cost": 1.15,
@@ -3421,7 +3421,7 @@
    "doc": {
     "item_code": "RAL 1015 - Light Ivory Factor",
     "product_name": "RAL 1015 - Light Ivory Factor",
-    "boq_identifier": "RAL 1015 - Light Ivory Factor (AXL)",
+    "boq_identifier": "RAL 1015 - Light Ivory Factor",
     "custom_product_family_description": "Acoustical Louvers",
     "category": "Color Options",
     "cost": 1.2,
@@ -3446,7 +3446,7 @@
    "doc": {
     "item_code": "RAL 1019 - Grey Beige Factor",
     "product_name": "RAL 1019 - Grey Beige Factor",
-    "boq_identifier": "RAL 1019 - Grey Beige Factor (AXL)",
+    "boq_identifier": "RAL 1019 - Grey Beige Factor",
     "custom_product_family_description": "Acoustical Louvers",
     "category": "Color Options",
     "cost": 1.25,
@@ -3471,7 +3471,7 @@
    "doc": {
     "item_code": "RAL 1014 - Ivory Factor",
     "product_name": "RAL 1014 - Ivory Factor",
-    "boq_identifier": "RAL 1014 - Ivory Factor (AXL)",
+    "boq_identifier": "RAL 1014 - Ivory Factor",
     "custom_product_family_description": "Acoustical Louvers",
     "category": "Color Options",
     "cost": 1.3,
@@ -3496,7 +3496,7 @@
    "doc": {
     "item_code": "RAL 7040 - Window Grey Factor",
     "product_name": "RAL 7040 - Window Grey Factor",
-    "boq_identifier": "RAL 7040 - Window Grey Factor (AXL)",
+    "boq_identifier": "RAL 7040 - Window Grey Factor",
     "custom_product_family_description": "Acoustical Louvers",
     "category": "Color Options",
     "cost": 1.4,
@@ -3521,7 +3521,7 @@
    "doc": {
     "item_code": "RAL 7037 - Dusty Grey Factor",
     "product_name": "RAL 7037 - Dusty Grey Factor",
-    "boq_identifier": "RAL 7037 - Dusty Grey Factor (AXL)",
+    "boq_identifier": "RAL 7037 - Dusty Grey Factor",
     "custom_product_family_description": "Acoustical Louvers",
     "category": "Color Options",
     "cost": 1.45,
@@ -3546,7 +3546,7 @@
    "doc": {
     "item_code": "RAL 7016 - Anthracite Grey Factor",
     "product_name": "RAL 7016 - Anthracite Grey Factor",
-    "boq_identifier": "RAL 7016 - Anthracite Grey Factor (AXL)",
+    "boq_identifier": "RAL 7016 - Anthracite Grey Factor",
     "custom_product_family_description": "Acoustical Louvers",
     "category": "Color Options",
     "cost": 1.5,
@@ -3571,7 +3571,7 @@
    "doc": {
     "item_code": "RAL 7024 - Graphite Grey Factor",
     "product_name": "RAL 7024 - Graphite Grey Factor",
-    "boq_identifier": "RAL 7024 - Graphite Grey Factor (AXL)",
+    "boq_identifier": "RAL 7024 - Graphite Grey Factor",
     "custom_product_family_description": "Acoustical Louvers",
     "category": "Color Options",
     "cost": 1.55,
@@ -3596,7 +3596,7 @@
    "doc": {
     "item_code": "RAL 9005 - Jet Black Factor",
     "product_name": "RAL 9005 - Jet Black Factor",
-    "boq_identifier": "RAL 9005 - Jet Black Factor (AXL)",
+    "boq_identifier": "RAL 9005 - Jet Black Factor",
     "custom_product_family_description": "Acoustical Louvers",
     "category": "Color Options",
     "cost": 1.6,
@@ -3621,7 +3621,7 @@
    "doc": {
     "item_code": "RAL 8017 - Chocolate Brown Factor",
     "product_name": "RAL 8017 - Chocolate Brown Factor",
-    "boq_identifier": "RAL 8017 - Chocolate Brown Factor (AXL)",
+    "boq_identifier": "RAL 8017 - Chocolate Brown Factor",
     "custom_product_family_description": "Acoustical Louvers",
     "category": "Color Options",
     "cost": 1.65,
@@ -3646,7 +3646,7 @@
    "doc": {
     "item_code": "RAL 8019 - Grey Brown Factor",
     "product_name": "RAL 8019 - Grey Brown Factor",
-    "boq_identifier": "RAL 8019 - Grey Brown Factor (AXL)",
+    "boq_identifier": "RAL 8019 - Grey Brown Factor",
     "custom_product_family_description": "Acoustical Louvers",
     "category": "Color Options",
     "cost": 1.7,
@@ -3671,7 +3671,7 @@
    "doc": {
     "item_code": "RAL 8028 - Terra Brown Factor",
     "product_name": "RAL 8028 - Terra Brown Factor",
-    "boq_identifier": "RAL 8028 - Terra Brown Factor (AXL)",
+    "boq_identifier": "RAL 8028 - Terra Brown Factor",
     "custom_product_family_description": "Acoustical Louvers",
     "category": "Color Options",
     "cost": 1.75,
@@ -3696,7 +3696,7 @@
    "doc": {
     "item_code": "RAL 9006 - White Aluminium Factor",
     "product_name": "RAL 9006 - White Aluminium Factor",
-    "boq_identifier": "RAL 9006 - White Aluminium Factor (AXL)",
+    "boq_identifier": "RAL 9006 - White Aluminium Factor",
     "custom_product_family_description": "Acoustical Louvers",
     "category": "Color Options",
     "cost": 1.8,
@@ -3721,7 +3721,7 @@
    "doc": {
     "item_code": "RAL 9007 - Grey Aluminium Factor",
     "product_name": "RAL 9007 - Grey Aluminium Factor",
-    "boq_identifier": "RAL 9007 - Grey Aluminium Factor (AXL)",
+    "boq_identifier": "RAL 9007 - Grey Aluminium Factor",
     "custom_product_family_description": "Acoustical Louvers",
     "category": "Color Options",
     "cost": 1.85,
@@ -3746,7 +3746,7 @@
    "doc": {
     "item_code": "RAL 6005 - Moss Green Factor",
     "product_name": "RAL 6005 - Moss Green Factor",
-    "boq_identifier": "RAL 6005 - Moss Green Factor (AXL)",
+    "boq_identifier": "RAL 6005 - Moss Green Factor",
     "custom_product_family_description": "Acoustical Louvers",
     "category": "Color Options",
     "cost": 1.9,
@@ -3771,7 +3771,7 @@
    "doc": {
     "item_code": "RAL 6009 - Fir Green Factor",
     "product_name": "RAL 6009 - Fir Green Factor",
-    "boq_identifier": "RAL 6009 - Fir Green Factor (AXL)",
+    "boq_identifier": "RAL 6009 - Fir Green Factor",
     "custom_product_family_description": "Acoustical Louvers",
     "category": "Color Options",
     "cost": 1.95,
@@ -3796,7 +3796,7 @@
    "doc": {
     "item_code": "RAL 5010 - Gentian Blue Factor",
     "product_name": "RAL 5010 - Gentian Blue Factor",
-    "boq_identifier": "RAL 5010 - Gentian Blue Factor (AXL)",
+    "boq_identifier": "RAL 5010 - Gentian Blue Factor",
     "custom_product_family_description": "Acoustical Louvers",
     "category": "Color Options",
     "cost": 2.0,
@@ -3821,7 +3821,7 @@
    "doc": {
     "item_code": "RAL 3003 - Ruby Red Factor",
     "product_name": "RAL 3003 - Ruby Red Factor",
-    "boq_identifier": "RAL 3003 - Ruby Red Factor (AXL)",
+    "boq_identifier": "RAL 3003 - Ruby Red Factor",
     "custom_product_family_description": "Acoustical Louvers",
     "category": "Color Options",
     "cost": 2.05,
@@ -3846,7 +3846,7 @@
    "doc": {
     "item_code": "RAL 3016 - Coral Red Factor",
     "product_name": "RAL 3016 - Coral Red Factor",
-    "boq_identifier": "RAL 3016 - Coral Red Factor (AXL)",
+    "boq_identifier": "RAL 3016 - Coral Red Factor",
     "custom_product_family_description": "Acoustical Louvers",
     "category": "Color Options",
     "cost": 2.1,
@@ -3871,7 +3871,7 @@
    "doc": {
     "item_code": "Special RAL Factor",
     "product_name": "Special RAL Factor",
-    "boq_identifier": "Special RAL Factor (AXL)",
+    "boq_identifier": "Special RAL Factor",
     "custom_product_family_description": "Acoustical Louvers",
     "category": "Color Options",
     "cost": 2.15,
@@ -11682,9 +11682,9 @@
     "type": "Include Value",
     "implementation_constraint": "IMC00032",
     "impact_fields": "colorFactorLookup",
-    "formula": "CONCAT(SELECTEDVALUE(colorCoating),' Factor (AXL)')",
+    "formula": "CONCAT(SELECTEDVALUE(colorCoating),' Factor')",
     "sequence": 8,
-    "constraint": "CONCAT(SELECTEDVALUE(colorCoating),' Factor (AXL)')"
+    "constraint": "CONCAT(SELECTEDVALUE(colorCoating),' Factor')"
    }
   },
   {
@@ -12958,7 +12958,7 @@
     "impact_fields": "finishRate",
     "formula": "IIF(CONTAINS(productFinish,'$[FTI00144]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[FTI00321]','cost')),IIF(CONTAINS(productFinish,'$[FTI00145]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[FTI00322]','cost')),IIF(CONTAINS(productFinish,'$[FTI00146]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[FTI00323]','cost')),IIF(CONTAINS(productFinish,'$[FTI00147]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[FTI00324]','cost')),0))))",
     "sequence": 84,
-    "constraint": "IIF(CONTAINS(productFinish,'$[Powder Coated]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Powder Coated Cost (AXL)]','cost')),IIF(CONTAINS(productFinish,'$[Painted]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Painted Cost (AXL)]','cost')),IIF(CONTAINS(productFinish,'$[PVDF-Kynar]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[PVDF-Kynar Cost (AXL)]','cost')),IIF(CONTAINS(productFinish,'$[PVDF-Hylar]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[PVDF-Hylar Cost (AXL)]','cost')),0))))"
+    "constraint": "IIF(CONTAINS(productFinish,'$[Powder Coated]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Powder Coated Cost]','cost')),IIF(CONTAINS(productFinish,'$[Painted]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Painted Cost]','cost')),IIF(CONTAINS(productFinish,'$[PVDF-Kynar]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[PVDF-Kynar Cost]','cost')),IIF(CONTAINS(productFinish,'$[PVDF-Hylar]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[PVDF-Hylar Cost]','cost')),0))))"
    }
   },
   {

@@ -1,0 +1,93 @@
+{
+ "FTOCountryWiseCost|FTO00087": {
+  "boq_identifier": "Powder Coated Cost (AXL)"
+ },
+ "FTOCountryWiseCost|FTO00088": {
+  "boq_identifier": "Painted Cost (AXL)"
+ },
+ "FTOCountryWiseCost|FTO00089": {
+  "boq_identifier": "PVDF-Kynar Cost (AXL)"
+ },
+ "FTOCountryWiseCost|FTO00090": {
+  "boq_identifier": "PVDF-Hylar Cost (AXL)"
+ },
+ "FTOCountryWiseCost|FTO00091": {
+  "boq_identifier": "RAL 9010 - Pure White Factor (AXL)"
+ },
+ "FTOCountryWiseCost|FTO00092": {
+  "boq_identifier": "RAL 7035 - Light Grey Factor (AXL)"
+ },
+ "FTOCountryWiseCost|FTO00093": {
+  "boq_identifier": "RAL 9003 - Signal White Factor (AXL)"
+ },
+ "FTOCountryWiseCost|FTO00094": {
+  "boq_identifier": "RAL 9001 - Cream Factor (AXL)"
+ },
+ "FTOCountryWiseCost|FTO00095": {
+  "boq_identifier": "RAL 1013 - Oyster White Factor (AXL)"
+ },
+ "FTOCountryWiseCost|FTO00096": {
+  "boq_identifier": "RAL 1015 - Light Ivory Factor (AXL)"
+ },
+ "FTOCountryWiseCost|FTO00097": {
+  "boq_identifier": "RAL 1019 - Grey Beige Factor (AXL)"
+ },
+ "FTOCountryWiseCost|FTO00098": {
+  "boq_identifier": "RAL 1014 - Ivory Factor (AXL)"
+ },
+ "FTOCountryWiseCost|FTO00099": {
+  "boq_identifier": "RAL 7040 - Window Grey Factor (AXL)"
+ },
+ "FTOCountryWiseCost|FTO00100": {
+  "boq_identifier": "RAL 7037 - Dusty Grey Factor (AXL)"
+ },
+ "FTOCountryWiseCost|FTO00101": {
+  "boq_identifier": "RAL 7016 - Anthracite Grey Factor (AXL)"
+ },
+ "FTOCountryWiseCost|FTO00102": {
+  "boq_identifier": "RAL 7024 - Graphite Grey Factor (AXL)"
+ },
+ "FTOCountryWiseCost|FTO00103": {
+  "boq_identifier": "RAL 9005 - Jet Black Factor (AXL)"
+ },
+ "FTOCountryWiseCost|FTO00104": {
+  "boq_identifier": "RAL 8017 - Chocolate Brown Factor (AXL)"
+ },
+ "FTOCountryWiseCost|FTO00105": {
+  "boq_identifier": "RAL 8019 - Grey Brown Factor (AXL)"
+ },
+ "FTOCountryWiseCost|FTO00106": {
+  "boq_identifier": "RAL 8028 - Terra Brown Factor (AXL)"
+ },
+ "FTOCountryWiseCost|FTO00107": {
+  "boq_identifier": "RAL 9006 - White Aluminium Factor (AXL)"
+ },
+ "FTOCountryWiseCost|FTO00108": {
+  "boq_identifier": "RAL 9007 - Grey Aluminium Factor (AXL)"
+ },
+ "FTOCountryWiseCost|FTO00109": {
+  "boq_identifier": "RAL 6005 - Moss Green Factor (AXL)"
+ },
+ "FTOCountryWiseCost|FTO00110": {
+  "boq_identifier": "RAL 6009 - Fir Green Factor (AXL)"
+ },
+ "FTOCountryWiseCost|FTO00111": {
+  "boq_identifier": "RAL 5010 - Gentian Blue Factor (AXL)"
+ },
+ "FTOCountryWiseCost|FTO00112": {
+  "boq_identifier": "RAL 3003 - Ruby Red Factor (AXL)"
+ },
+ "FTOCountryWiseCost|FTO00113": {
+  "boq_identifier": "RAL 3016 - Coral Red Factor (AXL)"
+ },
+ "FTOCountryWiseCost|FTO00114": {
+  "boq_identifier": "Special RAL Factor (AXL)"
+ },
+ "BtbImplementationConstraintAction|tj8h14q83d": {
+  "formula": "CONCAT(SELECTEDVALUE(colorCoating),' Factor (AXL)')",
+  "constraint": "CONCAT(SELECTEDVALUE(colorCoating),' Factor (AXL)')"
+ },
+ "BtbImplementationConstraintAction|tj9d4kliei": {
+  "constraint": "IIF(CONTAINS(productFinish,'$[Powder Coated]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Powder Coated Cost (AXL)]','cost')),IIF(CONTAINS(productFinish,'$[Painted]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Painted Cost (AXL)]','cost')),IIF(CONTAINS(productFinish,'$[PVDF-Kynar]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[PVDF-Kynar Cost (AXL)]','cost')),IIF(CONTAINS(productFinish,'$[PVDF-Hylar]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[PVDF-Hylar Cost (AXL)]','cost')),0))))"
+ }
+}
