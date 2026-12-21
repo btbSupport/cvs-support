@@ -1,0 +1,734 @@
+{
+ "bundle": "BUN12",
+ "from": "records.json before V5 (HEAD b8316d5)",
+ "update": [
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00047",
+   "field": "custom_cost_type",
+   "old": "Country Specific",
+   "new": "Country Specific-Currency"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00048",
+   "field": "custom_cost_type",
+   "old": "Country Specific",
+   "new": "% of UAE"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00049",
+   "field": "custom_cost_type",
+   "old": "Country Specific",
+   "new": "% of UAE"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00050",
+   "field": "custom_cost_type",
+   "old": "Country Specific",
+   "new": "% of UAE"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00051",
+   "field": "custom_cost_type",
+   "old": "Country Specific",
+   "new": "% of UAE"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00052",
+   "field": "custom_cost_type",
+   "old": "Country Specific",
+   "new": "% of UAE"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00053",
+   "field": "custom_cost_type",
+   "old": "Country Specific",
+   "new": "% of UAE"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00054",
+   "field": "custom_cost_type",
+   "old": "Country Specific",
+   "new": "% of UAE"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00055",
+   "field": "custom_cost_type",
+   "old": "Country Specific",
+   "new": "% of UAE"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00056",
+   "field": "custom_cost_type",
+   "old": "Country Specific",
+   "new": "% of UAE"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00057",
+   "field": "custom_cost_type",
+   "old": "Country Specific",
+   "new": "Country Specific-Currency"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00057",
+   "field": "site_costs",
+   "old": {
+    "UAE": 65.0,
+    "Qatar": 65.0,
+    "KSA": 65.0,
+    "Egypt": 65.0
+   },
+   "new": {
+    "UAE": 25.0,
+    "Qatar": 25.0,
+    "KSA": 25.0,
+    "Egypt": 65.0
+   }
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00058",
+   "field": "custom_cost_type",
+   "old": "Country Specific",
+   "new": "% of UAE"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00059",
+   "field": "custom_cost_type",
+   "old": "Country Specific",
+   "new": "% of UAE"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00060",
+   "field": "custom_cost_type",
+   "old": "Country Specific",
+   "new": "% of UAE"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00061",
+   "field": "custom_cost_type",
+   "old": "Country Specific",
+   "new": "% of UAE"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00062",
+   "field": "custom_cost_type",
+   "old": "Country Specific",
+   "new": "% of UAE"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00063",
+   "field": "custom_cost_type",
+   "old": "Country Specific",
+   "new": "% of UAE"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00064",
+   "field": "custom_cost_type",
+   "old": "Country Specific",
+   "new": "% of UAE"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00065",
+   "field": "custom_cost_type",
+   "old": "Country Specific",
+   "new": "% of UAE"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00066",
+   "field": "custom_cost_type",
+   "old": "Country Specific",
+   "new": "% of UAE"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00067",
+   "field": "custom_cost_type",
+   "old": "Country Specific",
+   "new": "% of UAE"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00068",
+   "field": "custom_cost_type",
+   "old": "Country Specific",
+   "new": "% of UAE"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00069",
+   "field": "custom_cost_type",
+   "old": "Country Specific",
+   "new": "% of UAE"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00070",
+   "field": "custom_cost_type",
+   "old": "Country Specific",
+   "new": "% of UAE"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00071",
+   "field": "custom_cost_type",
+   "old": "Country Specific",
+   "new": "% of UAE"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00072",
+   "field": "custom_cost_type",
+   "old": "Country Specific",
+   "new": "% of UAE"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00073",
+   "field": "custom_cost_type",
+   "old": "Country Specific",
+   "new": "% of UAE"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00074",
+   "field": "custom_cost_type",
+   "old": "Country Specific",
+   "new": "% of UAE"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00075",
+   "field": "custom_cost_type",
+   "old": "Country Specific",
+   "new": "% of UAE"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00076",
+   "field": "custom_cost_type",
+   "old": "Country Specific",
+   "new": "% of UAE"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00077",
+   "field": "custom_cost_type",
+   "old": "Country Specific",
+   "new": "% of UAE"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00078",
+   "field": "custom_cost_type",
+   "old": "Country Specific",
+   "new": "% of UAE"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00079",
+   "field": "custom_cost_type",
+   "old": "Country Specific",
+   "new": "% of UAE"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00080",
+   "field": "custom_cost_type",
+   "old": "Country Specific",
+   "new": "% of UAE"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00081",
+   "field": "custom_cost_type",
+   "old": "Country Specific",
+   "new": "% of UAE"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00082",
+   "field": "custom_cost_type",
+   "old": "Country Specific",
+   "new": "% of UAE"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00083",
+   "field": "custom_cost_type",
+   "old": "Country Specific",
+   "new": "% of UAE"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00084",
+   "field": "custom_cost_type",
+   "old": "Country Specific",
+   "new": "% of UAE"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00085",
+   "field": "custom_cost_type",
+   "old": "Country Specific",
+   "new": "% of UAE"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00086",
+   "field": "custom_cost_type",
+   "old": "Country Specific",
+   "new": "% of UAE"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00087",
+   "field": "custom_cost_type",
+   "old": "Country Specific",
+   "new": "Country Specific-Currency"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00087",
+   "field": "site_costs",
+   "old": {
+    "UAE": 75.0,
+    "Qatar": 75.0,
+    "KSA": 75.0,
+    "Egypt": 75.0
+   },
+   "new": {
+    "UAE": 30.0,
+    "Qatar": 30.0,
+    "KSA": 35.0,
+    "Egypt": 525.0
+   }
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00088",
+   "field": "custom_cost_type",
+   "old": "Country Specific",
+   "new": "Country Specific-Currency"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00089",
+   "field": "custom_cost_type",
+   "old": "Country Specific",
+   "new": "Country Specific-Currency"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00090",
+   "field": "custom_cost_type",
+   "old": "Country Specific",
+   "new": "Country Specific-Currency"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00091",
+   "field": "item_code",
+   "old": "RAL 9010 - Pure White Factor",
+   "new": "RAL 9010"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00092",
+   "field": "item_code",
+   "old": "RAL 7035 - Light Grey Factor",
+   "new": "RAL 7035"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00093",
+   "field": "item_code",
+   "old": "RAL 9003 - Signal White Factor",
+   "new": "RAL 9003"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00094",
+   "field": "item_code",
+   "old": "RAL 9001 - Cream Factor",
+   "new": "RAL 9001"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00095",
+   "field": "item_code",
+   "old": "RAL 1013 - Oyster White Factor",
+   "new": "RAL 1013"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00096",
+   "field": "item_code",
+   "old": "RAL 1015 - Light Ivory Factor",
+   "new": "RAL 1015"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00097",
+   "field": "item_code",
+   "old": "RAL 1019 - Grey Beige Factor",
+   "new": "RAL 1019"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00098",
+   "field": "item_code",
+   "old": "RAL 1014 - Ivory Factor",
+   "new": "RAL 1014"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00099",
+   "field": "item_code",
+   "old": "RAL 7040 - Window Grey Factor",
+   "new": "RAL 7040"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00100",
+   "field": "item_code",
+   "old": "RAL 7037 - Dusty Grey Factor",
+   "new": "RAL 7037"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00101",
+   "field": "item_code",
+   "old": "RAL 7016 - Anthracite Grey Factor",
+   "new": "RAL 7016"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00102",
+   "field": "item_code",
+   "old": "RAL 7024 - Graphite Grey Factor",
+   "new": "RAL 7024"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00103",
+   "field": "item_code",
+   "old": "RAL 9005 - Jet Black Factor",
+   "new": "RAL 9005"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00104",
+   "field": "item_code",
+   "old": "RAL 8017 - Chocolate Brown Factor",
+   "new": "RAL 8017"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00105",
+   "field": "item_code",
+   "old": "RAL 8019 - Grey Brown Factor",
+   "new": "RAL 8019"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00106",
+   "field": "item_code",
+   "old": "RAL 8028 - Terra Brown Factor",
+   "new": "RAL 8028"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00107",
+   "field": "item_code",
+   "old": "RAL 9006 - White Aluminium Factor",
+   "new": "RAL 9006"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00108",
+   "field": "item_code",
+   "old": "RAL 9007 - Grey Aluminium Factor",
+   "new": "RAL 9007"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00109",
+   "field": "item_code",
+   "old": "RAL 6005 - Moss Green Factor",
+   "new": "RAL 6005"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00110",
+   "field": "item_code",
+   "old": "RAL 6009 - Fir Green Factor",
+   "new": "RAL 6009"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00111",
+   "field": "item_code",
+   "old": "RAL 5010 - Gentian Blue Factor",
+   "new": "RAL 5010"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00112",
+   "field": "item_code",
+   "old": "RAL 3003 - Ruby Red Factor",
+   "new": "RAL 3003"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00113",
+   "field": "item_code",
+   "old": "RAL 3016 - Coral Red Factor",
+   "new": "RAL 3016"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00114",
+   "field": "item_code",
+   "old": "Special RAL Factor",
+   "new": "Special RAL"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00115",
+   "field": "custom_cost_type",
+   "old": "Country Specific",
+   "new": "Country Specific-Currency"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00116",
+   "field": "custom_cost_type",
+   "old": "Country Specific",
+   "new": "Country Specific-Currency"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00117",
+   "field": "custom_cost_type",
+   "old": "Country Specific",
+   "new": "Country Specific-Currency"
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00118",
+   "field": "site_costs",
+   "old": {
+    "UAE": 15.0,
+    "Qatar": 15.0,
+    "KSA": 15.0,
+    "Egypt": 15.0
+   },
+   "new": {
+    "UAE": 60.0,
+    "Qatar": 60.0,
+    "KSA": 60.0,
+    "Egypt": 60.0
+   }
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00119",
+   "field": "site_costs",
+   "old": {
+    "UAE": 7.0,
+    "Qatar": 7.0,
+    "KSA": 7.0,
+    "Egypt": 7.0
+   },
+   "new": {
+    "UAE": 10.0,
+    "Qatar": 10.0,
+    "KSA": 10.0,
+    "Egypt": 10.0
+   }
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00120",
+   "field": "site_costs",
+   "old": {
+    "UAE": 5.0,
+    "Qatar": 5.0,
+    "KSA": 5.0,
+    "Egypt": 5.0
+   },
+   "new": {
+    "UAE": 30.0,
+    "Qatar": 30.0,
+    "KSA": 30.0,
+    "Egypt": 30.0
+   }
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00122",
+   "field": "site_costs",
+   "old": {
+    "UAE": 20.0,
+    "Qatar": 20.0,
+    "KSA": 20.0,
+    "Egypt": 20.0
+   },
+   "new": {
+    "UAE": 10.0,
+    "Qatar": 10.0,
+    "KSA": 10.0,
+    "Egypt": 10.0
+   }
+  },
+  {
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00019",
+   "field": "site_costs",
+   "old": {
+    "UAE": 15.0,
+    "Qatar": 15.0,
+    "KSA": 15.0,
+    "Egypt": 15.0
+   },
+   "new": {
+    "UAE": 5.0,
+    "Qatar": 5.0,
+    "KSA": 6.0,
+    "Egypt": 75.0
+   }
+  },
+  {
+   "doctype": "BtbImplementationConstraintAction",
+   "name": "tj90biqjm4",
+   "field": "constraint",
+   "old": "IIF(CONTAINS(productFinish,'$[Mill]'),0,2*NUMBER(noOfSections)*(NUMBER(widthY)*NUMBER(heightX)+NUMBER(frameDepth)*(NUMBER(widthY)+NUMBER(heightX)))/1000000+(NUMBER(extendedSilArea)*2))",
+   "new": "IIF(CONTAINS(productFinish,'$[Mill]'),0,2*NUMBER(noOfSections)*(NUMBER(widthY)*NUMBER(heightX)+NUMBER(frameSlitSize)*(NUMBER(widthY)+NUMBER(heightX)))/1000000+(NUMBER(extendedSilArea)*2))"
+  },
+  {
+   "doctype": "BtbImplementationConstraintAction",
+   "name": "tj90biqjm4",
+   "field": "formula",
+   "old": "IIF(CONTAINS(productFinish,'$[FTI00143]'),0,2*NUMBER(noOfSections)*(NUMBER(widthY)*NUMBER(heightX)+NUMBER(frameDepth)*(NUMBER(widthY)+NUMBER(heightX)))/1000000+(NUMBER(extendedSilArea)*2))",
+   "new": "IIF(CONTAINS(productFinish,'$[FTI00143]'),0,2*NUMBER(noOfSections)*(NUMBER(widthY)*NUMBER(heightX)+NUMBER(frameSlitSize)*(NUMBER(widthY)+NUMBER(heightX)))/1000000+(NUMBER(extendedSilArea)*2))"
+  },
+  {
+   "doctype": "BtbImplementationConstraintAction",
+   "name": "tj925b397r",
+   "field": "constraint",
+   "old": "IIF((CONTAINS(productFinish,'$[Mill]')) || (COUNT(colorCoating) == 0),0,NUMBER(coatingArea)*NUMBER(finishRate)*NUMBER(colorFactor))",
+   "new": "IIF((CONTAINS(productFinish,'$[Mill]')) || (COUNT(colorCoating) == 0),0,NUMBER(coatingArea)*NUMBER(finishRate)*NUMBER(colorFactor)*(1+CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Accessories Wastage (AXL)]','cost'))))"
+  },
+  {
+   "doctype": "BtbImplementationConstraintAction",
+   "name": "tj925b397r",
+   "field": "formula",
+   "old": "IIF((CONTAINS(productFinish,'$[FTI00143]')) || (COUNT(colorCoating) == 0),0,NUMBER(coatingArea)*NUMBER(finishRate)*NUMBER(colorFactor))",
+   "new": "IIF((CONTAINS(productFinish,'$[FTI00143]')) || (COUNT(colorCoating) == 0),0,NUMBER(coatingArea)*NUMBER(finishRate)*NUMBER(colorFactor)*(1+CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[FTI00362]','cost'))))"
+  },
+  {
+   "doctype": "BtbImplementationConstraintAction",
+   "name": "tj9st48jbu",
+   "field": "constraint",
+   "old": "NUMBER(packingArea)*IIF(CONTAINS(packing,'$[Wrapping + Cratting]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Wrapping + Cratting Cost]','cost')),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Standard Stretch Film Wrapping Cost]','cost')))",
+   "new": "IIF(CONTAINS(packing,'$[Wrapping + Cratting]'),EVALUATE(' return Math.max(input.arg1,input.arg2);',NUMBER(packingArea)*CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Wrapping + Cratting Cost]','cost')),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Min Cratting Cost]','cost'))),NUMBER(packingArea)*CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Standard Stretch Film Wrapping Cost]','cost')))"
+  },
+  {
+   "doctype": "BtbImplementationConstraintAction",
+   "name": "tj9st48jbu",
+   "field": "formula",
+   "old": "NUMBER(packingArea)*IIF(CONTAINS(packing,'$[FTI00174]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[FTI00291]','cost')),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[FTI00250]','cost')))",
+   "new": "IIF(CONTAINS(packing,'$[FTI00174]'),EVALUATE(' return Math.max(input.arg1,input.arg2);',NUMBER(packingArea)*CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[FTI00291]','cost')),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[FTI00660]','cost'))),NUMBER(packingArea)*CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[FTI00250]','cost')))"
+  }
+ ],
+ "insert": [
+  {
+   "op": "insert",
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00146",
+   "doc": {
+    "item_code": "Min Cratting Cost",
+    "product_name": "Min Cratting Cost",
+    "boq_identifier": "Min Cratting Cost",
+    "custom_product_family_description": "Acoustical Louvers",
+    "category": "Packing",
+    "unit": "Currency",
+    "cost": 100.0,
+    "custom_cost_type": "Country Specific-Currency",
+    "bundles": [
+     {
+      "bundle": "BUN12"
+     }
+    ]
+   },
+   "site_costs": {
+    "UAE": 100.0,
+    "Qatar": 100.0,
+    "KSA": 100.0,
+    "Egypt": 100.0
+   }
+  },
+  {
+   "op": "insert",
+   "doctype": "BtbFeatureTypeItem",
+   "name": "FTI00660",
+   "doc": {
+    "feature_type": "FTY00035",
+    "object_type": "FTOCountryWiseCost",
+    "object": "FTO00146",
+    "price_editable": 0,
+    "override_notes": 0,
+    "sequence": 130
+   }
+  },
+  {
+   "op": "insert",
+   "doctype": "BOQ Rule",
+   "name": "BOQ-AXL-00021",
+   "doc": {
+    "product_family": "AXL",
+    "active": 1,
+    "sequence": 210,
+    "condition_logic": "and",
+    "conditions": [
+     {
+      "field": "productFinish",
+      "operator": "neq",
+      "value": "Mill"
+     }
+    ],
+    "dimensions": [
+     {
+      "field": "productFinish",
+      "value_format": "As is",
+      "value_order": "Powder Coated,Painted,PVDF-Kynar,PVDF-Hylar"
+     }
+    ],
+    "source_type": "Templated",
+    "aggregate": "{\"logic\": \"SUM\", \"aggregate\": [{\"logic\": \"MUL\", \"fields\": [\"coatingArea\", \"cartQty\"]}]}",
+    "identifier_template": "{productFinish}",
+    "uom": "Sqm"
+   }
+  }
+ ]
+}

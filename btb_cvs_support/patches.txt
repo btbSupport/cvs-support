@@ -59,3 +59,4 @@ btb_cvs_support.patches.acoustic_louvers_display_name
 btb_cvs_support.patches.acoustic_louvers_powder_coated
 btb_cvs_support.patches.shared_finish_color_rows
 btb_cvs_support.patches.add_fixed_sand_trap_louvers
+btb_cvs_support.patches.acoustic_louvers_v5

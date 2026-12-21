@@ -1,7 +1,7 @@
 {
  "bundle": "BUN12",
  "label": "Acoustical Louvers",
- "built_on": "cvsuae.localhost; V4 workbook changes applied 2026-12-14 (apply_v4.py)",
+ "built_on": "cvsuae.localhost; V4 workbook changes applied 2026-12-14 (apply_v4.py); V5 workbook changes applied 2026-12-21 (apply_v5.py)",
  "records": [
   {
    "op": "ensure",
@@ -2157,7 +2157,7 @@
     "category": "Coil",
     "unit": "Kg",
     "cost": 30.0,
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "Country Specific-Currency",
     "bundles": [
      {
       "bundle": "BUN12"
@@ -2183,7 +2183,7 @@
     "category": "Perforated Sheet",
     "unit": "Sqm",
     "cost": 32.0,
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "bundles": [
      {
       "bundle": "BUN12"
@@ -2209,7 +2209,7 @@
     "category": "Perforated Sheet",
     "unit": "Sqm",
     "cost": 95.0,
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "bundles": [
      {
       "bundle": "BUN12"
@@ -2235,7 +2235,7 @@
     "category": "Perforated Sheet",
     "unit": "Sqm",
     "cost": 117.0,
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "bundles": [
      {
       "bundle": "BUN12"
@@ -2261,7 +2261,7 @@
     "category": "Perforated Sheet",
     "unit": "Sqm",
     "cost": 111.0,
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "bundles": [
      {
       "bundle": "BUN12"
@@ -2287,7 +2287,7 @@
     "category": "Perforated Sheet",
     "unit": "Sqm",
     "cost": 115.0,
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "bundles": [
      {
       "bundle": "BUN12"
@@ -2313,7 +2313,7 @@
     "category": "Perforated Sheet",
     "unit": "Sqm",
     "cost": 117.0,
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "bundles": [
      {
       "bundle": "BUN12"
@@ -2339,7 +2339,7 @@
     "category": "Perforated Sheet",
     "unit": "Sqm",
     "cost": 121.0,
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "bundles": [
      {
       "bundle": "BUN12"
@@ -2365,7 +2365,7 @@
     "category": "Perforated Sheet",
     "unit": "Sqm",
     "cost": 125.0,
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "bundles": [
      {
       "bundle": "BUN12"
@@ -2391,7 +2391,7 @@
     "category": "Perforated Sheet",
     "unit": "Sqm",
     "cost": 127.0,
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "bundles": [
      {
       "bundle": "BUN12"
@@ -2416,8 +2416,8 @@
     "custom_product_family_description": "Acoustical Louvers",
     "category": "Packing",
     "unit": "Sqm",
-    "cost": 65.0,
-    "custom_cost_type": "Country Specific",
+    "cost": 25.0,
+    "custom_cost_type": "Country Specific-Currency",
     "bundles": [
      {
       "bundle": "BUN12"
@@ -2425,10 +2425,36 @@
     ]
    },
    "site_costs": {
-    "UAE": 65.0,
-    "Qatar": 65.0,
-    "KSA": 65.0,
+    "UAE": 25.0,
+    "Qatar": 25.0,
+    "KSA": 25.0,
     "Egypt": 65.0
+   }
+  },
+  {
+   "op": "insert",
+   "doctype": "FTOCountryWiseCost",
+   "name": "FTO00146",
+   "doc": {
+    "item_code": "Min Cratting Cost",
+    "product_name": "Min Cratting Cost",
+    "boq_identifier": "Min Cratting Cost",
+    "custom_product_family_description": "Acoustical Louvers",
+    "category": "Packing",
+    "unit": "Currency",
+    "cost": 100.0,
+    "custom_cost_type": "Country Specific-Currency",
+    "bundles": [
+     {
+      "bundle": "BUN12"
+     }
+    ]
+   },
+   "site_costs": {
+    "UAE": 100.0,
+    "Qatar": 100.0,
+    "KSA": 100.0,
+    "Egypt": 100.0
    }
   },
   {
@@ -2443,7 +2469,7 @@
     "category": "Bird Mesh",
     "unit": "Sqm",
     "cost": 1.99,
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "bundles": [
      {
       "bundle": "BUN12"
@@ -2469,7 +2495,7 @@
     "category": "Bird Mesh",
     "unit": "Sqm",
     "cost": 1.99,
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "bundles": [
      {
       "bundle": "BUN12"
@@ -2495,7 +2521,7 @@
     "category": "Bird Mesh",
     "unit": "Sqm",
     "cost": 1.99,
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "bundles": [
      {
       "bundle": "BUN12"
@@ -2521,7 +2547,7 @@
     "category": "Bird Mesh",
     "unit": "Sqm",
     "cost": 1.99,
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "bundles": [
      {
       "bundle": "BUN12"
@@ -2547,7 +2573,7 @@
     "category": "Bird Mesh",
     "unit": "Sqm",
     "cost": 1.99,
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "bundles": [
      {
       "bundle": "BUN12"
@@ -2573,7 +2599,7 @@
     "category": "Bird Mesh",
     "unit": "Sqm",
     "cost": 1.99,
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "bundles": [
      {
       "bundle": "BUN12"
@@ -2599,7 +2625,7 @@
     "category": "Bird Mesh",
     "unit": "Sqm",
     "cost": 1.99,
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "bundles": [
      {
       "bundle": "BUN12"
@@ -2625,7 +2651,7 @@
     "category": "Bird Mesh",
     "unit": "Sqm",
     "cost": 1.99,
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "bundles": [
      {
       "bundle": "BUN12"
@@ -2651,7 +2677,7 @@
     "category": "Bird Mesh",
     "unit": "Sqm",
     "cost": 1.99,
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "bundles": [
      {
       "bundle": "BUN12"
@@ -2677,7 +2703,7 @@
     "category": "Bird Mesh",
     "unit": "Sqm",
     "cost": 1.99,
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "bundles": [
      {
       "bundle": "BUN12"
@@ -2703,7 +2729,7 @@
     "category": "Bird Mesh",
     "unit": "Sqm",
     "cost": 1.99,
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "bundles": [
      {
       "bundle": "BUN12"
@@ -2729,7 +2755,7 @@
     "category": "Bird Mesh",
     "unit": "Sqm",
     "cost": 1.99,
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "bundles": [
      {
       "bundle": "BUN12"
@@ -2755,7 +2781,7 @@
     "category": "Bird Mesh",
     "unit": "Sqm",
     "cost": 1.99,
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "bundles": [
      {
       "bundle": "BUN12"
@@ -2781,7 +2807,7 @@
     "category": "Bird Mesh",
     "unit": "Sqm",
     "cost": 1.99,
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "bundles": [
      {
       "bundle": "BUN12"
@@ -2807,7 +2833,7 @@
     "category": "Bird Mesh",
     "unit": "Sqm",
     "cost": 1.99,
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "bundles": [
      {
       "bundle": "BUN12"
@@ -2833,7 +2859,7 @@
     "category": "Bird Mesh",
     "unit": "Sqm",
     "cost": 1.99,
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "bundles": [
      {
       "bundle": "BUN12"
@@ -2859,7 +2885,7 @@
     "category": "Bird Mesh",
     "unit": "Sqm",
     "cost": 1.99,
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "bundles": [
      {
       "bundle": "BUN12"
@@ -2885,7 +2911,7 @@
     "category": "Bird Mesh",
     "unit": "Sqm",
     "cost": 1.99,
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "bundles": [
      {
       "bundle": "BUN12"
@@ -2911,7 +2937,7 @@
     "category": "Bird Mesh",
     "unit": "Sqm",
     "cost": 1.99,
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "bundles": [
      {
       "bundle": "BUN12"
@@ -2937,7 +2963,7 @@
     "category": "Bird Mesh",
     "unit": "Sqm",
     "cost": 1.99,
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "bundles": [
      {
       "bundle": "BUN12"
@@ -2963,7 +2989,7 @@
     "category": "Bird Mesh",
     "unit": "Sqm",
     "cost": 1.99,
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "bundles": [
      {
       "bundle": "BUN12"
@@ -2989,7 +3015,7 @@
     "category": "Bird Mesh",
     "unit": "Sqm",
     "cost": 1.99,
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "bundles": [
      {
       "bundle": "BUN12"
@@ -3015,7 +3041,7 @@
     "category": "Bird Mesh",
     "unit": "Sqm",
     "cost": 1.99,
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "bundles": [
      {
       "bundle": "BUN12"
@@ -3041,7 +3067,7 @@
     "category": "Bird Mesh",
     "unit": "Sqm",
     "cost": 1.99,
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "bundles": [
      {
       "bundle": "BUN12"
@@ -3067,7 +3093,7 @@
     "category": "Aluminium Media Filter",
     "unit": "Ea",
     "cost": 95.0,
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "bundles": [
      {
       "bundle": "BUN12"
@@ -3093,7 +3119,7 @@
     "category": "Aluminium Media Filter",
     "unit": "Ea",
     "cost": 105.0,
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "bundles": [
      {
       "bundle": "BUN12"
@@ -3119,7 +3145,7 @@
     "category": "Angle",
     "unit": "m",
     "cost": 14.0,
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "bundles": [
      {
       "bundle": "BUN12"
@@ -3145,7 +3171,7 @@
     "category": "Angle",
     "unit": "m",
     "cost": 22.0,
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "bundles": [
      {
       "bundle": "BUN12"
@@ -3171,7 +3197,7 @@
     "category": "Angle",
     "unit": "m",
     "cost": 32.0,
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "bundles": [
      {
       "bundle": "BUN12"
@@ -3196,8 +3222,8 @@
     "custom_product_family_description": "Acoustical Louvers",
     "category": "Product Finish",
     "unit": "Sqm",
-    "cost": 75.0,
-    "custom_cost_type": "Country Specific",
+    "cost": 30.0,
+    "custom_cost_type": "Country Specific-Currency",
     "bundles": [
      {
       "bundle": "BUN12"
@@ -3205,10 +3231,10 @@
     ]
    },
    "site_costs": {
-    "UAE": 75.0,
-    "Qatar": 75.0,
-    "KSA": 75.0,
-    "Egypt": 75.0
+    "UAE": 30.0,
+    "Qatar": 30.0,
+    "KSA": 35.0,
+    "Egypt": 525.0
    }
   },
   {
@@ -3223,7 +3249,7 @@
     "category": "Product Finish",
     "unit": "Sqm",
     "cost": 25.0,
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "Country Specific-Currency",
     "bundles": [
      {
       "bundle": "BUN12"
@@ -3249,7 +3275,7 @@
     "category": "Product Finish",
     "unit": "Sqm",
     "cost": 80.0,
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "Country Specific-Currency",
     "bundles": [
      {
       "bundle": "BUN12"
@@ -3275,7 +3301,7 @@
     "category": "Product Finish",
     "unit": "Sqm",
     "cost": 80.0,
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "Country Specific-Currency",
     "bundles": [
      {
       "bundle": "BUN12"
@@ -3294,7 +3320,7 @@
    "doctype": "FTOCountryWiseCost",
    "name": "FTO00091",
    "doc": {
-    "item_code": "RAL 9010 - Pure White Factor",
+    "item_code": "RAL 9010",
     "product_name": "RAL 9010 - Pure White Factor",
     "boq_identifier": "RAL 9010 - Pure White Factor",
     "custom_product_family_description": "Acoustical Louvers",
@@ -3319,7 +3345,7 @@
    "doctype": "FTOCountryWiseCost",
    "name": "FTO00092",
    "doc": {
-    "item_code": "RAL 7035 - Light Grey Factor",
+    "item_code": "RAL 7035",
     "product_name": "RAL 7035 - Light Grey Factor",
     "boq_identifier": "RAL 7035 - Light Grey Factor",
     "custom_product_family_description": "Acoustical Louvers",
@@ -3344,7 +3370,7 @@
    "doctype": "FTOCountryWiseCost",
    "name": "FTO00093",
    "doc": {
-    "item_code": "RAL 9003 - Signal White Factor",
+    "item_code": "RAL 9003",
     "product_name": "RAL 9003 - Signal White Factor",
     "boq_identifier": "RAL 9003 - Signal White Factor",
     "custom_product_family_description": "Acoustical Louvers",
@@ -3369,7 +3395,7 @@
    "doctype": "FTOCountryWiseCost",
    "name": "FTO00094",
    "doc": {
-    "item_code": "RAL 9001 - Cream Factor",
+    "item_code": "RAL 9001",
     "product_name": "RAL 9001 - Cream Factor",
     "boq_identifier": "RAL 9001 - Cream Factor",
     "custom_product_family_description": "Acoustical Louvers",
@@ -3394,7 +3420,7 @@
    "doctype": "FTOCountryWiseCost",
    "name": "FTO00095",
    "doc": {
-    "item_code": "RAL 1013 - Oyster White Factor",
+    "item_code": "RAL 1013",
     "product_name": "RAL 1013 - Oyster White Factor",
     "boq_identifier": "RAL 1013 - Oyster White Factor",
     "custom_product_family_description": "Acoustical Louvers",
@@ -3419,7 +3445,7 @@
    "doctype": "FTOCountryWiseCost",
    "name": "FTO00096",
    "doc": {
-    "item_code": "RAL 1015 - Light Ivory Factor",
+    "item_code": "RAL 1015",
     "product_name": "RAL 1015 - Light Ivory Factor",
     "boq_identifier": "RAL 1015 - Light Ivory Factor",
     "custom_product_family_description": "Acoustical Louvers",
@@ -3444,7 +3470,7 @@
    "doctype": "FTOCountryWiseCost",
    "name": "FTO00097",
    "doc": {
-    "item_code": "RAL 1019 - Grey Beige Factor",
+    "item_code": "RAL 1019",
     "product_name": "RAL 1019 - Grey Beige Factor",
     "boq_identifier": "RAL 1019 - Grey Beige Factor",
     "custom_product_family_description": "Acoustical Louvers",
@@ -3469,7 +3495,7 @@
    "doctype": "FTOCountryWiseCost",
    "name": "FTO00098",
    "doc": {
-    "item_code": "RAL 1014 - Ivory Factor",
+    "item_code": "RAL 1014",
     "product_name": "RAL 1014 - Ivory Factor",
     "boq_identifier": "RAL 1014 - Ivory Factor",
     "custom_product_family_description": "Acoustical Louvers",
@@ -3494,7 +3520,7 @@
    "doctype": "FTOCountryWiseCost",
    "name": "FTO00099",
    "doc": {
-    "item_code": "RAL 7040 - Window Grey Factor",
+    "item_code": "RAL 7040",
     "product_name": "RAL 7040 - Window Grey Factor",
     "boq_identifier": "RAL 7040 - Window Grey Factor",
     "custom_product_family_description": "Acoustical Louvers",
@@ -3519,7 +3545,7 @@
    "doctype": "FTOCountryWiseCost",
    "name": "FTO00100",
    "doc": {
-    "item_code": "RAL 7037 - Dusty Grey Factor",
+    "item_code": "RAL 7037",
     "product_name": "RAL 7037 - Dusty Grey Factor",
     "boq_identifier": "RAL 7037 - Dusty Grey Factor",
     "custom_product_family_description": "Acoustical Louvers",
@@ -3544,7 +3570,7 @@
    "doctype": "FTOCountryWiseCost",
    "name": "FTO00101",
    "doc": {
-    "item_code": "RAL 7016 - Anthracite Grey Factor",
+    "item_code": "RAL 7016",
     "product_name": "RAL 7016 - Anthracite Grey Factor",
     "boq_identifier": "RAL 7016 - Anthracite Grey Factor",
     "custom_product_family_description": "Acoustical Louvers",
@@ -3569,7 +3595,7 @@
    "doctype": "FTOCountryWiseCost",
    "name": "FTO00102",
    "doc": {
-    "item_code": "RAL 7024 - Graphite Grey Factor",
+    "item_code": "RAL 7024",
     "product_name": "RAL 7024 - Graphite Grey Factor",
     "boq_identifier": "RAL 7024 - Graphite Grey Factor",
     "custom_product_family_description": "Acoustical Louvers",
@@ -3594,7 +3620,7 @@
    "doctype": "FTOCountryWiseCost",
    "name": "FTO00103",
    "doc": {
-    "item_code": "RAL 9005 - Jet Black Factor",
+    "item_code": "RAL 9005",
     "product_name": "RAL 9005 - Jet Black Factor",
     "boq_identifier": "RAL 9005 - Jet Black Factor",
     "custom_product_family_description": "Acoustical Louvers",
@@ -3619,7 +3645,7 @@
    "doctype": "FTOCountryWiseCost",
    "name": "FTO00104",
    "doc": {
-    "item_code": "RAL 8017 - Chocolate Brown Factor",
+    "item_code": "RAL 8017",
     "product_name": "RAL 8017 - Chocolate Brown Factor",
     "boq_identifier": "RAL 8017 - Chocolate Brown Factor",
     "custom_product_family_description": "Acoustical Louvers",
@@ -3644,7 +3670,7 @@
    "doctype": "FTOCountryWiseCost",
    "name": "FTO00105",
    "doc": {
-    "item_code": "RAL 8019 - Grey Brown Factor",
+    "item_code": "RAL 8019",
     "product_name": "RAL 8019 - Grey Brown Factor",
     "boq_identifier": "RAL 8019 - Grey Brown Factor",
     "custom_product_family_description": "Acoustical Louvers",
@@ -3669,7 +3695,7 @@
    "doctype": "FTOCountryWiseCost",
    "name": "FTO00106",
    "doc": {
-    "item_code": "RAL 8028 - Terra Brown Factor",
+    "item_code": "RAL 8028",
     "product_name": "RAL 8028 - Terra Brown Factor",
     "boq_identifier": "RAL 8028 - Terra Brown Factor",
     "custom_product_family_description": "Acoustical Louvers",
@@ -3694,7 +3720,7 @@
    "doctype": "FTOCountryWiseCost",
    "name": "FTO00107",
    "doc": {
-    "item_code": "RAL 9006 - White Aluminium Factor",
+    "item_code": "RAL 9006",
     "product_name": "RAL 9006 - White Aluminium Factor",
     "boq_identifier": "RAL 9006 - White Aluminium Factor",
     "custom_product_family_description": "Acoustical Louvers",
@@ -3719,7 +3745,7 @@
    "doctype": "FTOCountryWiseCost",
    "name": "FTO00108",
    "doc": {
-    "item_code": "RAL 9007 - Grey Aluminium Factor",
+    "item_code": "RAL 9007",
     "product_name": "RAL 9007 - Grey Aluminium Factor",
     "boq_identifier": "RAL 9007 - Grey Aluminium Factor",
     "custom_product_family_description": "Acoustical Louvers",
@@ -3744,7 +3770,7 @@
    "doctype": "FTOCountryWiseCost",
    "name": "FTO00109",
    "doc": {
-    "item_code": "RAL 6005 - Moss Green Factor",
+    "item_code": "RAL 6005",
     "product_name": "RAL 6005 - Moss Green Factor",
     "boq_identifier": "RAL 6005 - Moss Green Factor",
     "custom_product_family_description": "Acoustical Louvers",
@@ -3769,7 +3795,7 @@
    "doctype": "FTOCountryWiseCost",
    "name": "FTO00110",
    "doc": {
-    "item_code": "RAL 6009 - Fir Green Factor",
+    "item_code": "RAL 6009",
     "product_name": "RAL 6009 - Fir Green Factor",
     "boq_identifier": "RAL 6009 - Fir Green Factor",
     "custom_product_family_description": "Acoustical Louvers",
@@ -3794,7 +3820,7 @@
    "doctype": "FTOCountryWiseCost",
    "name": "FTO00111",
    "doc": {
-    "item_code": "RAL 5010 - Gentian Blue Factor",
+    "item_code": "RAL 5010",
     "product_name": "RAL 5010 - Gentian Blue Factor",
     "boq_identifier": "RAL 5010 - Gentian Blue Factor",
     "custom_product_family_description": "Acoustical Louvers",
@@ -3819,7 +3845,7 @@
    "doctype": "FTOCountryWiseCost",
    "name": "FTO00112",
    "doc": {
-    "item_code": "RAL 3003 - Ruby Red Factor",
+    "item_code": "RAL 3003",
     "product_name": "RAL 3003 - Ruby Red Factor",
     "boq_identifier": "RAL 3003 - Ruby Red Factor",
     "custom_product_family_description": "Acoustical Louvers",
@@ -3844,7 +3870,7 @@
    "doctype": "FTOCountryWiseCost",
    "name": "FTO00113",
    "doc": {
-    "item_code": "RAL 3016 - Coral Red Factor",
+    "item_code": "RAL 3016",
     "product_name": "RAL 3016 - Coral Red Factor",
     "boq_identifier": "RAL 3016 - Coral Red Factor",
     "custom_product_family_description": "Acoustical Louvers",
@@ -3869,7 +3895,7 @@
    "doctype": "FTOCountryWiseCost",
    "name": "FTO00114",
    "doc": {
-    "item_code": "Special RAL Factor",
+    "item_code": "Special RAL",
     "product_name": "Special RAL Factor",
     "boq_identifier": "Special RAL Factor",
     "custom_product_family_description": "Acoustical Louvers",
@@ -3901,7 +3927,7 @@
     "category": "Welding",
     "unit": "m",
     "cost": 96.0,
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "Country Specific-Currency",
     "bundles": [
      {
       "bundle": "BUN12"
@@ -3927,7 +3953,7 @@
     "category": "Welding",
     "unit": "m",
     "cost": 24.0,
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "Country Specific-Currency",
     "bundles": [
      {
       "bundle": "BUN12"
@@ -3953,7 +3979,7 @@
     "category": "Welding",
     "unit": "m",
     "cost": 84.0,
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "Country Specific-Currency",
     "bundles": [
      {
       "bundle": "BUN12"
@@ -3978,7 +4004,7 @@
     "custom_product_family_description": "Acoustical Louvers",
     "category": "Labour & Assembly",
     "unit": "Minutes",
-    "cost": 15.0,
+    "cost": 60.0,
     "custom_cost_type": "Country Specific",
     "bundles": [
      {
@@ -3987,10 +4013,10 @@
     ]
    },
    "site_costs": {
-    "UAE": 15.0,
-    "Qatar": 15.0,
-    "KSA": 15.0,
-    "Egypt": 15.0
+    "UAE": 60.0,
+    "Qatar": 60.0,
+    "KSA": 60.0,
+    "Egypt": 60.0
    }
   },
   {
@@ -4004,7 +4030,7 @@
     "custom_product_family_description": "Acoustical Louvers",
     "category": "Labour & Assembly",
     "unit": "Minutes",
-    "cost": 7.0,
+    "cost": 10.0,
     "custom_cost_type": "Country Specific",
     "bundles": [
      {
@@ -4013,10 +4039,10 @@
     ]
    },
    "site_costs": {
-    "UAE": 7.0,
-    "Qatar": 7.0,
-    "KSA": 7.0,
-    "Egypt": 7.0
+    "UAE": 10.0,
+    "Qatar": 10.0,
+    "KSA": 10.0,
+    "Egypt": 10.0
    }
   },
   {
@@ -4030,7 +4056,7 @@
     "custom_product_family_description": "Acoustical Louvers",
     "category": "Labour & Assembly",
     "unit": "Minutes",
-    "cost": 5.0,
+    "cost": 30.0,
     "custom_cost_type": "Country Specific",
     "bundles": [
      {
@@ -4039,10 +4065,10 @@
     ]
    },
    "site_costs": {
-    "UAE": 5.0,
-    "Qatar": 5.0,
-    "KSA": 5.0,
-    "Egypt": 5.0
+    "UAE": 30.0,
+    "Qatar": 30.0,
+    "KSA": 30.0,
+    "Egypt": 30.0
    }
   },
   {
@@ -4082,7 +4108,7 @@
     "custom_product_family_description": "Acoustical Louvers",
     "category": "Labour & Assembly",
     "unit": "Minutes",
-    "cost": 20.0,
+    "cost": 10.0,
     "custom_cost_type": "Country Specific",
     "bundles": [
      {
@@ -4091,10 +4117,10 @@
     ]
    },
    "site_costs": {
-    "UAE": 20.0,
-    "Qatar": 20.0,
-    "KSA": 20.0,
-    "Egypt": 20.0
+    "UAE": 10.0,
+    "Qatar": 10.0,
+    "KSA": 10.0,
+    "Egypt": 10.0
    }
   },
   {
@@ -7801,6 +7827,19 @@
     "price_editable": 0,
     "override_notes": 0,
     "sequence": 129
+   }
+  },
+  {
+   "op": "insert",
+   "doctype": "BtbFeatureTypeItem",
+   "name": "FTI00660",
+   "doc": {
+    "feature_type": "FTY00035",
+    "object_type": "FTOCountryWiseCost",
+    "object": "FTO00146",
+    "price_editable": 0,
+    "override_notes": 0,
+    "sequence": 130
    }
   },
   {
@@ -12941,9 +12980,9 @@
     "type": "Change Value",
     "implementation_constraint": "IMC00033",
     "impact_fields": "coatingArea",
-    "formula": "IIF(CONTAINS(productFinish,'$[FTI00143]'),0,2*NUMBER(noOfSections)*(NUMBER(widthY)*NUMBER(heightX)+NUMBER(frameDepth)*(NUMBER(widthY)+NUMBER(heightX)))/1000000+(NUMBER(extendedSilArea)*2))",
+    "formula": "IIF(CONTAINS(productFinish,'$[FTI00143]'),0,2*NUMBER(noOfSections)*(NUMBER(widthY)*NUMBER(heightX)+NUMBER(frameSlitSize)*(NUMBER(widthY)+NUMBER(heightX)))/1000000+(NUMBER(extendedSilArea)*2))",
     "sequence": 83,
-    "constraint": "IIF(CONTAINS(productFinish,'$[Mill]'),0,2*NUMBER(noOfSections)*(NUMBER(widthY)*NUMBER(heightX)+NUMBER(frameDepth)*(NUMBER(widthY)+NUMBER(heightX)))/1000000+(NUMBER(extendedSilArea)*2))"
+    "constraint": "IIF(CONTAINS(productFinish,'$[Mill]'),0,2*NUMBER(noOfSections)*(NUMBER(widthY)*NUMBER(heightX)+NUMBER(frameSlitSize)*(NUMBER(widthY)+NUMBER(heightX)))/1000000+(NUMBER(extendedSilArea)*2))"
    }
   },
   {
@@ -12986,9 +13025,9 @@
     "type": "Change Value",
     "implementation_constraint": "IMC00033",
     "impact_fields": "coatingCost",
-    "formula": "IIF((CONTAINS(productFinish,'$[FTI00143]')) || (COUNT(colorCoating) == 0),0,NUMBER(coatingArea)*NUMBER(finishRate)*NUMBER(colorFactor))",
+    "formula": "IIF((CONTAINS(productFinish,'$[FTI00143]')) || (COUNT(colorCoating) == 0),0,NUMBER(coatingArea)*NUMBER(finishRate)*NUMBER(colorFactor)*(1+CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[FTI00362]','cost'))))",
     "sequence": 86,
-    "constraint": "IIF((CONTAINS(productFinish,'$[Mill]')) || (COUNT(colorCoating) == 0),0,NUMBER(coatingArea)*NUMBER(finishRate)*NUMBER(colorFactor))"
+    "constraint": "IIF((CONTAINS(productFinish,'$[Mill]')) || (COUNT(colorCoating) == 0),0,NUMBER(coatingArea)*NUMBER(finishRate)*NUMBER(colorFactor)*(1+CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Accessories Wastage (AXL)]','cost'))))"
    }
   },
   {
@@ -13016,9 +13055,9 @@
     "type": "Change Value",
     "implementation_constraint": "IMC00033",
     "impact_fields": "packingCost",
-    "formula": "NUMBER(packingArea)*IIF(CONTAINS(packing,'$[FTI00174]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[FTI00291]','cost')),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[FTI00250]','cost')))",
+    "formula": "IIF(CONTAINS(packing,'$[FTI00174]'),EVALUATE(' return Math.max(input.arg1,input.arg2);',NUMBER(packingArea)*CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[FTI00291]','cost')),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[FTI00660]','cost'))),NUMBER(packingArea)*CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[FTI00250]','cost')))",
     "sequence": 88,
-    "constraint": "NUMBER(packingArea)*IIF(CONTAINS(packing,'$[Wrapping + Cratting]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Wrapping + Cratting Cost]','cost')),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Standard Stretch Film Wrapping Cost]','cost')))"
+    "constraint": "IIF(CONTAINS(packing,'$[Wrapping + Cratting]'),EVALUATE(' return Math.max(input.arg1,input.arg2);',NUMBER(packingArea)*CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Wrapping + Cratting Cost]','cost')),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Min Cratting Cost]','cost'))),NUMBER(packingArea)*CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Standard Stretch Film Wrapping Cost]','cost')))"
    }
   },
   {
@@ -15728,6 +15767,35 @@
     "aggregate": "{\"logic\": \"SUM\", \"aggregate\": [{\"slot\": \"msVertical\", \"logic\": \"MUL\", \"fields\": [\"msVerticalLength\", \"cartQty\"]}, {\"slot\": \"msHorizontal\", \"logic\": \"MUL\", \"fields\": [\"msHorizontalLength\", \"cartQty\"]}]}",
     "identifier_template": "{material} Multi-Section {msVertical|msHorizontal}",
     "uom": "m"
+   }
+  },
+  {
+   "op": "insert",
+   "doctype": "BOQ Rule",
+   "name": "BOQ-AXL-00021",
+   "doc": {
+    "product_family": "AXL",
+    "active": 1,
+    "sequence": 210,
+    "condition_logic": "and",
+    "conditions": [
+     {
+      "field": "productFinish",
+      "operator": "neq",
+      "value": "Mill"
+     }
+    ],
+    "dimensions": [
+     {
+      "field": "productFinish",
+      "value_format": "As is",
+      "value_order": "Powder Coated,Painted,PVDF-Kynar,PVDF-Hylar"
+     }
+    ],
+    "source_type": "Templated",
+    "aggregate": "{\"logic\": \"SUM\", \"aggregate\": [{\"logic\": \"MUL\", \"fields\": [\"coatingArea\", \"cartQty\"]}]}",
+    "identifier_template": "{productFinish}",
+    "uom": "Sqm"
    }
   }
  ]

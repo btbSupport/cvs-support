@@ -1902,6 +1902,33 @@
     "aggregate": "{\"logic\": \"SUM\", \"aggregate\": [{\"slot\": \"msVertical\", \"logic\": \"MUL\", \"fields\": [\"msVerticalLength\", \"cartQty\"]}, {\"slot\": \"msHorizontal\", \"logic\": \"MUL\", \"fields\": [\"msHorizontalLength\", \"cartQty\"]}]}",
     "identifier_template": "{material} Multi-Section {msVertical|msHorizontal}",
     "uom": "m"
+   },
+   {
+    "key": "boq21",
+    "doctype": "BOQ Rule",
+    "name": "BOQ-AXL-00021",
+    "product_family": "AXL",
+    "active": 1,
+    "sequence": 210,
+    "condition_logic": "and",
+    "conditions": [
+     {
+      "field": "productFinish",
+      "operator": "neq",
+      "value": "Mill"
+     }
+    ],
+    "dimensions": [
+     {
+      "field": "productFinish",
+      "value_format": "As is",
+      "value_order": "Powder Coated,Painted,PVDF-Kynar,PVDF-Hylar"
+     }
+    ],
+    "source_type": "Templated",
+    "aggregate": "{\"logic\": \"SUM\", \"aggregate\": [{\"logic\": \"MUL\", \"fields\": [\"coatingArea\", \"cartQty\"]}]}",
+    "identifier_template": "{productFinish}",
+    "uom": "Sqm"
    }
   ]
  },
@@ -2130,7 +2157,7 @@
     "boq_identifier": "ALAN",
     "item_code": "ALAN",
     "category": "Coil",
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "Country Specific-Currency",
     "unit": "Kg",
     "cost": 30.0,
     "site_costs": {
@@ -2145,7 +2172,7 @@
     "boq_identifier": "GI 0.8",
     "item_code": "GI 0.8",
     "category": "Perforated Sheet",
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "unit": "Sqm",
     "cost": 32.0,
     "site_costs": {
@@ -2160,7 +2187,7 @@
     "boq_identifier": "SS304L 0.8",
     "item_code": "SS304L Perf Sheet 0.80",
     "category": "Perforated Sheet",
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "unit": "Sqm",
     "cost": 95.0,
     "site_costs": {
@@ -2175,7 +2202,7 @@
     "boq_identifier": "SS316L 0.8",
     "item_code": "SS316L Perf Sheet 0.8",
     "category": "Perforated Sheet",
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "unit": "Sqm",
     "cost": 117.0,
     "site_costs": {
@@ -2190,7 +2217,7 @@
     "boq_identifier": "AL 0.6",
     "item_code": "AL 0.6",
     "category": "Perforated Sheet",
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "unit": "Sqm",
     "cost": 111.0,
     "site_costs": {
@@ -2205,7 +2232,7 @@
     "boq_identifier": "AL 0.7",
     "item_code": "AL 0.7",
     "category": "Perforated Sheet",
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "unit": "Sqm",
     "cost": 115.0,
     "site_costs": {
@@ -2220,7 +2247,7 @@
     "boq_identifier": "AL 0.8",
     "item_code": "AL 0.8",
     "category": "Perforated Sheet",
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "unit": "Sqm",
     "cost": 117.0,
     "site_costs": {
@@ -2235,7 +2262,7 @@
     "boq_identifier": "ALAN 0.6",
     "item_code": "ALAN 0.6",
     "category": "Perforated Sheet",
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "unit": "Sqm",
     "cost": 121.0,
     "site_costs": {
@@ -2250,7 +2277,7 @@
     "boq_identifier": "ALAN 0.7",
     "item_code": "ALAN 0.7",
     "category": "Perforated Sheet",
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "unit": "Sqm",
     "cost": 125.0,
     "site_costs": {
@@ -2265,7 +2292,7 @@
     "boq_identifier": "ALAN 0.8",
     "item_code": "ALAN 0.8",
     "category": "Perforated Sheet",
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "unit": "Sqm",
     "cost": 127.0,
     "site_costs": {
@@ -2280,14 +2307,29 @@
     "boq_identifier": "Wrapping + Cratting Cost",
     "item_code": "Wrapping + Cratting Cost",
     "category": "Packing",
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "Country Specific-Currency",
     "unit": "Sqm",
-    "cost": 65.0,
+    "cost": 25.0,
     "site_costs": {
-     "UAE": 65.0,
-     "Qatar": 65.0,
-     "KSA": 65.0,
+     "UAE": 25.0,
+     "Qatar": 25.0,
+     "KSA": 25.0,
      "Egypt": 65.0
+    }
+   },
+   {
+    "product_name": "Min Cratting Cost",
+    "boq_identifier": "Min Cratting Cost",
+    "item_code": "Min Cratting Cost",
+    "category": "Packing",
+    "custom_cost_type": "Country Specific-Currency",
+    "unit": "Currency",
+    "cost": 100.0,
+    "site_costs": {
+     "UAE": 100.0,
+     "Qatar": 100.0,
+     "KSA": 100.0,
+     "Egypt": 100.0
     }
    },
    {
@@ -2295,7 +2337,7 @@
     "boq_identifier": "GI 6.35x6.35x0.80mm",
     "item_code": "2665014",
     "category": "Bird Mesh",
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "unit": "Sqm",
     "cost": 1.99,
     "site_costs": {
@@ -2310,7 +2352,7 @@
     "boq_identifier": "GI 9.5x9.5x0.80mm",
     "item_code": "2665015",
     "category": "Bird Mesh",
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "unit": "Sqm",
     "cost": 1.99,
     "site_costs": {
@@ -2325,7 +2367,7 @@
     "boq_identifier": "GI 9.5x9.5x1.00mm",
     "item_code": "2665016",
     "category": "Bird Mesh",
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "unit": "Sqm",
     "cost": 1.99,
     "site_costs": {
@@ -2340,7 +2382,7 @@
     "boq_identifier": "GI 12.5x12.5x1.00mm",
     "item_code": "2665005",
     "category": "Bird Mesh",
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "unit": "Sqm",
     "cost": 1.99,
     "site_costs": {
@@ -2355,7 +2397,7 @@
     "boq_identifier": "GI 12.5x12.5x1.20mm",
     "item_code": "2665018",
     "category": "Bird Mesh",
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "unit": "Sqm",
     "cost": 1.99,
     "site_costs": {
@@ -2370,7 +2412,7 @@
     "boq_identifier": "GI 12.5x12.5x1.50mm",
     "item_code": "2665019",
     "category": "Bird Mesh",
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "unit": "Sqm",
     "cost": 1.99,
     "site_costs": {
@@ -2385,7 +2427,7 @@
     "boq_identifier": "GI 25x25x1.00mm",
     "item_code": "2665208",
     "category": "Bird Mesh",
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "unit": "Sqm",
     "cost": 1.99,
     "site_costs": {
@@ -2400,7 +2442,7 @@
     "boq_identifier": "GI 25x25x1.50mm",
     "item_code": "2665017",
     "category": "Bird Mesh",
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "unit": "Sqm",
     "cost": 1.99,
     "site_costs": {
@@ -2415,7 +2457,7 @@
     "boq_identifier": "SS 6.35x6.35x0.80mm",
     "item_code": "2665202",
     "category": "Bird Mesh",
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "unit": "Sqm",
     "cost": 1.99,
     "site_costs": {
@@ -2430,7 +2472,7 @@
     "boq_identifier": "SS 9.5x9.5x0.80mm",
     "item_code": "2665203",
     "category": "Bird Mesh",
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "unit": "Sqm",
     "cost": 1.99,
     "site_costs": {
@@ -2445,7 +2487,7 @@
     "boq_identifier": "SS 9.5x9.5x1.00mm",
     "item_code": "2665204",
     "category": "Bird Mesh",
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "unit": "Sqm",
     "cost": 1.99,
     "site_costs": {
@@ -2460,7 +2502,7 @@
     "boq_identifier": "SS 12.5x12.5x1.00mm",
     "item_code": "2665205",
     "category": "Bird Mesh",
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "unit": "Sqm",
     "cost": 1.99,
     "site_costs": {
@@ -2475,7 +2517,7 @@
     "boq_identifier": "SS 12.5x12.5x1.20mm",
     "item_code": "2665206",
     "category": "Bird Mesh",
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "unit": "Sqm",
     "cost": 1.99,
     "site_costs": {
@@ -2490,7 +2532,7 @@
     "boq_identifier": "SS 12.5x12.5x1.50mm",
     "item_code": "2665207",
     "category": "Bird Mesh",
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "unit": "Sqm",
     "cost": 1.99,
     "site_costs": {
@@ -2505,7 +2547,7 @@
     "boq_identifier": "SS 25x25x1.00mm",
     "item_code": "2665201",
     "category": "Bird Mesh",
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "unit": "Sqm",
     "cost": 1.99,
     "site_costs": {
@@ -2520,7 +2562,7 @@
     "boq_identifier": "SS 25x25x1.50mm",
     "item_code": "2665210",
     "category": "Bird Mesh",
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "unit": "Sqm",
     "cost": 1.99,
     "site_costs": {
@@ -2535,7 +2577,7 @@
     "boq_identifier": "AL 6.35x6.35x0.80mm",
     "item_code": "AL 6.35x6.35x0.80mm",
     "category": "Bird Mesh",
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "unit": "Sqm",
     "cost": 1.99,
     "site_costs": {
@@ -2550,7 +2592,7 @@
     "boq_identifier": "AL 9.5x9.5x0.80mm",
     "item_code": "AL 9.5x9.5x0.80mm",
     "category": "Bird Mesh",
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "unit": "Sqm",
     "cost": 1.99,
     "site_costs": {
@@ -2565,7 +2607,7 @@
     "boq_identifier": "AL 9.5x9.5x1.00mm",
     "item_code": "AL 9.5x9.5x1.00mm",
     "category": "Bird Mesh",
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "unit": "Sqm",
     "cost": 1.99,
     "site_costs": {
@@ -2580,7 +2622,7 @@
     "boq_identifier": "AL 12.5x12.5x1.00mm",
     "item_code": "AL 12.5x12.5x1.00mm",
     "category": "Bird Mesh",
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "unit": "Sqm",
     "cost": 1.99,
     "site_costs": {
@@ -2595,7 +2637,7 @@
     "boq_identifier": "AL 12.5x12.5x1.20mm",
     "item_code": "AL 12.5x12.5x1.20mm",
     "category": "Bird Mesh",
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "unit": "Sqm",
     "cost": 1.99,
     "site_costs": {
@@ -2610,7 +2652,7 @@
     "boq_identifier": "AL 12.5x12.5x1.50mm",
     "item_code": "AL 12.5x12.5x1.50mm",
     "category": "Bird Mesh",
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "unit": "Sqm",
     "cost": 1.99,
     "site_costs": {
@@ -2625,7 +2667,7 @@
     "boq_identifier": "AL 25x25x1.00mm",
     "item_code": "AL 25x25x1.00mm",
     "category": "Bird Mesh",
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "unit": "Sqm",
     "cost": 1.99,
     "site_costs": {
@@ -2640,7 +2682,7 @@
     "boq_identifier": "AL 25x25x1.50mm",
     "item_code": "AL 25x25x1.50mm",
     "category": "Bird Mesh",
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "unit": "Sqm",
     "cost": 1.99,
     "site_costs": {
@@ -2655,7 +2697,7 @@
     "boq_identifier": "Washable Aluminium Media Filter 1000x1600x15mm",
     "item_code": "2230112",
     "category": "Aluminium Media Filter",
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "unit": "Ea",
     "cost": 95.0,
     "site_costs": {
@@ -2670,7 +2712,7 @@
     "boq_identifier": "Washable Aluminium Media Filter 1000x1600x25mm",
     "item_code": "2230113",
     "category": "Aluminium Media Filter",
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "unit": "Ea",
     "cost": 105.0,
     "site_costs": {
@@ -2685,7 +2727,7 @@
     "boq_identifier": "ALAN 30 mm Angle",
     "item_code": "2010401 ALAN",
     "category": "Angle",
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "unit": "m",
     "cost": 14.0,
     "site_costs": {
@@ -2700,7 +2742,7 @@
     "boq_identifier": "ALAN 40 mm Angle",
     "item_code": "2010402 ALAN",
     "category": "Angle",
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "unit": "m",
     "cost": 22.0,
     "site_costs": {
@@ -2715,7 +2757,7 @@
     "boq_identifier": "ALAN 50 mm Angle",
     "item_code": "2010403 ALAN",
     "category": "Angle",
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "% of UAE",
     "unit": "m",
     "cost": 32.0,
     "site_costs": {
@@ -2730,14 +2772,14 @@
     "boq_identifier": "Powder Coated Cost",
     "item_code": "Powder Coating Cost",
     "category": "Product Finish",
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "Country Specific-Currency",
     "unit": "Sqm",
-    "cost": 75.0,
+    "cost": 30.0,
     "site_costs": {
-     "UAE": 75.0,
-     "Qatar": 75.0,
-     "KSA": 75.0,
-     "Egypt": 75.0
+     "UAE": 30.0,
+     "Qatar": 30.0,
+     "KSA": 35.0,
+     "Egypt": 525.0
     }
    },
    {
@@ -2745,7 +2787,7 @@
     "boq_identifier": "Painted Cost",
     "item_code": "Painted Cost",
     "category": "Product Finish",
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "Country Specific-Currency",
     "unit": "Sqm",
     "cost": 25.0,
     "site_costs": {
@@ -2760,7 +2802,7 @@
     "boq_identifier": "PVDF-Kynar Cost",
     "item_code": "PVDF-Kynar Cost",
     "category": "Product Finish",
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "Country Specific-Currency",
     "unit": "Sqm",
     "cost": 80.0,
     "site_costs": {
@@ -2775,7 +2817,7 @@
     "boq_identifier": "PVDF-Hylar Cost",
     "item_code": "PVDF-Hylar Cost",
     "category": "Product Finish",
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "Country Specific-Currency",
     "unit": "Sqm",
     "cost": 80.0,
     "site_costs": {
@@ -2788,7 +2830,7 @@
    {
     "product_name": "RAL 1013 - Oyster White Factor",
     "boq_identifier": "RAL 1013 - Oyster White Factor",
-    "item_code": "RAL 1013 - Oyster White Factor",
+    "item_code": "RAL 1013",
     "category": "Color Options",
     "custom_cost_type": "Country Specific",
     "cost": 1.15,
@@ -2802,7 +2844,7 @@
    {
     "product_name": "RAL 1014 - Ivory Factor",
     "boq_identifier": "RAL 1014 - Ivory Factor",
-    "item_code": "RAL 1014 - Ivory Factor",
+    "item_code": "RAL 1014",
     "category": "Color Options",
     "custom_cost_type": "Country Specific",
     "cost": 1.3,
@@ -2816,7 +2858,7 @@
    {
     "product_name": "RAL 1015 - Light Ivory Factor",
     "boq_identifier": "RAL 1015 - Light Ivory Factor",
-    "item_code": "RAL 1015 - Light Ivory Factor",
+    "item_code": "RAL 1015",
     "category": "Color Options",
     "custom_cost_type": "Country Specific",
     "cost": 1.2,
@@ -2830,7 +2872,7 @@
    {
     "product_name": "RAL 1019 - Grey Beige Factor",
     "boq_identifier": "RAL 1019 - Grey Beige Factor",
-    "item_code": "RAL 1019 - Grey Beige Factor",
+    "item_code": "RAL 1019",
     "category": "Color Options",
     "custom_cost_type": "Country Specific",
     "cost": 1.25,
@@ -2844,7 +2886,7 @@
    {
     "product_name": "RAL 3003 - Ruby Red Factor",
     "boq_identifier": "RAL 3003 - Ruby Red Factor",
-    "item_code": "RAL 3003 - Ruby Red Factor",
+    "item_code": "RAL 3003",
     "category": "Color Options",
     "custom_cost_type": "Country Specific",
     "cost": 2.05,
@@ -2858,7 +2900,7 @@
    {
     "product_name": "RAL 3016 - Coral Red Factor",
     "boq_identifier": "RAL 3016 - Coral Red Factor",
-    "item_code": "RAL 3016 - Coral Red Factor",
+    "item_code": "RAL 3016",
     "category": "Color Options",
     "custom_cost_type": "Country Specific",
     "cost": 2.1,
@@ -2872,7 +2914,7 @@
    {
     "product_name": "RAL 5010 - Gentian Blue Factor",
     "boq_identifier": "RAL 5010 - Gentian Blue Factor",
-    "item_code": "RAL 5010 - Gentian Blue Factor",
+    "item_code": "RAL 5010",
     "category": "Color Options",
     "custom_cost_type": "Country Specific",
     "cost": 2.0,
@@ -2886,7 +2928,7 @@
    {
     "product_name": "RAL 6005 - Moss Green Factor",
     "boq_identifier": "RAL 6005 - Moss Green Factor",
-    "item_code": "RAL 6005 - Moss Green Factor",
+    "item_code": "RAL 6005",
     "category": "Color Options",
     "custom_cost_type": "Country Specific",
     "cost": 1.9,
@@ -2900,7 +2942,7 @@
    {
     "product_name": "RAL 6009 - Fir Green Factor",
     "boq_identifier": "RAL 6009 - Fir Green Factor",
-    "item_code": "RAL 6009 - Fir Green Factor",
+    "item_code": "RAL 6009",
     "category": "Color Options",
     "custom_cost_type": "Country Specific",
     "cost": 1.95,
@@ -2914,7 +2956,7 @@
    {
     "product_name": "RAL 7016 - Anthracite Grey Factor",
     "boq_identifier": "RAL 7016 - Anthracite Grey Factor",
-    "item_code": "RAL 7016 - Anthracite Grey Factor",
+    "item_code": "RAL 7016",
     "category": "Color Options",
     "custom_cost_type": "Country Specific",
     "cost": 1.5,
@@ -2928,7 +2970,7 @@
    {
     "product_name": "RAL 7024 - Graphite Grey Factor",
     "boq_identifier": "RAL 7024 - Graphite Grey Factor",
-    "item_code": "RAL 7024 - Graphite Grey Factor",
+    "item_code": "RAL 7024",
     "category": "Color Options",
     "custom_cost_type": "Country Specific",
     "cost": 1.55,
@@ -2942,7 +2984,7 @@
    {
     "product_name": "RAL 7035 - Light Grey Factor",
     "boq_identifier": "RAL 7035 - Light Grey Factor",
-    "item_code": "RAL 7035 - Light Grey Factor",
+    "item_code": "RAL 7035",
     "category": "Color Options",
     "custom_cost_type": "Country Specific",
     "cost": 1.35,
@@ -2956,7 +2998,7 @@
    {
     "product_name": "RAL 7037 - Dusty Grey Factor",
     "boq_identifier": "RAL 7037 - Dusty Grey Factor",
-    "item_code": "RAL 7037 - Dusty Grey Factor",
+    "item_code": "RAL 7037",
     "category": "Color Options",
     "custom_cost_type": "Country Specific",
     "cost": 1.45,
@@ -2970,7 +3012,7 @@
    {
     "product_name": "RAL 7040 - Window Grey Factor",
     "boq_identifier": "RAL 7040 - Window Grey Factor",
-    "item_code": "RAL 7040 - Window Grey Factor",
+    "item_code": "RAL 7040",
     "category": "Color Options",
     "custom_cost_type": "Country Specific",
     "cost": 1.4,
@@ -2984,7 +3026,7 @@
    {
     "product_name": "RAL 8017 - Chocolate Brown Factor",
     "boq_identifier": "RAL 8017 - Chocolate Brown Factor",
-    "item_code": "RAL 8017 - Chocolate Brown Factor",
+    "item_code": "RAL 8017",
     "category": "Color Options",
     "custom_cost_type": "Country Specific",
     "cost": 1.65,
@@ -2998,7 +3040,7 @@
    {
     "product_name": "RAL 8019 - Grey Brown Factor",
     "boq_identifier": "RAL 8019 - Grey Brown Factor",
-    "item_code": "RAL 8019 - Grey Brown Factor",
+    "item_code": "RAL 8019",
     "category": "Color Options",
     "custom_cost_type": "Country Specific",
     "cost": 1.7,
@@ -3012,7 +3054,7 @@
    {
     "product_name": "RAL 8028 - Terra Brown Factor",
     "boq_identifier": "RAL 8028 - Terra Brown Factor",
-    "item_code": "RAL 8028 - Terra Brown Factor",
+    "item_code": "RAL 8028",
     "category": "Color Options",
     "custom_cost_type": "Country Specific",
     "cost": 1.75,
@@ -3026,7 +3068,7 @@
    {
     "product_name": "RAL 9001 - Cream Factor",
     "boq_identifier": "RAL 9001 - Cream Factor",
-    "item_code": "RAL 9001 - Cream Factor",
+    "item_code": "RAL 9001",
     "category": "Color Options",
     "custom_cost_type": "Country Specific",
     "cost": 1.1,
@@ -3040,7 +3082,7 @@
    {
     "product_name": "RAL 9003 - Signal White Factor",
     "boq_identifier": "RAL 9003 - Signal White Factor",
-    "item_code": "RAL 9003 - Signal White Factor",
+    "item_code": "RAL 9003",
     "category": "Color Options",
     "custom_cost_type": "Country Specific",
     "cost": 1.05,
@@ -3054,7 +3096,7 @@
    {
     "product_name": "RAL 9005 - Jet Black Factor",
     "boq_identifier": "RAL 9005 - Jet Black Factor",
-    "item_code": "RAL 9005 - Jet Black Factor",
+    "item_code": "RAL 9005",
     "category": "Color Options",
     "custom_cost_type": "Country Specific",
     "cost": 1.6,
@@ -3068,7 +3110,7 @@
    {
     "product_name": "RAL 9006 - White Aluminium Factor",
     "boq_identifier": "RAL 9006 - White Aluminium Factor",
-    "item_code": "RAL 9006 - White Aluminium Factor",
+    "item_code": "RAL 9006",
     "category": "Color Options",
     "custom_cost_type": "Country Specific",
     "cost": 1.8,
@@ -3082,7 +3124,7 @@
    {
     "product_name": "RAL 9007 - Grey Aluminium Factor",
     "boq_identifier": "RAL 9007 - Grey Aluminium Factor",
-    "item_code": "RAL 9007 - Grey Aluminium Factor",
+    "item_code": "RAL 9007",
     "category": "Color Options",
     "custom_cost_type": "Country Specific",
     "cost": 1.85,
@@ -3096,7 +3138,7 @@
    {
     "product_name": "RAL 9010 - Pure White Factor",
     "boq_identifier": "RAL 9010 - Pure White Factor",
-    "item_code": "RAL 9010 - Pure White Factor",
+    "item_code": "RAL 9010",
     "category": "Color Options",
     "custom_cost_type": "Country Specific",
     "cost": 1.0,
@@ -3110,7 +3152,7 @@
    {
     "product_name": "Special RAL Factor",
     "boq_identifier": "Special RAL Factor",
-    "item_code": "Special RAL Factor",
+    "item_code": "Special RAL",
     "category": "Color Options",
     "custom_cost_type": "Country Specific",
     "cost": 2.15,
@@ -3126,7 +3168,7 @@
     "boq_identifier": "AL Welding Cost (AXL)",
     "item_code": "AL Welding Cost",
     "category": "Welding",
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "Country Specific-Currency",
     "unit": "m",
     "cost": 96.0,
     "site_costs": {
@@ -3141,7 +3183,7 @@
     "boq_identifier": "GI Welding Cost (AXL)",
     "item_code": "GI Welding Cost",
     "category": "Welding",
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "Country Specific-Currency",
     "unit": "m",
     "cost": 24.0,
     "site_costs": {
@@ -3156,7 +3198,7 @@
     "boq_identifier": "SS Welding Cost (AXL)",
     "item_code": "SS Welding Cost",
     "category": "Welding",
-    "custom_cost_type": "Country Specific",
+    "custom_cost_type": "Country Specific-Currency",
     "unit": "m",
     "cost": 84.0,
     "site_costs": {
@@ -3173,12 +3215,12 @@
     "category": "Labour & Assembly",
     "custom_cost_type": "Country Specific",
     "unit": "Minutes",
-    "cost": 15.0,
+    "cost": 60.0,
     "site_costs": {
-     "UAE": 15.0,
-     "Qatar": 15.0,
-     "KSA": 15.0,
-     "Egypt": 15.0
+     "UAE": 60.0,
+     "Qatar": 60.0,
+     "KSA": 60.0,
+     "Egypt": 60.0
     }
    },
    {
@@ -3188,12 +3230,12 @@
     "category": "Labour & Assembly",
     "custom_cost_type": "Country Specific",
     "unit": "Minutes",
-    "cost": 7.0,
+    "cost": 10.0,
     "site_costs": {
-     "UAE": 7.0,
-     "Qatar": 7.0,
-     "KSA": 7.0,
-     "Egypt": 7.0
+     "UAE": 10.0,
+     "Qatar": 10.0,
+     "KSA": 10.0,
+     "Egypt": 10.0
     }
    },
    {
@@ -3203,12 +3245,12 @@
     "category": "Labour & Assembly",
     "custom_cost_type": "Country Specific",
     "unit": "Minutes",
-    "cost": 5.0,
+    "cost": 30.0,
     "site_costs": {
-     "UAE": 5.0,
-     "Qatar": 5.0,
-     "KSA": 5.0,
-     "Egypt": 5.0
+     "UAE": 30.0,
+     "Qatar": 30.0,
+     "KSA": 30.0,
+     "Egypt": 30.0
     }
    },
    {
@@ -3233,12 +3275,12 @@
     "category": "Labour & Assembly",
     "custom_cost_type": "Country Specific",
     "unit": "Minutes",
-    "cost": 20.0,
+    "cost": 10.0,
     "site_costs": {
-     "UAE": 20.0,
-     "Qatar": 20.0,
-     "KSA": 20.0,
-     "Egypt": 20.0
+     "UAE": 10.0,
+     "Qatar": 10.0,
+     "KSA": 10.0,
+     "Egypt": 10.0
     }
    },
    {
@@ -4097,6 +4139,9 @@
     },
     {
      "cost_row": "Wrapping + Cratting Cost"
+    },
+    {
+     "cost_row": "Min Cratting Cost"
     },
     {
      "cost_row": "GI 6.35x6.35x0.80mm"
@@ -8094,7 +8139,7 @@
      "fields": [
       "coatingArea"
      ],
-     "expr": "IIF(CONTAINS(productFinish,'$[Mill]'),0,2*NUMBER(noOfSections)*(NUMBER(widthY)*NUMBER(heightX)+NUMBER(frameDepth)*(NUMBER(widthY)+NUMBER(heightX)))/1000000+(NUMBER(extendedSilArea)*2))"
+     "expr": "IIF(CONTAINS(productFinish,'$[Mill]'),0,2*NUMBER(noOfSections)*(NUMBER(widthY)*NUMBER(heightX)+NUMBER(frameSlitSize)*(NUMBER(widthY)+NUMBER(heightX)))/1000000+(NUMBER(extendedSilArea)*2))"
     },
     {
      "type": "Change Value",
@@ -8115,7 +8160,7 @@
      "fields": [
       "coatingCost"
      ],
-     "expr": "IIF((CONTAINS(productFinish,'$[Mill]')) || (COUNT(colorCoating) == 0),0,NUMBER(coatingArea)*NUMBER(finishRate)*NUMBER(colorFactor))"
+     "expr": "IIF((CONTAINS(productFinish,'$[Mill]')) || (COUNT(colorCoating) == 0),0,NUMBER(coatingArea)*NUMBER(finishRate)*NUMBER(colorFactor)*(1+CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Accessories Wastage (AXL)]','cost'))))"
     },
     {
      "type": "Change Value",
@@ -8129,7 +8174,7 @@
      "fields": [
       "packingCost"
      ],
-     "expr": "NUMBER(packingArea)*IIF(CONTAINS(packing,'$[Wrapping + Cratting]'),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Wrapping + Cratting Cost]','cost')),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Standard Stretch Film Wrapping Cost]','cost')))"
+     "expr": "IIF(CONTAINS(packing,'$[Wrapping + Cratting]'),EVALUATE(' return Math.max(input.arg1,input.arg2);',NUMBER(packingArea)*CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Wrapping + Cratting Cost]','cost')),CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Min Cratting Cost]','cost'))),NUMBER(packingArea)*CFLOAT(OBJECTATTRIBUTEV(countryWiseCost,'$[Standard Stretch Film Wrapping Cost]','cost')))"
     },
     {
      "type": "Change Value",
