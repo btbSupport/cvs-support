@@ -234,7 +234,8 @@ def populate_header_values( features, header_map):
     output = []
     for label, field in header_map.items():
         val = str(populate_value(features, field))
-        if(val == '' or val == None or val == 'None' or val == 'N/A - N/A'): val='N/A'
+        if(val == 'None' and fsl_value(features, field) == 'None'): pass  # FSL prints unselected options as 'None' (V4)
+        elif(val == '' or val == None or val == 'None' or val == 'N/A - N/A'): val='N/A'
         output.append({"label": label, "value": val})
     return output
 
@@ -274,11 +275,28 @@ def axl_value(features, formula: str):
     if(value in (None, '', 'None', 'NA')): return 'N/A'
     return populateThickness(value)
 
+FSL_THICKNESS = ('frameThicknessCalc', 'bladeThicknessCalc')
+FSL_STL_ONLY = ('flangeMounting', 'wallFrame')
+FSL_AS_SELECTED = ('colorCoating', 'birdScreen', 'aluminiumFilter', 'packing', 'flangeMounting', 'wallFrame')
+
+def fsl_value(features, formula: str):
+    """Fixed & Sand Trap Louvers header values as the customer's V4 Quotation sheet shows them: thickness to 2 decimal
+    places ('1.50 mm'), options as selected ('None'), flange / wall frame 'N/A' outside Sand Trap Louvers.
+    None = not handled here."""
+    if(features.get('cartProductCode', {}).get('value') != 'FSL'): return None
+    value = features.get(formula, {}).get('value')
+    if(formula in FSL_THICKNESS): return populateThickness(value)
+    if(formula in FSL_STL_ONLY and features.get('subCategoryCode', {}).get('value') != 'STL'): return 'N/A'
+    if(formula in FSL_AS_SELECTED): return 'None' if value in (None, '') else value
+    return None
+
 def populate_value( features, formula: str) -> Union[str, Decimal]:
     thicknessFields=['sleeveThickness','frameThickness','bladeThickness','doorThickness','transitionThickness','perfThickness','casingThickness','frameThicknessLookup','bladeThicknessLookup']
     actuatorFields=['actuatorBrand','actuatorPower','auxSwitch','actuatorMounting']
     axl = axl_value(features, formula)
     if(axl is not None): return axl
+    fsl = fsl_value(features, formula)
+    if(fsl is not None): return fsl
     if not formula.startswith("CONCAT"):
             # print('formula :',formula)
             if(formula =='specification' and 'productCategory' in features) :

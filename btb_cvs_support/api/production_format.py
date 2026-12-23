@@ -250,10 +250,34 @@ def axlValue(features, key):
         return (axlNumber(features, 'flangeLength') + axlNumber(features, 'angleLength')) * axlNumber(features, 'cartQty')
     return None
 
+FSL_NONE_FIELDS = {'fslBirdScreen': 'birdScreen', 'fslAluminiumFilter': 'aluminiumFilter', 'fslMsVertical': 'msVertical',
+                   'fslMsHorizontal': 'msHorizontal', 'fslColorCoating': 'colorCoating', 'fslPacking': 'packing'}
+
+def fslValue(features, key):
+    """Fixed & Sand Trap Louvers columns as the customer's V4 Production Sheet shows them; None = not an FSL key."""
+    value = lambda k: features[k]['value'] if k in features and features[k]['value'] not in (None, '') else ''
+    formed = value('construction') == 'Formed'
+    stl = value('subCategoryCode') == 'STL'
+    if(key == 'fslFrameType'): return value('frameType')  # 'frameType' alone is the CFD damper frame
+    if(key == 'fslSlitTopBottom'): return value('frameSlitTopBottom') if formed else '-'
+    if(key == 'fslSlitSides'): return value('frameSlitSides') if formed else '-'
+    if(key == 'fslBladeSlit'): return value('bladeSlit') if formed else '-'
+    # the formed frame is sheet (area); an extruded frame is weighed per profile
+    if(key == 'fslFrameArea'): return axlNumber(features, 'frameArea') * axlNumber(features, 'cartQty') if formed else 0
+    if(key == 'fslMeshMaterial'):
+        return '-' if value('birdScreen') in ('', 'None') else value('materialCalc')
+    if(key == 'fslFlangeMounting'): return (value('flangeMounting') or 'None') if stl else 'N/A'
+    if(key == 'fslWallFrame'): return (value('wallFrame') or 'None') if stl else 'N/A'
+    if(key in FSL_NONE_FIELDS): return value(FSL_NONE_FIELDS[key]) or 'None'
+    return None
+
 def getValue( features, key):
     if(key.startswith('axl')):
         axl = axlValue(features, key)
         if(axl is not None): return axl
+    if(key.startswith('fsl')):
+        fsl = fslValue(features, key)
+        if(fsl is not None): return fsl
     if(key =='damperType'):
         if(str(features['modelNo']['value']).startswith('FDD')): return 'Dynamic'
         return 'Static'

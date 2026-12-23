@@ -212,5 +212,26 @@
       },
       "detail": "tagRef,cartTitle,qty,rate,amount,unitPrice,beforeDiscount,notes",
       "summary": "rate,cartAmount,cartQty,beforeDiscount"
+    },
+    "FSL": {
+      "headerKey": "subcategory,modelDescription,material,constructionType,construction,bladeThicknessCalc,frameThicknessCalc,colorCoating,frameType,birdScreen,productFinish,aluminiumFilter,extendedSill,packing,flangeMounting,wallFrame",
+      "header": {
+        "Material Type": "material",
+        "Construction Type": "constructionType",
+        "Construction": "construction",
+        "Blade Thickness": "bladeThicknessCalc",
+        "Frame Thickness": "frameThicknessCalc",
+        "Color Coating": "colorCoating",
+        "Frame Type": "frameType",
+        "Bird Screen": "birdScreen",
+        "Product Finish": "productFinish",
+        "Aluminium Filter": "aluminiumFilter",
+        "Extended Sill": "extendedSill",
+        "Packing": "packing",
+        "Flange Mounting": "flangeMounting",
+        "Wall Installation Frame": "wallFrame"
+      },
+      "detail": "tagRef,cartTitle,qty,rate,amount,unitPrice,beforeDiscount,notes",
+      "summary": "rate,cartAmount,cartQty,beforeDiscount"
     }
 }

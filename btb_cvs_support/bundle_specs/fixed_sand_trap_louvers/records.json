@@ -1,7 +1,7 @@
 {
  "bundle": "BUN13",
  "label": "Fixed & Sand Trap Louvers",
- "built_on": "cvsuae.localhost",
+ "built_on": "cvsuae.localhost; V4 workbook BOQ applied 2026-12-23 (apply_v4.py)",
  "records": [
   {
    "op": "ensure",
@@ -7429,6 +7429,146 @@
   },
   {
    "op": "insert",
+   "doctype": "BtbFeature",
+   "name": "FTR00331",
+   "doc": {
+    "label": "Formed Frame Area - Top & Bottom",
+    "field": "frameAreaTopBottom",
+    "control_type": "Number",
+    "structure": "STR00023",
+    "sequence": 121,
+    "settings": "{\"displayFormat\": \"1.2-2\"}",
+    "feature_types": []
+   }
+  },
+  {
+   "op": "insert",
+   "doctype": "BtbFeature",
+   "name": "FTR00332",
+   "doc": {
+    "label": "Formed Frame Area - Sides",
+    "field": "frameAreaSides",
+    "control_type": "Number",
+    "structure": "STR00023",
+    "sequence": 122,
+    "settings": "{\"displayFormat\": \"1.2-2\"}",
+    "feature_types": []
+   }
+  },
+  {
+   "op": "insert",
+   "doctype": "BtbFeature",
+   "name": "FTR00333",
+   "doc": {
+    "label": "Blade Coil Width / Slit",
+    "field": "bladeSlit",
+    "control_type": "Number",
+    "structure": "STR00024",
+    "sequence": 123,
+    "settings": "{\"displayFormat\": \"1.2-2\"}",
+    "feature_types": []
+   }
+  },
+  {
+   "op": "insert",
+   "doctype": "BtbFeature",
+   "name": "FTR00334",
+   "doc": {
+    "label": "Extended Sill Developed Width",
+    "field": "extendedSillWidth",
+    "control_type": "Number",
+    "structure": "STR00025",
+    "sequence": 124,
+    "settings": "{\"displayFormat\": \"1.2-2\"}",
+    "feature_types": []
+   }
+  },
+  {
+   "op": "insert",
+   "doctype": "BtbFeature",
+   "name": "FTR00335",
+   "doc": {
+    "label": "Flange Developed Width",
+    "field": "flangeWidth",
+    "control_type": "Number",
+    "structure": "STR00025",
+    "sequence": 125,
+    "settings": "{\"displayFormat\": \"1.2-2\"}",
+    "feature_types": []
+   }
+  },
+  {
+   "op": "insert",
+   "doctype": "BtbFeature",
+   "name": "FTR00336",
+   "doc": {
+    "label": "Wall Frame Developed Width",
+    "field": "wallFrameWidth",
+    "control_type": "Number",
+    "structure": "STR00025",
+    "sequence": 126,
+    "settings": "{\"displayFormat\": \"1.2-2\"}",
+    "feature_types": []
+   }
+  },
+  {
+   "op": "insert",
+   "doctype": "BtbFeature",
+   "name": "FTR00337",
+   "doc": {
+    "label": "Extruded Top Frame (BOQ)",
+    "field": "topFrameBoq",
+    "control_type": "Textbox",
+    "structure": "STR00023",
+    "sequence": 127,
+    "settings": "{}",
+    "feature_types": []
+   }
+  },
+  {
+   "op": "insert",
+   "doctype": "BtbFeature",
+   "name": "FTR00338",
+   "doc": {
+    "label": "Extruded Bottom Frame (BOQ)",
+    "field": "bottomFrameBoq",
+    "control_type": "Textbox",
+    "structure": "STR00023",
+    "sequence": 128,
+    "settings": "{}",
+    "feature_types": []
+   }
+  },
+  {
+   "op": "insert",
+   "doctype": "BtbFeature",
+   "name": "FTR00339",
+   "doc": {
+    "label": "Extruded Side Frame (BOQ)",
+    "field": "sideFrameBoq",
+    "control_type": "Textbox",
+    "structure": "STR00023",
+    "sequence": 129,
+    "settings": "{}",
+    "feature_types": []
+   }
+  },
+  {
+   "op": "insert",
+   "doctype": "BtbFeature",
+   "name": "FTR00340",
+   "doc": {
+    "label": "Extruded Blade (BOQ)",
+    "field": "bladeBoq",
+    "control_type": "Textbox",
+    "structure": "STR00024",
+    "sequence": 130,
+    "settings": "{}",
+    "feature_types": []
+   }
+  },
+  {
+   "op": "insert",
    "doctype": "BtbLookup",
    "name": "LKU00003",
    "doc": {
@@ -7750,7 +7890,7 @@
     "result": 1,
     "type": "Disable Field",
     "implementation_constraint": "IMC00052",
-    "impact_fields": "frameArea,topFrameWeight,bottomFrameWeight,sideFrameWeight,frameWeight,frameCost",
+    "impact_fields": "frameArea,topFrameWeight,bottomFrameWeight,sideFrameWeight,frameWeight,frameCost,frameAreaTopBottom,frameAreaSides,topFrameBoq,bottomFrameBoq,sideFrameBoq",
     "sequence": 6
    }
   },
@@ -7763,7 +7903,7 @@
     "result": 1,
     "type": "Disable Field",
     "implementation_constraint": "IMC00052",
-    "impact_fields": "bladeHeightLookup,noOfBlades,bladeLength,totalBladeLength,bladeArea,bladeWeight,bladeCost",
+    "impact_fields": "bladeHeightLookup,noOfBlades,bladeLength,totalBladeLength,bladeArea,bladeWeight,bladeCost,bladeSlit,bladeBoq",
     "sequence": 7
    }
   },
@@ -7776,7 +7916,7 @@
     "result": 1,
     "type": "Disable Field",
     "implementation_constraint": "IMC00052",
-    "impact_fields": "uChannelArea,uChannelWeight,uChannelCost,sandChuteArea,sandChuteWeight,sandChuteCost,birdScreenArea,birdScreenCost,birdScreenFrameArea,birdScreenFrameWeight,birdScreenFrameCost,filterFrameArea,filterFrameWeight,filterFrameCost,filterArea,filterQty,filterCost,extendedSillArea,extendedSillWeight,extendedSillCost,flangeArea,flangeWeight,flangeCost,wallFrameArea,wallFrameWeight,wallFrameCost,screwQty,screwCost,totalOptionsCost,coilWeightFrameThk,coilWeightBladeThk,frameCoilThickness,bladeCoilThickness",
+    "impact_fields": "uChannelArea,uChannelWeight,uChannelCost,sandChuteArea,sandChuteWeight,sandChuteCost,birdScreenArea,birdScreenCost,birdScreenFrameArea,birdScreenFrameWeight,birdScreenFrameCost,filterFrameArea,filterFrameWeight,filterFrameCost,filterArea,filterQty,filterCost,extendedSillArea,extendedSillWeight,extendedSillCost,flangeArea,flangeWeight,flangeCost,wallFrameArea,wallFrameWeight,wallFrameCost,screwQty,screwCost,totalOptionsCost,coilWeightFrameThk,coilWeightBladeThk,frameCoilThickness,bladeCoilThickness,extendedSillWidth,flangeWidth,wallFrameWidth",
     "sequence": 8
    }
   },
@@ -9940,6 +10080,156 @@
   },
   {
    "op": "insert",
+   "doctype": "BtbImplementationConstraintAction",
+   "name": "fsl4v00001",
+   "doc": {
+    "active": 1,
+    "result": 1,
+    "type": "Change Value",
+    "implementation_constraint": "IMC00064",
+    "impact_fields": "frameAreaTopBottom",
+    "sequence": 95,
+    "formula": "IIF((TEXT(construction) == 'Formed'),(NUMBER(widthY)+NUMBER(frameAllowance))*2*NUMBER(frameSlitTopBottom)/1000000*NUMBER(noOfSections),0)",
+    "constraint": "IIF((TEXT(construction) == 'Formed'),(NUMBER(widthY)+NUMBER(frameAllowance))*2*NUMBER(frameSlitTopBottom)/1000000*NUMBER(noOfSections),0)"
+   }
+  },
+  {
+   "op": "insert",
+   "doctype": "BtbImplementationConstraintAction",
+   "name": "fsl4v00002",
+   "doc": {
+    "active": 1,
+    "result": 1,
+    "type": "Change Value",
+    "implementation_constraint": "IMC00064",
+    "impact_fields": "frameAreaSides",
+    "sequence": 96,
+    "formula": "IIF((TEXT(construction) == 'Formed'),NUMBER(heightX)*2*NUMBER(frameSlitSides)/1000000*NUMBER(noOfSections),0)",
+    "constraint": "IIF((TEXT(construction) == 'Formed'),NUMBER(heightX)*2*NUMBER(frameSlitSides)/1000000*NUMBER(noOfSections),0)"
+   }
+  },
+  {
+   "op": "insert",
+   "doctype": "BtbImplementationConstraintAction",
+   "name": "fsl4v00003",
+   "doc": {
+    "active": 1,
+    "result": 1,
+    "type": "Change Value",
+    "implementation_constraint": "IMC00064",
+    "impact_fields": "bladeSlit",
+    "sequence": 97,
+    "formula": "IIF((TEXT(construction) == 'Formed'),EVALUATE(' var m = {\"STL4.2\": 150.0, \"STL4.2-XT\": 150.0, \"SFL-2\": 100.0, \"EL-2\": 0, \"SFL-4\": 214.0, \"EL-4\": 0, \"SFL-6\": 286.0, \"EL-6\": 0, \"SFL-D-4\": 163.0, \"FL-D-4\": 0}; var v = m[input.arg1]; return (v === undefined) ? 0 : v; ', SELECTEDVALUE(model)),0)",
+    "constraint": "IIF((TEXT(construction) == 'Formed'),EVALUATE(' var m = {\"STL4.2\": 150.0, \"STL4.2-XT\": 150.0, \"SFL-2\": 100.0, \"EL-2\": 0, \"SFL-4\": 214.0, \"EL-4\": 0, \"SFL-6\": 286.0, \"EL-6\": 0, \"SFL-D-4\": 163.0, \"FL-D-4\": 0}; var v = m[input.arg1]; return (v === undefined) ? 0 : v; ', SELECTEDVALUE(model)),0)"
+   }
+  },
+  {
+   "op": "insert",
+   "doctype": "BtbImplementationConstraintAction",
+   "name": "fsl4v00004",
+   "doc": {
+    "active": 1,
+    "result": 1,
+    "type": "Change Value",
+    "implementation_constraint": "IMC00064",
+    "impact_fields": "extendedSillWidth",
+    "sequence": 98,
+    "formula": "IIF(CONTAINS(extendedSill,'$[FTV245]'),100+NUMBER(frameDepth),0)",
+    "constraint": "IIF(CONTAINS(extendedSill,'$[Yes]'),100+NUMBER(frameDepth),0)"
+   }
+  },
+  {
+   "op": "insert",
+   "doctype": "BtbImplementationConstraintAction",
+   "name": "fsl4v00005",
+   "doc": {
+    "active": 1,
+    "result": 1,
+    "type": "Change Value",
+    "implementation_constraint": "IMC00064",
+    "impact_fields": "flangeWidth",
+    "sequence": 99,
+    "formula": "IIF((NOT(CONTAINS(subcategory,'$[FTI00422]'))) || ((COUNT(flangeMounting) == 0) || (CONTAINS(flangeMounting,'$[FTI00507]'))),0,EVALUATE(' var m = {\"25X25\": 50.0, \"25X38\": 63.0, \"25X50\": 75.0, \"50X50\": 100.0, \"75X75\": 150.0}; var v = m[input.arg1]; return (v === undefined) ? 0 : v; ', EVALUATE(' return String(input.arg1).toUpperCase(); ', SELECTEDVALUE(flangeMounting))))",
+    "constraint": "IIF((NOT(CONTAINS(subcategory,'$[Sand Trap Louvers]'))) || ((COUNT(flangeMounting) == 0) || (CONTAINS(flangeMounting,'$[None]'))),0,EVALUATE(' var m = {\"25X25\": 50.0, \"25X38\": 63.0, \"25X50\": 75.0, \"50X50\": 100.0, \"75X75\": 150.0}; var v = m[input.arg1]; return (v === undefined) ? 0 : v; ', EVALUATE(' return String(input.arg1).toUpperCase(); ', SELECTEDVALUE(flangeMounting))))"
+   }
+  },
+  {
+   "op": "insert",
+   "doctype": "BtbImplementationConstraintAction",
+   "name": "fsl4v00006",
+   "doc": {
+    "active": 1,
+    "result": 1,
+    "type": "Change Value",
+    "implementation_constraint": "IMC00064",
+    "impact_fields": "wallFrameWidth",
+    "sequence": 100,
+    "formula": "IIF((NOT(CONTAINS(subcategory,'$[FTI00422]'))) || ((COUNT(wallFrame) == 0) || (CONTAINS(wallFrame,'$[FTI00511]'))),0,EVALUATE(' var m = {\"25X25\": 50.0, \"25X38\": 63.0, \"25X50\": 75.0, \"50X50\": 100.0, \"75X75\": 150.0}; var v = m[input.arg1]; return (v === undefined) ? 0 : v; ', EVALUATE(' return String(input.arg1).toUpperCase(); ', SELECTEDVALUE(wallFrame))))",
+    "constraint": "IIF((NOT(CONTAINS(subcategory,'$[Sand Trap Louvers]'))) || ((COUNT(wallFrame) == 0) || (CONTAINS(wallFrame,'$[None]'))),0,EVALUATE(' var m = {\"25X25\": 50.0, \"25X38\": 63.0, \"25X50\": 75.0, \"50X50\": 100.0, \"75X75\": 150.0}; var v = m[input.arg1]; return (v === undefined) ? 0 : v; ', EVALUATE(' return String(input.arg1).toUpperCase(); ', SELECTEDVALUE(wallFrame))))"
+   }
+  },
+  {
+   "op": "insert",
+   "doctype": "BtbImplementationConstraintAction",
+   "name": "fsl4v00007",
+   "doc": {
+    "active": 1,
+    "result": 1,
+    "type": "Change Value",
+    "implementation_constraint": "IMC00064",
+    "impact_fields": "topFrameBoq",
+    "sequence": 101,
+    "formula": "EVALUATE(' var m = {\"STL4.2\": \"STL4.2 Extruded Top Frame\", \"STL4.2-XT\": \"STL4.2-XT Extruded Top Frame\", \"SFL-2\": \"SFL-2 Extruded Top Frame\", \"EL-2\": \"EL-2 Extruded Top Frame\", \"SFL-4\": \"SFL-4 Extruded Top Frame\", \"EL-4\": \"EL-4 Extruded Top Frame\", \"SFL-6\": \"SFL-6 Extruded Top Frame\", \"EL-6\": \"EL-6 Extruded Top Frame\", \"SFL-D-4\": \"SFL-D-4 Extruded Top Frame\", \"FL-D-4\": \"2290055\"}; var v = m[input.arg1]; return (v === undefined) ? \"\" : v; ', SELECTEDVALUE(model))",
+    "constraint": "EVALUATE(' var m = {\"STL4.2\": \"STL4.2 Extruded Top Frame\", \"STL4.2-XT\": \"STL4.2-XT Extruded Top Frame\", \"SFL-2\": \"SFL-2 Extruded Top Frame\", \"EL-2\": \"EL-2 Extruded Top Frame\", \"SFL-4\": \"SFL-4 Extruded Top Frame\", \"EL-4\": \"EL-4 Extruded Top Frame\", \"SFL-6\": \"SFL-6 Extruded Top Frame\", \"EL-6\": \"EL-6 Extruded Top Frame\", \"SFL-D-4\": \"SFL-D-4 Extruded Top Frame\", \"FL-D-4\": \"2290055\"}; var v = m[input.arg1]; return (v === undefined) ? \"\" : v; ', SELECTEDVALUE(model))"
+   }
+  },
+  {
+   "op": "insert",
+   "doctype": "BtbImplementationConstraintAction",
+   "name": "fsl4v00008",
+   "doc": {
+    "active": 1,
+    "result": 1,
+    "type": "Change Value",
+    "implementation_constraint": "IMC00064",
+    "impact_fields": "bottomFrameBoq",
+    "sequence": 102,
+    "formula": "EVALUATE(' var m = {\"STL4.2\": \"STL4.2 Extruded Bottom Frame\", \"STL4.2-XT\": \"STL4.2-XT Extruded Bottom Frame\", \"SFL-2\": \"SFL-2 Extruded Bottom Frame\", \"EL-2\": \"EL-2 Extruded Bottom Frame\", \"SFL-4\": \"SFL-4 Extruded Bottom Frame\", \"EL-4\": \"EL-4 Extruded Bottom Frame\", \"SFL-6\": \"SFL-6 Extruded Bottom Frame\", \"EL-6\": \"EL-6 Extruded Bottom Frame\", \"SFL-D-4\": \"SFL-D-4 Extruded Bottom Frame\", \"FL-D-4\": \"2290056\"}; var v = m[input.arg1]; return (v === undefined) ? \"\" : v; ', SELECTEDVALUE(model))",
+    "constraint": "EVALUATE(' var m = {\"STL4.2\": \"STL4.2 Extruded Bottom Frame\", \"STL4.2-XT\": \"STL4.2-XT Extruded Bottom Frame\", \"SFL-2\": \"SFL-2 Extruded Bottom Frame\", \"EL-2\": \"EL-2 Extruded Bottom Frame\", \"SFL-4\": \"SFL-4 Extruded Bottom Frame\", \"EL-4\": \"EL-4 Extruded Bottom Frame\", \"SFL-6\": \"SFL-6 Extruded Bottom Frame\", \"EL-6\": \"EL-6 Extruded Bottom Frame\", \"SFL-D-4\": \"SFL-D-4 Extruded Bottom Frame\", \"FL-D-4\": \"2290056\"}; var v = m[input.arg1]; return (v === undefined) ? \"\" : v; ', SELECTEDVALUE(model))"
+   }
+  },
+  {
+   "op": "insert",
+   "doctype": "BtbImplementationConstraintAction",
+   "name": "fsl4v00009",
+   "doc": {
+    "active": 1,
+    "result": 1,
+    "type": "Change Value",
+    "implementation_constraint": "IMC00064",
+    "impact_fields": "sideFrameBoq",
+    "sequence": 103,
+    "formula": "EVALUATE(' var m = {\"STL4.2\": \"STL4.2 Extruded Side Frame\", \"STL4.2-XT\": \"STL4.2-XT Extruded Side Frame\", \"SFL-2\": \"SFL-2 Extruded Side Frame\", \"EL-2\": \"EL-2 Extruded Side Frame\", \"SFL-4\": \"SFL-4 Extruded Side Frame\", \"EL-4\": \"EL-4 Extruded Side Frame\", \"SFL-6\": \"SFL-6 Extruded Side Frame\", \"EL-6\": \"EL-6 Extruded Side Frame\", \"SFL-D-4\": \"SFL-D-4 Extruded Side Frame\", \"FL-D-4\": \"2290057\"}; var v = m[input.arg1]; return (v === undefined) ? \"\" : v; ', SELECTEDVALUE(model))",
+    "constraint": "EVALUATE(' var m = {\"STL4.2\": \"STL4.2 Extruded Side Frame\", \"STL4.2-XT\": \"STL4.2-XT Extruded Side Frame\", \"SFL-2\": \"SFL-2 Extruded Side Frame\", \"EL-2\": \"EL-2 Extruded Side Frame\", \"SFL-4\": \"SFL-4 Extruded Side Frame\", \"EL-4\": \"EL-4 Extruded Side Frame\", \"SFL-6\": \"SFL-6 Extruded Side Frame\", \"EL-6\": \"EL-6 Extruded Side Frame\", \"SFL-D-4\": \"SFL-D-4 Extruded Side Frame\", \"FL-D-4\": \"2290057\"}; var v = m[input.arg1]; return (v === undefined) ? \"\" : v; ', SELECTEDVALUE(model))"
+   }
+  },
+  {
+   "op": "insert",
+   "doctype": "BtbImplementationConstraintAction",
+   "name": "fsl4v00010",
+   "doc": {
+    "active": 1,
+    "result": 1,
+    "type": "Change Value",
+    "implementation_constraint": "IMC00064",
+    "impact_fields": "bladeBoq",
+    "sequence": 104,
+    "formula": "EVALUATE(' var m = {\"STL4.2\": \"STL4.2 Extruded Blade\", \"STL4.2-XT\": \"STL4.2-XT Extruded Blade\", \"SFL-2\": \"SFL-2 Extruded Blade\", \"EL-2\": \"EL-2 Extruded Blade\", \"SFL-4\": \"SFL-4 Extruded Blade\", \"EL-4\": \"EL-4 Extruded Blade\", \"SFL-6\": \"SFL-6 Extruded Blade\", \"EL-6\": \"EL-6 Extruded Blade\", \"SFL-D-4\": \"SFL-D-4 Extruded Blade\", \"FL-D-4\": \"2290058\"}; var v = m[input.arg1]; return (v === undefined) ? \"\" : v; ', SELECTEDVALUE(model))",
+    "constraint": "EVALUATE(' var m = {\"STL4.2\": \"STL4.2 Extruded Blade\", \"STL4.2-XT\": \"STL4.2-XT Extruded Blade\", \"SFL-2\": \"SFL-2 Extruded Blade\", \"EL-2\": \"EL-2 Extruded Blade\", \"SFL-4\": \"SFL-4 Extruded Blade\", \"EL-4\": \"EL-4 Extruded Blade\", \"SFL-6\": \"SFL-6 Extruded Blade\", \"EL-6\": \"EL-6 Extruded Blade\", \"SFL-D-4\": \"SFL-D-4 Extruded Blade\", \"FL-D-4\": \"2290058\"}; var v = m[input.arg1]; return (v === undefined) ? \"\" : v; ', SELECTEDVALUE(model))"
+   }
+  },
+  {
+   "op": "insert",
    "doctype": "BtbImplementationConstraint",
    "name": "IMC00065",
    "doc": {
@@ -11528,27 +11818,32 @@
    "name": "BOQ-FSL-00001",
    "doc": {
     "product_family": "FSL",
-    "sequence": 10,
     "active": 1,
-    "source_type": "Templated",
-    "uom": "Kg",
-    "identifier_template": "{model} extruded top frame",
+    "sequence": 20,
     "condition_logic": "and",
-    "aggregate": "{\"logic\": \"SUM\", \"aggregate\": [{\"logic\": \"MUL\", \"fields\": [\"topFrameWeight\", \"cartQty\"]}]}",
-    "dimensions": [
-     {
-      "field": "model",
-      "value_format": "As is",
-      "value_order": "STL4.2,STL4.2-XT,SFL-2,EL-2,SFL-4,EL-4,SFL-6,EL-6,SFL-D-4,FL-D-4"
-     }
-    ],
     "conditions": [
      {
       "field": "construction",
       "operator": "eq",
       "value": "Extruded"
      }
-    ]
+    ],
+    "dimensions": [
+     {
+      "field": "topFrameBoq",
+      "value_format": "As is"
+     },
+     {
+      "field": "model",
+      "value_format": "As is",
+      "value_order": "STL4.2,STL4.2-XT,SFL-2,EL-2,SFL-4,EL-4,SFL-6,EL-6,SFL-D-4,FL-D-4"
+     }
+    ],
+    "source_type": "Templated",
+    "aggregate": "{\"logic\": \"SUM\", \"aggregate\": [{\"logic\": \"MUL\", \"fields\": [\"topFrameWeight\", \"cartQty\"]}]}",
+    "identifier_template": "{topFrameBoq}",
+    "description_template": "{model} Extruded Top Frame",
+    "uom": "Kg"
    }
   },
   {
@@ -11557,27 +11852,32 @@
    "name": "BOQ-FSL-00002",
    "doc": {
     "product_family": "FSL",
-    "sequence": 20,
     "active": 1,
-    "source_type": "Templated",
-    "uom": "Kg",
-    "identifier_template": "{model} extruded bottom frame",
+    "sequence": 30,
     "condition_logic": "and",
-    "aggregate": "{\"logic\": \"SUM\", \"aggregate\": [{\"logic\": \"MUL\", \"fields\": [\"bottomFrameWeight\", \"cartQty\"]}]}",
-    "dimensions": [
-     {
-      "field": "model",
-      "value_format": "As is",
-      "value_order": "STL4.2,STL4.2-XT,SFL-2,EL-2,SFL-4,EL-4,SFL-6,EL-6,SFL-D-4,FL-D-4"
-     }
-    ],
     "conditions": [
      {
       "field": "construction",
       "operator": "eq",
       "value": "Extruded"
      }
-    ]
+    ],
+    "dimensions": [
+     {
+      "field": "bottomFrameBoq",
+      "value_format": "As is"
+     },
+     {
+      "field": "model",
+      "value_format": "As is",
+      "value_order": "STL4.2,STL4.2-XT,SFL-2,EL-2,SFL-4,EL-4,SFL-6,EL-6,SFL-D-4,FL-D-4"
+     }
+    ],
+    "source_type": "Templated",
+    "aggregate": "{\"logic\": \"SUM\", \"aggregate\": [{\"logic\": \"MUL\", \"fields\": [\"bottomFrameWeight\", \"cartQty\"]}]}",
+    "identifier_template": "{bottomFrameBoq}",
+    "description_template": "{model} Extruded Bottom Frame",
+    "uom": "Kg"
    }
   },
   {
@@ -11586,27 +11886,32 @@
    "name": "BOQ-FSL-00003",
    "doc": {
     "product_family": "FSL",
-    "sequence": 30,
     "active": 1,
-    "source_type": "Templated",
-    "uom": "Kg",
-    "identifier_template": "{model} extruded side frame",
+    "sequence": 40,
     "condition_logic": "and",
-    "aggregate": "{\"logic\": \"SUM\", \"aggregate\": [{\"logic\": \"MUL\", \"fields\": [\"sideFrameWeight\", \"cartQty\"]}]}",
-    "dimensions": [
-     {
-      "field": "model",
-      "value_format": "As is",
-      "value_order": "STL4.2,STL4.2-XT,SFL-2,EL-2,SFL-4,EL-4,SFL-6,EL-6,SFL-D-4,FL-D-4"
-     }
-    ],
     "conditions": [
      {
       "field": "construction",
       "operator": "eq",
       "value": "Extruded"
      }
-    ]
+    ],
+    "dimensions": [
+     {
+      "field": "sideFrameBoq",
+      "value_format": "As is"
+     },
+     {
+      "field": "model",
+      "value_format": "As is",
+      "value_order": "STL4.2,STL4.2-XT,SFL-2,EL-2,SFL-4,EL-4,SFL-6,EL-6,SFL-D-4,FL-D-4"
+     }
+    ],
+    "source_type": "Templated",
+    "aggregate": "{\"logic\": \"SUM\", \"aggregate\": [{\"logic\": \"MUL\", \"fields\": [\"sideFrameWeight\", \"cartQty\"]}]}",
+    "identifier_template": "{sideFrameBoq}",
+    "description_template": "{model} Extruded Side Frame",
+    "uom": "Kg"
    }
   },
   {
@@ -11615,27 +11920,32 @@
    "name": "BOQ-FSL-00004",
    "doc": {
     "product_family": "FSL",
-    "sequence": 40,
     "active": 1,
-    "source_type": "Templated",
-    "uom": "Kg",
-    "identifier_template": "{model} extruded blade",
+    "sequence": 60,
     "condition_logic": "and",
-    "aggregate": "{\"logic\": \"SUM\", \"aggregate\": [{\"logic\": \"MUL\", \"fields\": [\"bladeWeight\", \"cartQty\"]}]}",
-    "dimensions": [
-     {
-      "field": "model",
-      "value_format": "As is",
-      "value_order": "STL4.2,STL4.2-XT,SFL-2,EL-2,SFL-4,EL-4,SFL-6,EL-6,SFL-D-4,FL-D-4"
-     }
-    ],
     "conditions": [
      {
       "field": "construction",
       "operator": "eq",
       "value": "Extruded"
      }
-    ]
+    ],
+    "dimensions": [
+     {
+      "field": "bladeBoq",
+      "value_format": "As is"
+     },
+     {
+      "field": "model",
+      "value_format": "As is",
+      "value_order": "STL4.2,STL4.2-XT,SFL-2,EL-2,SFL-4,EL-4,SFL-6,EL-6,SFL-D-4,FL-D-4"
+     }
+    ],
+    "source_type": "Templated",
+    "aggregate": "{\"logic\": \"SUM\", \"aggregate\": [{\"logic\": \"MUL\", \"fields\": [\"bladeWeight\", \"cartQty\"]}]}",
+    "identifier_template": "{bladeBoq}",
+    "description_template": "{model} Extruded Blade",
+    "uom": "Kg"
    }
   },
   {
@@ -11644,13 +11954,16 @@
    "name": "BOQ-FSL-00005",
    "doc": {
     "product_family": "FSL",
-    "sequence": 50,
     "active": 1,
-    "source_type": "Templated",
-    "uom": "Kg",
-    "identifier_template": "{material} Coil {frameCoilThickness|bladeCoilThickness}",
+    "sequence": 10,
     "condition_logic": "and",
-    "aggregate": "{\"logic\": \"SUM\", \"aggregate\": [{\"slot\": \"frameCoilThickness\", \"logic\": \"MUL\", \"fields\": [\"coilWeightFrameThk\", \"cartQty\"]}, {\"slot\": \"bladeCoilThickness\", \"logic\": \"MUL\", \"fields\": [\"coilWeightBladeThk\", \"cartQty\"]}]}",
+    "conditions": [
+     {
+      "field": "construction",
+      "operator": "eq",
+      "value": "Formed"
+     }
+    ],
     "dimensions": [
      {
       "field": "material",
@@ -11658,12 +11971,19 @@
       "value_order": "GI,SS304L,SS316L,AL"
      },
      {
-      "field": "frameCoilThickness|bladeCoilThickness",
-      "value_format": "As is",
-      "value_order": "1.00,1.20,1.50,2.00"
+      "field": "frameThicknessCalc",
+      "value_format": "One decimal",
+      "value_order": "1.0,1.2,1.5,2.0"
+     },
+     {
+      "field": "frameSlitTopBottom|frameSlitSides",
+      "value_format": "As is"
      }
     ],
-    "conditions": []
+    "source_type": "Templated",
+    "aggregate": "{\"logic\": \"SUM\", \"aggregate\": [{\"slot\": \"frameSlitTopBottom\", \"logic\": \"MUL\", \"fields\": [\"frameAreaTopBottom\", \"cartQty\"]}, {\"slot\": \"frameSlitSides\", \"logic\": \"MUL\", \"fields\": [\"frameAreaSides\", \"cartQty\"]}]}",
+    "identifier_template": "{material} Frame {frameThicknessCalc} X {frameSlitTopBottom|frameSlitSides}",
+    "uom": "Sqm"
    }
   },
   {
@@ -11672,21 +11992,21 @@
    "name": "BOQ-FSL-00006",
    "doc": {
     "product_family": "FSL",
-    "sequence": 60,
     "active": 1,
-    "source_type": "Templated",
-    "uom": "Kg",
-    "identifier_literal": "AL Coil 1.50",
+    "sequence": 110,
     "condition_logic": "and",
-    "aggregate": "{\"logic\": \"SUM\", \"aggregate\": [{\"logic\": \"MUL\", \"fields\": [\"filterFrameWeight\", \"cartQty\"]}]}",
-    "dimensions": [],
     "conditions": [
      {
       "field": "aluminiumFilter",
       "operator": "neq",
       "value": "None"
      }
-    ]
+    ],
+    "dimensions": [],
+    "source_type": "Templated",
+    "aggregate": "{\"logic\": \"SUM\", \"aggregate\": [{\"logic\": \"MUL\", \"fields\": [\"filterFrameArea\", \"cartQty\"]}]}",
+    "identifier_literal": "AL Filter Frame 1.5 X 60",
+    "uom": "Sqm"
    }
   },
   {
@@ -11695,25 +12015,25 @@
    "name": "BOQ-FSL-00007",
    "doc": {
     "product_family": "FSL",
-    "sequence": 70,
     "active": 1,
-    "source_type": "Sourced",
-    "identifier_template": "{birdScreenLookup}",
+    "sequence": 140,
     "condition_logic": "and",
-    "aggregate": "{\"logic\": \"SUM\", \"aggregate\": [{\"logic\": \"MUL\", \"fields\": [\"birdScreenArea\", \"cartQty\"]}]}",
-    "dimensions": [
-     {
-      "field": "birdScreenLookup",
-      "value_format": "As is"
-     }
-    ],
     "conditions": [
      {
       "field": "birdScreen",
       "operator": "neq",
       "value": "None"
      }
-    ]
+    ],
+    "dimensions": [
+     {
+      "field": "birdScreenLookup",
+      "value_format": "As is"
+     }
+    ],
+    "source_type": "Sourced",
+    "aggregate": "{\"logic\": \"SUM\", \"aggregate\": [{\"logic\": \"MUL\", \"fields\": [\"birdScreenArea\", \"cartQty\"]}]}",
+    "identifier_template": "{birdScreenLookup}"
    }
   },
   {
@@ -11722,20 +12042,20 @@
    "name": "BOQ-FSL-00008",
    "doc": {
     "product_family": "FSL",
-    "sequence": 80,
     "active": 1,
-    "source_type": "Sourced",
-    "identifier_literal": "Washable Aluminium Media Filter 1000x1600x15mm",
+    "sequence": 150,
     "condition_logic": "and",
-    "aggregate": "{\"logic\": \"SUM\", \"aggregate\": [{\"logic\": \"MUL\", \"fields\": [\"filterQty\", \"cartQty\"]}]}",
-    "dimensions": [],
     "conditions": [
      {
       "field": "aluminiumFilter",
       "operator": "eq",
       "value": "15mm"
      }
-    ]
+    ],
+    "dimensions": [],
+    "source_type": "Sourced",
+    "aggregate": "{\"logic\": \"SUM\", \"aggregate\": [{\"logic\": \"MUL\", \"fields\": [\"filterQty\", \"cartQty\"]}]}",
+    "identifier_literal": "Washable Aluminium Media Filter 1000x1600x15mm"
    }
   },
   {
@@ -11744,20 +12064,20 @@
    "name": "BOQ-FSL-00009",
    "doc": {
     "product_family": "FSL",
-    "sequence": 90,
     "active": 1,
-    "source_type": "Sourced",
-    "identifier_literal": "Washable Aluminium Media Filter 1000x1600x25mm",
+    "sequence": 160,
     "condition_logic": "and",
-    "aggregate": "{\"logic\": \"SUM\", \"aggregate\": [{\"logic\": \"MUL\", \"fields\": [\"filterQty\", \"cartQty\"]}]}",
-    "dimensions": [],
     "conditions": [
      {
       "field": "aluminiumFilter",
       "operator": "eq",
       "value": "25mm"
      }
-    ]
+    ],
+    "dimensions": [],
+    "source_type": "Sourced",
+    "aggregate": "{\"logic\": \"SUM\", \"aggregate\": [{\"logic\": \"MUL\", \"fields\": [\"filterQty\", \"cartQty\"]}]}",
+    "identifier_literal": "Washable Aluminium Media Filter 1000x1600x25mm"
    }
   },
   {
@@ -11766,20 +12086,20 @@
    "name": "BOQ-FSL-00010",
    "doc": {
     "product_family": "FSL",
-    "sequence": 100,
     "active": 1,
-    "source_type": "Sourced",
-    "identifier_literal": "Screws (Self-Hex head Screw 4.2X13 MM)",
+    "sequence": 170,
     "condition_logic": "and",
-    "aggregate": "{\"logic\": \"SUM\", \"aggregate\": [{\"logic\": \"MUL\", \"fields\": [\"screwQty\", \"cartQty\"]}]}",
-    "dimensions": [],
     "conditions": [
      {
       "field": "constructionType",
       "operator": "eq",
       "value": "Standard"
      }
-    ]
+    ],
+    "dimensions": [],
+    "source_type": "Sourced",
+    "aggregate": "{\"logic\": \"SUM\", \"aggregate\": [{\"logic\": \"MUL\", \"fields\": [\"screwQty\", \"cartQty\"]}]}",
+    "identifier_literal": "Screws (Self-Hex head Screw 4.2X13 MM)"
    }
   },
   {
@@ -11788,13 +12108,16 @@
    "name": "BOQ-FSL-00011",
    "doc": {
     "product_family": "FSL",
-    "sequence": 110,
     "active": 1,
-    "source_type": "Templated",
-    "uom": "Sqm",
-    "identifier_template": "{productFinish} area",
+    "sequence": 180,
     "condition_logic": "and",
-    "aggregate": "{\"logic\": \"SUM\", \"aggregate\": [{\"logic\": \"MUL\", \"fields\": [\"coatingArea\", \"cartQty\"]}]}",
+    "conditions": [
+     {
+      "field": "productFinish",
+      "operator": "neq",
+      "value": "Mill"
+     }
+    ],
     "dimensions": [
      {
       "field": "productFinish",
@@ -11802,13 +12125,10 @@
       "value_order": "Powder Coated,Painted,PVDF-Kynar,PVDF-Hylar"
      }
     ],
-    "conditions": [
-     {
-      "field": "productFinish",
-      "operator": "neq",
-      "value": "Mill"
-     }
-    ]
+    "source_type": "Templated",
+    "aggregate": "{\"logic\": \"SUM\", \"aggregate\": [{\"logic\": \"MUL\", \"fields\": [\"coatingArea\", \"cartQty\"]}]}",
+    "identifier_template": "{productFinish} Coating",
+    "uom": "Sqm"
    }
   },
   {
@@ -11817,13 +12137,16 @@
    "name": "BOQ-FSL-00012",
    "doc": {
     "product_family": "FSL",
-    "sequence": 120,
     "active": 1,
-    "source_type": "Templated",
-    "uom": "Sqm",
-    "identifier_template": "Packing - {packing}",
+    "sequence": 190,
     "condition_logic": "and",
-    "aggregate": "{\"logic\": \"SUM\", \"aggregate\": [{\"logic\": \"MUL\", \"fields\": [\"packingArea\", \"cartQty\"]}]}",
+    "conditions": [
+     {
+      "field": "packing",
+      "operator": "neq",
+      "value": "None"
+     }
+    ],
     "dimensions": [
      {
       "field": "packing",
@@ -11831,13 +12154,339 @@
       "value_order": "Standard Stretch Film Wrapping,Wrapping + Cratting"
      }
     ],
+    "source_type": "Templated",
+    "aggregate": "{\"logic\": \"SUM\", \"aggregate\": [{\"logic\": \"MUL\", \"fields\": [\"packingArea\", \"cartQty\"]}]}",
+    "identifier_template": "Packing - {packing}",
+    "uom": "Sqm"
+   }
+  },
+  {
+   "op": "insert",
+   "doctype": "BOQ Rule",
+   "name": "BOQ-FSL-00013",
+   "doc": {
+    "product_family": "FSL",
+    "active": 1,
+    "sequence": 50,
+    "condition_logic": "and",
     "conditions": [
      {
-      "field": "packing",
+      "field": "construction",
+      "operator": "eq",
+      "value": "Formed"
+     }
+    ],
+    "dimensions": [
+     {
+      "field": "material",
+      "value_format": "As is",
+      "value_order": "GI,SS304L,SS316L,AL"
+     },
+     {
+      "field": "bladeThicknessCalc",
+      "value_format": "One decimal",
+      "value_order": "1.0,1.2,1.5,2.0"
+     },
+     {
+      "field": "bladeSlit",
+      "value_format": "As is"
+     }
+    ],
+    "source_type": "Templated",
+    "aggregate": "{\"logic\": \"SUM\", \"aggregate\": [{\"logic\": \"MUL\", \"fields\": [\"bladeArea\", \"cartQty\"]}]}",
+    "identifier_template": "{material} Blade {bladeThicknessCalc} X {bladeSlit}",
+    "uom": "Sqm"
+   }
+  },
+  {
+   "op": "insert",
+   "doctype": "BOQ Rule",
+   "name": "BOQ-FSL-00014",
+   "doc": {
+    "product_family": "FSL",
+    "active": 1,
+    "sequence": 70,
+    "condition_logic": "and",
+    "conditions": [
+     {
+      "field": "subCategoryCode",
+      "operator": "eq",
+      "value": "STL"
+     }
+    ],
+    "dimensions": [
+     {
+      "field": "material",
+      "value_format": "As is",
+      "value_order": "GI,SS304L,SS316L,AL"
+     },
+     {
+      "field": "frameThicknessCalc",
+      "value_format": "One decimal",
+      "value_order": "1.0,1.2,1.5,2.0"
+     }
+    ],
+    "source_type": "Templated",
+    "aggregate": "{\"logic\": \"SUM\", \"aggregate\": [{\"logic\": \"MUL\", \"fields\": [\"uChannelArea\", \"cartQty\"]}]}",
+    "identifier_template": "{material} U-Channel {frameThicknessCalc} X 112",
+    "uom": "Sqm"
+   }
+  },
+  {
+   "op": "insert",
+   "doctype": "BOQ Rule",
+   "name": "BOQ-FSL-00015",
+   "doc": {
+    "product_family": "FSL",
+    "active": 1,
+    "sequence": 80,
+    "condition_logic": "and",
+    "conditions": [
+     {
+      "field": "subCategoryCode",
+      "operator": "eq",
+      "value": "STL"
+     },
+     {
+      "field": "frameType",
+      "operator": "eq",
+      "value": "Box Frame"
+     }
+    ],
+    "dimensions": [
+     {
+      "field": "material",
+      "value_format": "As is",
+      "value_order": "GI,SS304L,SS316L,AL"
+     },
+     {
+      "field": "frameThicknessCalc",
+      "value_format": "One decimal",
+      "value_order": "1.0,1.2,1.5,2.0"
+     }
+    ],
+    "source_type": "Templated",
+    "aggregate": "{\"logic\": \"SUM\", \"aggregate\": [{\"logic\": \"MUL\", \"fields\": [\"sandChuteArea\", \"cartQty\"]}]}",
+    "identifier_template": "{material} Sand Chute {frameThicknessCalc} X 130",
+    "uom": "Sqm"
+   }
+  },
+  {
+   "op": "insert",
+   "doctype": "BOQ Rule",
+   "name": "BOQ-FSL-00016",
+   "doc": {
+    "product_family": "FSL",
+    "active": 1,
+    "sequence": 90,
+    "condition_logic": "and",
+    "conditions": [
+     {
+      "field": "birdScreen",
       "operator": "neq",
       "value": "None"
      }
-    ]
+    ],
+    "dimensions": [
+     {
+      "field": "material",
+      "value_format": "As is",
+      "value_order": "GI,SS304L,SS316L,AL"
+     },
+     {
+      "field": "frameThicknessCalc",
+      "value_format": "One decimal",
+      "value_order": "1.0,1.2,1.5,2.0"
+     }
+    ],
+    "source_type": "Templated",
+    "aggregate": "{\"logic\": \"SUM\", \"aggregate\": [{\"logic\": \"MUL\", \"fields\": [\"birdScreenFrameArea\", \"cartQty\"]}]}",
+    "identifier_template": "{material} Bird Screen Frame {frameThicknessCalc} X 50",
+    "uom": "Sqm"
+   }
+  },
+  {
+   "op": "insert",
+   "doctype": "BOQ Rule",
+   "name": "BOQ-FSL-00017",
+   "doc": {
+    "product_family": "FSL",
+    "active": 1,
+    "sequence": 100,
+    "condition_logic": "and",
+    "conditions": [
+     {
+      "field": "extendedSill",
+      "operator": "eq",
+      "value": "Yes"
+     }
+    ],
+    "dimensions": [
+     {
+      "field": "material",
+      "value_format": "As is",
+      "value_order": "GI,SS304L,SS316L,AL"
+     },
+     {
+      "field": "frameThicknessCalc",
+      "value_format": "One decimal",
+      "value_order": "1.0,1.2,1.5,2.0"
+     },
+     {
+      "field": "extendedSillWidth",
+      "value_format": "As is"
+     }
+    ],
+    "source_type": "Templated",
+    "aggregate": "{\"logic\": \"SUM\", \"aggregate\": [{\"logic\": \"MUL\", \"fields\": [\"extendedSillArea\", \"cartQty\"]}]}",
+    "identifier_template": "{material} Extended Sill {frameThicknessCalc} X {extendedSillWidth}",
+    "uom": "Sqm"
+   }
+  },
+  {
+   "op": "insert",
+   "doctype": "BOQ Rule",
+   "name": "BOQ-FSL-00018",
+   "doc": {
+    "product_family": "FSL",
+    "active": 1,
+    "sequence": 120,
+    "condition_logic": "and",
+    "conditions": [
+     {
+      "field": "subCategoryCode",
+      "operator": "eq",
+      "value": "STL"
+     },
+     {
+      "field": "flangeMounting",
+      "operator": "neq",
+      "value": "None"
+     }
+    ],
+    "dimensions": [
+     {
+      "field": "material",
+      "value_format": "As is",
+      "value_order": "GI,SS304L,SS316L,AL"
+     },
+     {
+      "field": "frameThicknessCalc",
+      "value_format": "One decimal",
+      "value_order": "1.0,1.2,1.5,2.0"
+     },
+     {
+      "field": "flangeWidth",
+      "value_format": "As is"
+     }
+    ],
+    "source_type": "Templated",
+    "aggregate": "{\"logic\": \"SUM\", \"aggregate\": [{\"logic\": \"MUL\", \"fields\": [\"flangeArea\", \"cartQty\"]}]}",
+    "identifier_template": "{material} Flange Angle {frameThicknessCalc} X {flangeWidth}",
+    "uom": "Sqm"
+   }
+  },
+  {
+   "op": "insert",
+   "doctype": "BOQ Rule",
+   "name": "BOQ-FSL-00019",
+   "doc": {
+    "product_family": "FSL",
+    "active": 1,
+    "sequence": 130,
+    "condition_logic": "and",
+    "conditions": [
+     {
+      "field": "subCategoryCode",
+      "operator": "eq",
+      "value": "STL"
+     },
+     {
+      "field": "wallFrame",
+      "operator": "neq",
+      "value": "None"
+     }
+    ],
+    "dimensions": [
+     {
+      "field": "material",
+      "value_format": "As is",
+      "value_order": "GI,SS304L,SS316L,AL"
+     },
+     {
+      "field": "frameThicknessCalc",
+      "value_format": "One decimal",
+      "value_order": "1.0,1.2,1.5,2.0"
+     },
+     {
+      "field": "wallFrameWidth",
+      "value_format": "As is"
+     }
+    ],
+    "source_type": "Templated",
+    "aggregate": "{\"logic\": \"SUM\", \"aggregate\": [{\"logic\": \"MUL\", \"fields\": [\"wallFrameArea\", \"cartQty\"]}]}",
+    "identifier_template": "{material} Wall Frame Angle {frameThicknessCalc} X {wallFrameWidth}",
+    "uom": "Sqm"
+   }
+  },
+  {
+   "op": "insert",
+   "doctype": "BOQ Rule",
+   "name": "BOQ-FSL-00020",
+   "doc": {
+    "product_family": "FSL",
+    "active": 1,
+    "sequence": 200,
+    "condition_logic": "and",
+    "conditions": [
+     {
+      "field": "msVertical",
+      "operator": "neq",
+      "value": "None"
+     }
+    ],
+    "dimensions": [
+     {
+      "field": "msVertical",
+      "value_format": "As is",
+      "value_order": "Flat Bar,U Channel"
+     }
+    ],
+    "source_type": "Templated",
+    "aggregate": "{\"logic\": \"SUM\", \"aggregate\": [{\"logic\": \"MUL\", \"fields\": [\"msVerticalLength\", \"cartQty\"]}]}",
+    "identifier_template": "{msVertical} - Vertical Joints",
+    "description_template": "{msVertical} - Vertical Joints (Qty only - to be quoted separately)",
+    "uom": "m"
+   }
+  },
+  {
+   "op": "insert",
+   "doctype": "BOQ Rule",
+   "name": "BOQ-FSL-00021",
+   "doc": {
+    "product_family": "FSL",
+    "active": 1,
+    "sequence": 210,
+    "condition_logic": "and",
+    "conditions": [
+     {
+      "field": "msHorizontal",
+      "operator": "neq",
+      "value": "None"
+     }
+    ],
+    "dimensions": [
+     {
+      "field": "msHorizontal",
+      "value_format": "As is",
+      "value_order": "Flat Bar,U Channel"
+     }
+    ],
+    "source_type": "Templated",
+    "aggregate": "{\"logic\": \"SUM\", \"aggregate\": [{\"logic\": \"MUL\", \"fields\": [\"msHorizontalLength\", \"cartQty\"]}]}",
+    "identifier_template": "{msHorizontal} - Horizontal Joints",
+    "description_template": "{msHorizontal} - Horizontal Joints (Qty only - to be quoted separately)",
+    "uom": "m"
    }
   }
  ]
